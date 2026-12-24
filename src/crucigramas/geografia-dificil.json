@@ -1,0 +1,384 @@
+{
+  "id": "geografia-dificil",
+  "tema": "Geografía",
+  "nivel": "Difícil",
+  "filas": 17,
+  "columnas": 17,
+  "entradas": [
+    {
+      "id": "1H",
+      "numero": 1,
+      "direccion": "H",
+      "fila": 0,
+      "col": 1,
+      "respuesta": "USHUAIA",
+      "palabra": "Ushuaia",
+      "pista": "Ciudad argentina apodada «Fin del Mundo»",
+      "extracto": "Es la capital de Tierra del Fuego, a orillas del canal Beagle. Su nombre viene del yagán. De su puerto sale buena parte de los cruceros a la Antártida.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ushuaia"
+      }
+    },
+    {
+      "id": "2V",
+      "numero": 2,
+      "direccion": "V",
+      "fila": 0,
+      "col": 4,
+      "respuesta": "ULURU",
+      "palabra": "Uluru",
+      "pista": "Monolito sagrado para los anangu",
+      "extracto": "Esta mole de arenisca se alza 348 m sobre la llanura del centro de Australia. También se la conoce como Ayers Rock. Desde 2019 está prohibido escalarla.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Uluru"
+      }
+    },
+    {
+      "id": "3H",
+      "numero": 3,
+      "direccion": "H",
+      "fila": 0,
+      "col": 9,
+      "respuesta": "TIBER",
+      "palabra": "Tíber",
+      "pista": "Según la leyenda, salvó a Rómulo y Remo",
+      "extracto": "Nace en los Apeninos y recorre unos 400 km hasta el mar Tirreno. Es el tercer río más largo de Italia, tras el Po y el Adigio, y atraviesa Roma.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/T%C3%ADber"
+      }
+    },
+    {
+      "id": "4V",
+      "numero": 4,
+      "direccion": "V",
+      "fila": 0,
+      "col": 10,
+      "respuesta": "ISOBARA",
+      "palabra": "Isobara",
+      "pista": "Línea del mapa que une puntos de igual presión",
+      "extracto": "Aparece en los mapas del tiempo. Cuanto más juntas están las isobaras, mayor es la diferencia de presión y más fuerte sopla el viento.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Isobara"
+      }
+    },
+    {
+      "id": "5V",
+      "numero": 5,
+      "direccion": "V",
+      "fila": 1,
+      "col": 16,
+      "respuesta": "LIECHTENSTEIN",
+      "palabra": "Liechtenstein",
+      "pista": "Para llegar al mar desde aquí hay que cruzar al menos dos países",
+      "extracto": "Es, con Uzbekistán, uno de los dos únicos países doblemente aislados: no tiene costa y tampoco la tienen sus vecinos, Suiza y Austria. Su capital es Vaduz.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Liechtenstein"
+      }
+    },
+    {
+      "id": "6V",
+      "numero": 6,
+      "direccion": "V",
+      "fila": 2,
+      "col": 1,
+      "respuesta": "GIBRALTAR",
+      "palabra": "Gibraltar",
+      "pista": "Una de las columnas de Hércules",
+      "extracto": "Su nombre viene del árabe «Yabal Tariq», la montaña de Tariq. Es un territorio británico desde el tratado de Utrecht de 1713 y tiene los únicos monos salvajes de Europa.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Gibraltar"
+      }
+    },
+    {
+      "id": "7H",
+      "numero": 7,
+      "direccion": "H",
+      "fila": 2,
+      "col": 9,
+      "respuesta": "MONZON",
+      "palabra": "Monzón",
+      "pista": "Viento estacional que trae lluvias al sur de Asia",
+      "extracto": "Cambia de dirección con las estaciones por la diferencia de temperatura entre la tierra y el océano. En la India, el de verano suele empezar a comienzos de junio por la costa de Kerala.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/monz%C3%B3n"
+      }
+    },
+    {
+      "id": "8H",
+      "numero": 8,
+      "direccion": "H",
+      "fila": 3,
+      "col": 0,
+      "respuesta": "NIGER",
+      "palabra": "Níger",
+      "pista": "Río de África occidental que da nombre a dos países",
+      "extracto": "Dibuja un gran arco: nace cerca del Atlántico, se adentra hacia el Sahara y gira al sur hasta el golfo de Guinea. Da nombre a Níger y a Nigeria.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/R%C3%ADo_N%C3%ADger"
+      }
+    },
+    {
+      "id": "9V",
+      "numero": 9,
+      "direccion": "V",
+      "fila": 3,
+      "col": 6,
+      "respuesta": "DOLINA",
+      "palabra": "Dolina",
+      "pista": "Hundimiento circular típico del terreno calizo",
+      "extracto": "Se forma al disolverse la roca o al desplomarse el techo de una cavidad. En Atapuerca, la Gran Dolina ha proporcionado restos de Homo antecessor.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/dolina"
+      }
+    },
+    {
+      "id": "10V",
+      "numero": 10,
+      "direccion": "V",
+      "fila": 3,
+      "col": 8,
+      "respuesta": "CALDERA",
+      "palabra": "Caldera",
+      "pista": "Gran depresión que deja un volcán al hundirse",
+      "extracto": "Se forma cuando la cámara de magma se vacía y el terreno se desploma. El término viene de la Caldera de Taburiente, en La Palma: lo adoptó el geólogo Leopold von Buch tras visitarla en 1815.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Caldera_volc%C3%A1nica"
+      }
+    },
+    {
+      "id": "11H",
+      "numero": 11,
+      "direccion": "H",
+      "fila": 4,
+      "col": 6,
+      "respuesta": "OSAKA",
+      "palabra": "Osaka",
+      "pista": "Gran puerto japonés que fue capital en el siglo VII",
+      "extracto": "Con el antiguo nombre de Naniwa fue capital de Japón entre los años 652 y 655. Hoy forma con Kioto y Kobe un área metropolitana de más de 18 millones de habitantes.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Osaka"
+      }
+    },
+    {
+      "id": "12V",
+      "numero": 12,
+      "direccion": "V",
+      "fila": 5,
+      "col": 14,
+      "respuesta": "TRANSILVANIA",
+      "palabra": "Transilvania",
+      "pista": "Su nombre significa «más allá del bosque»",
+      "extracto": "Esta región histórica del centro de Rumanía está rodeada por los Cárpatos. Bram Stoker ambientó en ella su novela Drácula, de 1897.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Transilvania"
+      }
+    },
+    {
+      "id": "13H",
+      "numero": 13,
+      "direccion": "H",
+      "fila": 6,
+      "col": 0,
+      "respuesta": "NAMIB",
+      "palabra": "Namib",
+      "pista": "Desierto costero que da nombre a un país",
+      "extracto": "Se considera uno de los desiertos más antiguos del mundo. La niebla del Atlántico da de beber a muchas de sus especies, y las dunas de Sossusvlei superan los 300 m.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Desierto_del_Namib"
+      }
+    },
+    {
+      "id": "14H",
+      "numero": 14,
+      "direccion": "H",
+      "fila": 6,
+      "col": 12,
+      "respuesta": "KARST",
+      "palabra": "Karst",
+      "pista": "Relieve de cuevas y dolinas en roca caliza",
+      "extracto": "Aparece cuando el agua, ligeramente ácida, disuelve la caliza. El nombre viene de una región entre Eslovenia e Italia. En español también se escribe carst.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Karst"
+      }
+    },
+    {
+      "id": "15H",
+      "numero": 15,
+      "direccion": "H",
+      "fila": 8,
+      "col": 1,
+      "respuesta": "TUNDRA",
+      "palabra": "Tundra",
+      "pista": "Llanura fría sin árboles, de musgos y líquenes",
+      "extracto": "El subsuelo helado impide que arraiguen los árboles. En ella viven renos, zorros árticos y bueyes almizcleros. La palabra llegó al español a través del ruso.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/tundra"
+      }
+    },
+    {
+      "id": "16H",
+      "numero": 16,
+      "direccion": "H",
+      "fila": 9,
+      "col": 7,
+      "respuesta": "MARIANAS",
+      "palabra": "Marianas",
+      "pista": "Su fosa guarda el punto más profundo del océano",
+      "extracto": "El abismo Challenger ronda los 11.000 m de profundidad: el Everest cabría entero dentro. Jacques Piccard y Don Walsh llegaron al fondo en 1960 a bordo del Trieste.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Fosa_de_las_Marianas"
+      }
+    },
+    {
+      "id": "17H",
+      "numero": 17,
+      "direccion": "H",
+      "fila": 10,
+      "col": 0,
+      "respuesta": "ARAL",
+      "palabra": "Aral",
+      "pista": "Mar que casi desapareció por el riego del algodón",
+      "extracto": "Fue uno de los cuatro lagos más grandes del mundo. Desde los años sesenta, el desvío de los ríos Amu Daria y Sir Daria lo redujo a una fracción de su tamaño.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Mar_de_Aral"
+      }
+    },
+    {
+      "id": "18V",
+      "numero": 18,
+      "direccion": "V",
+      "fila": 10,
+      "col": 3,
+      "respuesta": "LESOTO",
+      "palabra": "Lesoto",
+      "pista": "Reino rodeado por completo por Sudáfrica",
+      "extracto": "Es el único país del mundo situado íntegramente por encima de los 1.000 m de altitud. Solo hay otros dos Estados enclavados en un único país: San Marino y el Vaticano.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Lesoto"
+      }
+    },
+    {
+      "id": "19H",
+      "numero": 19,
+      "direccion": "H",
+      "fila": 11,
+      "col": 3,
+      "respuesta": "EPICENTRO",
+      "palabra": "Epicentro",
+      "pista": "Punto de la superficie justo encima del foco sísmico",
+      "extracto": "El foco, o hipocentro, es el lugar del interior de la Tierra donde se origina el terremoto. Para situar el epicentro se combinan los registros de al menos tres estaciones.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/epicentro"
+      }
+    },
+    {
+      "id": "20V",
+      "numero": 20,
+      "direccion": "V",
+      "fila": 11,
+      "col": 6,
+      "respuesta": "CRETA",
+      "palabra": "Creta",
+      "pista": "Isla del laberinto del Minotauro",
+      "extracto": "Es la isla más grande de Grecia y fue el centro de la civilización minoica, una de las primeras de Europa. El palacio de Cnosos se asocia al mito del laberinto.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Creta"
+      }
+    },
+    {
+      "id": "21V",
+      "numero": 21,
+      "direccion": "V",
+      "fila": 11,
+      "col": 11,
+      "respuesta": "OTTAWA",
+      "palabra": "Ottawa",
+      "pista": "Capital elegida por la reina Victoria",
+      "extracto": "La capital de Canadá está en Ontario, junto a la frontera con Quebec. En invierno, su canal Rideau se convierte en una enorme pista de patinaje.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ottawa"
+      }
+    },
+    {
+      "id": "22V",
+      "numero": 22,
+      "direccion": "V",
+      "fila": 12,
+      "col": 1,
+      "respuesta": "BUTAN",
+      "palabra": "Bután",
+      "pista": "Reino que mide la felicidad nacional bruta",
+      "extracto": "Este pequeño país del Himalaya, entre la India y China, tiene cerca del 70 % de su territorio cubierto de bosque. Su capital es Timbu.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/But%C3%A1n"
+      }
+    },
+    {
+      "id": "23H",
+      "numero": 23,
+      "direccion": "H",
+      "fila": 13,
+      "col": 8,
+      "respuesta": "ERITREA",
+      "palabra": "Eritrea",
+      "pista": "País que debe su nombre al mar Rojo",
+      "extracto": "En griego, «erythros» significa rojo. Se separó de Etiopía en 1993, que perdió así su salida al mar. Asmara, su capital, conserva edificios art déco y futuristas de comienzos del siglo XX.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Eritrea"
+      }
+    },
+    {
+      "id": "24H",
+      "numero": 24,
+      "direccion": "H",
+      "fila": 15,
+      "col": 1,
+      "respuesta": "ACONCAGUA",
+      "palabra": "Aconcagua",
+      "pista": "Techo de América",
+      "extracto": "Está en la provincia argentina de Mendoza y ronda los 6.960 m. Es la montaña más alta del mundo fuera de Asia. Matthias Zurbriggen alcanzó la cima en 1897.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Aconcagua"
+      }
+    },
+    {
+      "id": "25H",
+      "numero": 25,
+      "direccion": "H",
+      "fila": 16,
+      "col": 10,
+      "respuesta": "TAIGA",
+      "palabra": "Taiga",
+      "pista": "Bosque boreal de coníferas",
+      "extracto": "Es uno de los mayores biomas terrestres: forma un cinturón por Siberia, Escandinavia, Alaska y Canadá. La dominan pinos, abetos y alerces adaptados a inviernos muy largos.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/taiga"
+      }
+    }
+  ]
+}

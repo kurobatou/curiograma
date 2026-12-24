@@ -1,0 +1,249 @@
+{
+  "id": "geografia-medio",
+  "tema": "Geografía",
+  "nivel": "Medio",
+  "filas": 13,
+  "columnas": 13,
+  "entradas": [
+    {
+      "id": "1H",
+      "numero": 1,
+      "direccion": "H",
+      "fila": 0,
+      "col": 0,
+      "respuesta": "BAIKAL",
+      "palabra": "Baikal",
+      "pista": "El lago más profundo del mundo, en Siberia",
+      "extracto": "Supera los 1.600 m de profundidad y guarda cerca de una quinta parte del agua dulce no congelada de la superficie terrestre. Allí vive la nerpa, una foca de agua dulce.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Lago_Baikal"
+      }
+    },
+    {
+      "id": "2V",
+      "numero": 2,
+      "direccion": "V",
+      "fila": 0,
+      "col": 2,
+      "respuesta": "ISTMO",
+      "palabra": "Istmo",
+      "pista": "Franja de tierra que une dos territorios mayores",
+      "extracto": "El de Panamá une las dos Américas y el de Suez une África con Asia. Por ser tan estrechos, en ambos se excavaron canales para la navegación.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/istmo"
+      }
+    },
+    {
+      "id": "3V",
+      "numero": 3,
+      "direccion": "V",
+      "fila": 0,
+      "col": 7,
+      "respuesta": "DELTA",
+      "palabra": "Delta",
+      "pista": "Desembocadura con forma de abanico",
+      "extracto": "Se forma cuando un río deposita sedimentos más rápido de lo que el mar los retira. Debe su nombre a la letra griega Δ, por la forma del delta del Nilo.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/delta"
+      }
+    },
+    {
+      "id": "4V",
+      "numero": 4,
+      "direccion": "V",
+      "fila": 0,
+      "col": 12,
+      "respuesta": "CAÑON",
+      "palabra": "Cañón",
+      "pista": "Garganta profunda excavada por un río",
+      "extracto": "El Gran Cañón del Colorado, en Arizona, tiene unos 446 km de largo y supera los 1.600 m de profundidad. Sus paredes muestran casi 2.000 millones de años de historia geológica.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ca%C3%B1%C3%B3n_(geomorfolog%C3%ADa)"
+      }
+    },
+    {
+      "id": "5H",
+      "numero": 5,
+      "direccion": "H",
+      "fila": 1,
+      "col": 7,
+      "respuesta": "ETNA",
+      "palabra": "Etna",
+      "pista": "Volcán activo de Sicilia",
+      "extracto": "Es uno de los volcanes más activos del mundo y supera los 3.300 m, aunque su altura cambia con las erupciones. En la mitología griega albergaba la fragua de Hefesto.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Etna"
+      }
+    },
+    {
+      "id": "6H",
+      "numero": 6,
+      "direccion": "H",
+      "fila": 2,
+      "col": 0,
+      "respuesta": "ESTAMBUL",
+      "palabra": "Estambul",
+      "pista": "Ciudad repartida entre dos continentes",
+      "extracto": "Antes fue Bizancio y Constantinopla. El estrecho del Bósforo separa su parte europea de la asiática. Es la ciudad más poblada de Turquía, pero no la capital.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Estambul"
+      }
+    },
+    {
+      "id": "7V",
+      "numero": 7,
+      "direccion": "V",
+      "fila": 2,
+      "col": 4,
+      "respuesta": "MADAGASCAR",
+      "palabra": "Madagascar",
+      "pista": "Gran isla africana, hogar de los lémures",
+      "extracto": "Se separó de la India hace unos 88 millones de años. Ese largo aislamiento explica que la mayor parte de su fauna y flora no exista en ningún otro lugar.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Madagascar"
+      }
+    },
+    {
+      "id": "8H",
+      "numero": 8,
+      "direccion": "H",
+      "fila": 4,
+      "col": 0,
+      "respuesta": "FIORDO",
+      "palabra": "Fiordo",
+      "pista": "Valle glaciar inundado por el mar",
+      "extracto": "La palabra viene del noruego. Un glaciar excava un valle profundo y, al retirarse el hielo, lo ocupa el mar. Abundan en Noruega, Chile y Nueva Zelanda.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/fiordo"
+      }
+    },
+    {
+      "id": "9H",
+      "numero": 9,
+      "direccion": "H",
+      "fila": 4,
+      "col": 7,
+      "respuesta": "ATOLON",
+      "palabra": "Atolón",
+      "pista": "Isla de coral en forma de anillo",
+      "extracto": "Charles Darwin propuso su origen: el coral crece alrededor de una isla volcánica que se hunde poco a poco, hasta que solo queda el anillo con una laguna en el centro.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/atol%C3%B3n"
+      }
+    },
+    {
+      "id": "10V",
+      "numero": 10,
+      "direccion": "V",
+      "fila": 5,
+      "col": 6,
+      "respuesta": "TITICACA",
+      "palabra": "Titicaca",
+      "pista": "Lago navegable a unos 3.800 metros de altitud",
+      "extracto": "Lo comparten Perú y Bolivia en pleno altiplano. Los uros viven en islas flotantes que construyen con totora, una planta del propio lago.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Lago_Titicaca"
+      }
+    },
+    {
+      "id": "11V",
+      "numero": 11,
+      "direccion": "V",
+      "fila": 6,
+      "col": 10,
+      "respuesta": "GLACIAR",
+      "palabra": "Glaciar",
+      "pista": "Masa de hielo que se desliza lentamente",
+      "extracto": "Se forma por la acumulación y compactación de nieve durante años. Los glaciares y los casquetes polares guardan más de dos tercios del agua dulce del planeta.",
+      "fuente": {
+        "nombre": "el Diccionario de la RAE",
+        "url": "https://dle.rae.es/glaciar"
+      }
+    },
+    {
+      "id": "12H",
+      "numero": 12,
+      "direccion": "H",
+      "fila": 7,
+      "col": 8,
+      "respuesta": "OSLO",
+      "palabra": "Oslo",
+      "pista": "Capital de Noruega",
+      "extracto": "Se llamó Christiania, y después Kristiania, entre 1624 y 1925. Está al fondo de un fiordo y allí se entrega cada año el Premio Nobel de la Paz.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Oslo"
+      }
+    },
+    {
+      "id": "13H",
+      "numero": 13,
+      "direccion": "H",
+      "fila": 8,
+      "col": 2,
+      "respuesta": "CASPIO",
+      "palabra": "Caspio",
+      "pista": "Mar que en realidad no tiene salida al océano",
+      "extracto": "Es la mayor masa de agua interior del planeta. Lo rodean cinco países: Rusia, Kazajistán, Turkmenistán, Irán y Azerbaiyán.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Mar_Caspio"
+      }
+    },
+    {
+      "id": "14V",
+      "numero": 14,
+      "direccion": "V",
+      "fila": 8,
+      "col": 12,
+      "respuesta": "KENIA",
+      "palabra": "Kenia",
+      "pista": "País africano de la reserva Masái Mara",
+      "extracto": "Lleva el nombre de su montaña más alta, el monte Kenia, segunda cumbre de África. Cada año recibe la gran migración de ñus que llega desde el Serengueti.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Kenia"
+      }
+    },
+    {
+      "id": "15H",
+      "numero": 15,
+      "direccion": "H",
+      "fila": 10,
+      "col": 1,
+      "respuesta": "PANAMA",
+      "palabra": "Panamá",
+      "pista": "País con un canal entre dos océanos",
+      "extracto": "El canal se inauguró en 1914 y evita a los barcos rodear América del Sur. Unas esclusas los elevan hasta el lago Gatún y luego los devuelven al nivel del mar.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Panam%C3%A1"
+      }
+    },
+    {
+      "id": "16H",
+      "numero": 16,
+      "direccion": "H",
+      "fila": 12,
+      "col": 5,
+      "respuesta": "CANBERRA",
+      "palabra": "Canberra",
+      "pista": "Capital de Australia (no es Sídney)",
+      "extracto": "Se construyó desde cero como solución a la rivalidad entre Sídney y Melbourne. La diseñaron los arquitectos Walter Burley Griffin y Marion Mahony Griffin.",
+      "fuente": {
+        "nombre": "Wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Canberra"
+      }
+    }
+  ]
+}
