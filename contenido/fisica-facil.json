@@ -1,0 +1,20 @@
+{
+  "tema": "Física", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Luz", "pista": "Lo que nos permite ver", "wiki": "Luz", "extracto": "Es la parte de la radiación electromagnética que percibe el ojo humano. Está formada por partículas sin masa llamadas fotones y se comporta a la vez como onda y como partícula."},
+    {"palabra": "Newton", "pista": "Formuló la ley de la gravitación universal", "wiki": "Isaac Newton", "extracto": "Este físico inglés sentó en sus Principia las bases de la mecánica clásica. También estudió la naturaleza de la luz y desarrolló el cálculo infinitesimal."},
+    {"palabra": "Gravedad", "pista": "Hace que las cosas caigan", "wiki": "Gravedad", "extracto": "Atrae entre sí a los cuerpos con masa o energía y es una de las cuatro interacciones fundamentales. Einstein la describió como una distorsión del espacio-tiempo."},
+    {"palabra": "Imán", "pista": "Atrae el hierro", "wiki": "Imán", "extracto": "También atrae otros metales, como el cobalto y el níquel. Un golpe fuerte o una temperatura alta pueden hacer que pierda su magnetismo."},
+    {"palabra": "Energía", "pista": "Capacidad para realizar un trabajo", "wiki": "Energía", "extracto": "La palabra viene del griego «enérgeia», actividad. No conviene confundirla con la fuerza: son magnitudes distintas."},
+    {"palabra": "Fuerza", "pista": "Se mide en newtons", "wiki": "Fuerza", "extracto": "Es lo que modifica el movimiento de un cuerpo o lo deforma. Se representa con un vector, porque tiene magnitud y dirección."},
+    {"palabra": "Masa", "pista": "Se mide en kilogramos", "wiki": "Masa", "extracto": "Expresa la resistencia de un cuerpo a cambiar su movimiento. No es lo mismo que el peso, que es una fuerza."},
+    {"palabra": "Calor", "pista": "Pasa de lo caliente a lo frío", "wiki": "Calor", "extracto": "Es energía en tránsito entre dos zonas con distinta temperatura. Una vez dentro de un cuerpo pasa a formar parte de su energía interna."},
+    {"palabra": "Sonido", "pista": "Vibración que percibe el oído", "wiki": "Sonido", "extracto": "El oído humano capta frecuencias de entre 20 y 20.000 hercios. Por encima están los ultrasonidos y, por debajo, los infrasonidos."},
+    {"palabra": "Prisma", "pista": "Separa la luz en colores", "wiki": "Prisma (óptica)", "extracto": "Refracta, refleja y descompone la luz en los colores del arcoíris. Suele tener forma triangular."},
+    {"palabra": "Onda", "pista": "Perturbación que se propaga", "wiki": "Onda", "extracto": "Transporta energía sin transportar materia. Puede viajar por un medio, como el aire o el agua, o por el vacío, como la luz."},
+    {"palabra": "Einstein", "pista": "Autor de la teoría de la relatividad", "wiki": "Albert Einstein", "extracto": "Publicó la relatividad especial en 1905, cuando trabajaba en la Oficina de Patentes de Berna. Había nacido en Ulm, Alemania, en 1879."},
+    {"palabra": "Láser", "pista": "Haz de luz muy concentrado", "wiki": "Láser", "extracto": "Es un acrónimo inglés que significa «amplificación de luz mediante emisión estimulada de radiación». Su luz se mantiene concentrada a grandes distancias."},
+    {"palabra": "Peso", "pista": "Fuerza con que la Tierra nos atrae", "wiki": "Peso", "extracto": "Depende del lugar: en la Luna o en Marte un mismo cuerpo no pesa igual, aunque su masa no cambie. Apunta aproximadamente hacia el centro de la Tierra."},
+    {"palabra": "Vapor", "pista": "Agua en estado gaseoso", "wiki": "Vapor de agua", "extracto": "Es invisible y no huele. Cuando se condensa en gotas diminutas forma la niebla y las nubes."}
+  ]
+}

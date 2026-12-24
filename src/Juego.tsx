@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useReducer, useRef, useState, type CSSProperties } from 'react'
-import { cargar, guardar } from './guardado.ts'
+import { guardar } from './guardado.ts'
 import {
   PENALIZACION,
   casillasFijas,
@@ -11,13 +11,13 @@ import {
   entradaActiva,
   formatoTiempo,
   palabrasConError,
-  partidaNueva,
   tiempoTotal,
+  type Partida,
 } from './partida.ts'
 import type { Crucigrama, Direccion, Entrada } from './tipos.ts'
 import { Ventana } from './Ventana.tsx'
 
-type Abierta = { tipo: 'info'; entrada: Entrada } | { tipo: 'resumen' } | { tipo: 'reiniciar' } | null
+type Abierta = { tipo: 'info'; entrada: Entrada } | { tipo: 'resumen' } | { tipo: 'otra' } | null
 
 const TECLAS = ['QWERTYUIOP', 'ASDFGHJKLÑ', 'ZXCVBNM']
 const FLECHAS: Record<string, [number, number]> = {
@@ -29,9 +29,10 @@ const FLECHAS: Record<string, [number, number]> = {
 const NOMBRE: Record<Direccion, string> = { H: 'Horizontales', V: 'Verticales' }
 
 function MasInfo({ entrada }: { entrada: Entrada }) {
-  const busqueda = `https://www.google.com/search?q=${encodeURIComponent(`${entrada.palabra} geografía`)}`
+  const busqueda = `https://www.google.com/search?q=${encodeURIComponent(entrada.busqueda)}`
   return (
     <>
+      <p className="tema">{entrada.tema}</p>
       <p>{entrada.extracto}</p>
       <p className="enlaces">
         <a href={entrada.fuente.url} target="_blank" rel="noopener noreferrer">
@@ -45,11 +46,17 @@ function MasInfo({ entrada }: { entrada: Entrada }) {
   )
 }
 
-export function Juego({ crucigrama }: { crucigrama: Crucigrama }) {
+interface Props {
+  crucigrama: Crucigrama
+  inicial: Partida
+  alEmpezarOtro: () => void
+}
+
+export function Juego({ crucigrama, inicial, alEmpezarOtro }: Props) {
   const tablero = useMemo(() => crearTablero(crucigrama), [crucigrama])
   const reductor = useMemo(() => crearReductor(crucigrama, tablero), [crucigrama, tablero])
   const [{ partida, cursor }, enviar] = useReducer(reductor, null, () => ({
-    partida: cargar(crucigrama) ?? partidaNueva(),
+    partida: inicial,
     cursor: cursorEn(crucigrama.entradas[0]!),
   }))
 
@@ -180,7 +187,7 @@ export function Juego({ crucigrama }: { crucigrama: Crucigrama }) {
           ← Crucigramas
         </a>
         <h1>
-          {crucigrama.tema} <span>{crucigrama.nivel}</span>
+          Crucigrama <span>{crucigrama.nivel}</span>
         </h1>
         <div className="reloj">
           <button
@@ -255,8 +262,8 @@ export function Juego({ crucigrama }: { crucigrama: Crucigrama }) {
                 </button>
               </>
             )}
-            <button type="button" onClick={() => setAbierta({ tipo: 'reiniciar' })}>
-              Reiniciar
+            <button type="button" onClick={() => (partida.terminada ? alEmpezarOtro() : setAbierta({ tipo: 'otra' }))}>
+              Nueva partida
             </button>
           </div>
         </section>
@@ -314,25 +321,21 @@ export function Juego({ crucigrama }: { crucigrama: Crucigrama }) {
       )}
 
       {abierta?.tipo === 'info' && (
-        <Ventana titulo={abierta.entrada.palabra} alCerrar={() => setAbierta(null)}>
+        <Ventana titulo={abierta.entrada.titulo} alCerrar={() => setAbierta(null)}>
           <MasInfo entrada={abierta.entrada} />
         </Ventana>
       )}
 
-      {abierta?.tipo === 'reiniciar' && (
-        <Ventana titulo="¿Empezar de nuevo?" alCerrar={() => setAbierta(null)}>
-          <p>Se borrarán las letras y el tiempo de este crucigrama.</p>
+      {abierta?.tipo === 'otra' && (
+        <Ventana titulo="¿Empezar otro crucigrama?" alCerrar={() => setAbierta(null)}>
+          <p>Tendrá otras palabras. Este crucigrama y tu avance en él se perderán.</p>
           <div className="acciones">
             <button
               type="button"
               className="principal"
-              onClick={() => {
-                enviar({ tipo: 'reiniciar' })
-                setPausado(false)
-                setAbierta(null)
-              }}
+              onClick={alEmpezarOtro}
             >
-              Reiniciar
+              Nueva partida
             </button>
             <button type="button" onClick={() => setAbierta(null)}>
               Seguir con esta partida
@@ -354,15 +357,18 @@ export function Juego({ crucigrama }: { crucigrama: Crucigrama }) {
             {crucigrama.entradas.map((e) => (
               <details key={e.id}>
                 <summary>
-                  <b>{e.palabra}</b> {e.pista}
+                  <b>{e.titulo}</b>: {e.pista}
                 </summary>
                 <MasInfo entrada={e} />
               </details>
             ))}
           </div>
           <div className="acciones">
-            <a className="boton principal" href="#/">
-              Elegir otro crucigrama
+            <button type="button" className="principal" onClick={alEmpezarOtro}>
+              Nueva partida
+            </button>
+            <a className="boton" href="#/">
+              Elegir nivel
             </a>
           </div>
         </Ventana>

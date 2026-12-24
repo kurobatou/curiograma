@@ -1,4 +1,4 @@
-import type { Direccion } from '../src/tipos.ts'
+import type { Direccion } from './tipos.ts'
 
 export interface Colocada {
   respuesta: string
@@ -13,6 +13,8 @@ interface Opciones {
   maximo: number
   intentos: number
   semilla: number
+  /** Tema de cada respuesta: la cuadrícula reparte las palabras entre todos. */
+  temaDe: (respuesta: string) => string
 }
 
 /** Generador pseudoaleatorio (mulberry32): misma semilla, misma cuadrícula. */
@@ -103,9 +105,11 @@ function mejorHueco(t: Tablero, respuesta: string, azar: () => number) {
   return mejor
 }
 
-/** Prueba muchas cuadrículas al azar y devuelve la de más palabras y más cruces. */
+/** Prueba muchas cuadrículas al azar y devuelve la de más palabras, más cruces y temas más parejos. */
 export function generarCuadricula(respuestas: string[], o: Opciones): Colocada[] {
   const azar = crearAzar(o.semilla)
+  const temas = [...new Set(respuestas.map(o.temaDe))]
+  const tope = Math.ceil(o.maximo / temas.length)
   let mejor: { valor: number; colocadas: Colocada[] } | null = null
 
   for (let intento = 0; intento < o.intentos; intento++) {
@@ -117,7 +121,14 @@ export function generarCuadricula(respuestas: string[], o: Opciones): Colocada[]
       .sort((a, b) => b.orden - a.orden)
       .map((x) => x.r)
 
+    // Cada intento sortea unas pocas candidatas por tema; así rinde igual aunque el banco crezca.
+    const sorteadas = new Map(temas.map((tema) => [tema, 0]))
+    const usadas = new Map(sorteadas)
+    const sumar = (m: Map<string, number>, r: string) => m.set(o.temaDe(r), m.get(o.temaDe(r))! + 1)
+    pendientes = pendientes.filter((r) => sumar(sorteadas, r).get(o.temaDe(r))! <= tope * 3)
+
     const primera = pendientes.shift()!
+    sumar(usadas, primera)
     t.poner(
       {
         respuesta: primera,
@@ -133,20 +144,23 @@ export function generarCuadricula(respuestas: string[], o: Opciones): Colocada[]
       avance = false
       const siguientes: string[] = []
       for (const r of pendientes) {
+        if (usadas.get(o.temaDe(r))! >= tope) continue
         const hueco = t.colocadas.length < o.maximo ? mejorHueco(t, r, azar) : null
         if (hueco) {
           t.poner(hueco.p, hueco.cruces)
+          sumar(usadas, r)
           avance = true
         } else siguientes.push(r)
       }
       pendientes = siguientes
     }
 
-    if (t.colocadas.length < o.minimo) continue
-    const valor = t.colocadas.length + t.cruces * 1.5
+    const cuentas = [...usadas.values()]
+    const desnivel = Math.max(0, Math.max(...cuentas) - Math.min(...cuentas) - 1)
+    const faltan = Math.max(0, o.minimo - t.colocadas.length)
+    const valor = t.colocadas.length + t.cruces * 1.5 - (desnivel + faltan) * 8
     if (!mejor || valor > mejor.valor) mejor = { valor, colocadas: t.colocadas }
   }
 
-  if (!mejor) throw new Error(`No se logró colocar ${o.minimo} palabras en ${o.lado}×${o.lado}`)
-  return mejor.colocadas
+  return mejor!.colocadas
 }

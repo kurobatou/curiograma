@@ -1,16 +1,14 @@
-import { useEffect, useState } from 'react'
-import dificil from './crucigramas/geografia-dificil.json'
-import facil from './crucigramas/geografia-facil.json'
-import medio from './crucigramas/geografia-medio.json'
+import { useEffect, useReducer, useState } from 'react'
+import { NIVELES } from './armar.ts'
+import { juegoDe, juegoNuevo } from './guardado.ts'
 import { Inicio } from './Inicio.tsx'
 import { Juego } from './Juego.tsx'
-import type { Crucigrama } from './tipos.ts'
 
-const crucigramas = [facil, medio, dificil] as Crucigrama[]
 const idDeLaUrl = () => location.hash.replace(/^#\/?/, '')
 
 export function App() {
   const [id, setId] = useState(idDeLaUrl)
+  const [, refrescar] = useReducer((n: number) => n + 1, 0)
 
   useEffect(() => {
     const alCambiar = () => {
@@ -21,10 +19,25 @@ export function App() {
     return () => removeEventListener('hashchange', alCambiar)
   }, [])
 
-  const actual = crucigramas.find((c) => c.id === id)
+  const actual = NIVELES.find((n) => n.id === id)
   useEffect(() => {
-    document.title = actual ? `${actual.tema}, ${actual.nivel.toLowerCase()} · Crucigrama` : 'Crucigrama'
+    document.title = actual ? `${actual.nivel} · Crucigrama` : 'Crucigrama'
   }, [actual])
 
-  return actual ? <Juego key={actual.id} crucigrama={actual} /> : <Inicio crucigramas={crucigramas} />
+  const empezarOtro = (nivel: string) => {
+    juegoNuevo(nivel)
+    location.hash = `#/${nivel}`
+    refrescar()
+  }
+
+  if (!actual) return <Inicio juegos={NIVELES.map((n) => juegoDe(n.id))} alEmpezarOtro={empezarOtro} />
+  const juego = juegoDe(actual.id)
+  return (
+    <Juego
+      key={`${actual.id}-${juego.crucigrama.semilla}`}
+      crucigrama={juego.crucigrama}
+      inicial={juego.partida}
+      alEmpezarOtro={() => empezarOtro(actual.id)}
+    />
+  )
 }

@@ -1,0 +1,21 @@
+{
+  "tema": "Personalidades", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Messi", "pista": "Futbolista argentino ídolo del Barcelona", "wiki": "Lionel Messi", "extracto": "Nació en Rosario en 1987. Con el Barcelona ganó 34 títulos, entre ellos diez de La Liga y cuatro de la Liga de Campeones."},
+    {"palabra": "Frida", "pista": "Nombre de la pintora mexicana Kahlo", "wiki": "Frida Kahlo", "extracto": "Pintó unas 150 obras, sobre todo autorretratos. Un grave accidente de autobús en su juventud la obligó a pasar largos periodos en cama y a someterse a muchas operaciones."},
+    {"palabra": "Picasso", "pista": "Pintor malagueño creador del cubismo", "wiki": "Pablo Picasso", "extracto": "Desarrolló el cubismo junto con Georges Braque. Además de pintar hizo esculturas, grabados, cerámica y escenografías. Murió en Francia en 1973."},
+    {"palabra": "Shakira", "pista": "Cantante colombiana de Barranquilla", "wiki": "Shakira", "extracto": "Nació en 1977 y debutó en los años noventa. Además de cantar, compone, produce y baila. Se la ha llamado «la reina de la música latina»."},
+    {"palabra": "Pelé", "pista": "Futbolista brasileño con tres Mundiales", "wiki": "Pelé", "extracto": "Se llamaba Edson Arantes do Nascimento. Jugó su primer Mundial en Suecia, en 1958, con 17 años. Murió en São Paulo en 2022."},
+    {"palabra": "Gandhi", "pista": "Líder pacifista de la independencia de la India", "wiki": "Mahatma Gandhi", "extracto": "Practicó la desobediencia civil no violenta contra el dominio británico. «Mahatma» es un título honorífico que significa «alma grande»."},
+    {"palabra": "Mandela", "pista": "Primer presidente negro de Sudáfrica", "wiki": "Nelson Mandela", "extracto": "Gobernó de 1994 a 1999, tras ser el primero elegido por sufragio universal en su país. Dedicó su mandato a desmontar la herencia del apartheid."},
+    {"palabra": "Chaplin", "pista": "Actor del cine mudo que creó a Charlot", "wiki": "Charles Chaplin", "extracto": "Nació en Londres en 1889 y tuvo una infancia de pobreza. Su carrera como actor, cineasta y compositor abarcó más de 75 años."},
+    {"palabra": "Disney", "pista": "Pionero estadounidense de los dibujos animados", "wiki": "Walt Disney", "extracto": "Ostenta el récord de premios Óscar: ganó veintidós y reunió cincuenta y nueve nominaciones. Nació en Chicago en 1901."},
+    {"palabra": "Elvis", "pista": "Nombre del rey del rock and roll", "wiki": "Elvis Presley", "extracto": "Nació en Tupelo, Misisipi, y empezó su carrera en Memphis en 1954. Fue uno de los creadores del rockabilly, un estilo de ritmo rápido."},
+    {"palabra": "Maradona", "pista": "El 10 argentino del Mundial de 1986", "wiki": "Diego Maradona", "extracto": "Fue designado mejor jugador de aquel torneo. Jugaba de mediocampista ofensivo o delantero, y después fue entrenador. Murió en 2020."},
+    {"palabra": "Dalí", "pista": "Pintor surrealista de Figueras", "wiki": "Salvador Dalí", "extracto": "Es conocido por sus imágenes oníricas. Además de pintar fue escultor, escenógrafo y escritor, y trabajó en cine y fotografía."},
+    {"palabra": "Nadal", "pista": "Tenista español, rey de Roland Garros", "wiki": "Rafael Nadal", "extracto": "Ganó catorce veces el torneo de París, más que nadie. Suma 22 títulos de Grand Slam. Nació en Manacor, Mallorca, en 1986."},
+    {"palabra": "Bolt", "pista": "El velocista más rápido de la historia", "wiki": "Usain Bolt", "extracto": "Este jamaicano batió los récords mundiales de 100 y 200 metros. Ganó ocho oros olímpicos y once títulos mundiales. Su apodo significa «relámpago»."},
+    {"palabra": "Obama", "pista": "Presidente de Estados Unidos de 2009 a 2017", "wiki": "Barack Obama", "extracto": "Fue el primer afroestadounidense en ocupar el cargo. Nació en Honolulu en 1961 y antes había sido senador por Illinois."},
+    {"palabra": "Mozart", "pista": "Compositor de Salzburgo", "wiki": "Wolfgang Amadeus Mozart", "extracto": "Es uno de los maestros del clasicismo. Murió en Viena a los 35 años y dejó más de seiscientas obras de casi todos los géneros de su época."}
+  ]
+}

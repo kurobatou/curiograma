@@ -1,7 +1,8 @@
 // Comprueba que los artículos de Wikipedia de contenido/*.json existan.
 // Uso: npm run verificar [-- --resumen]   (--resumen imprime el inicio de cada artículo para contrastar datos)
 // La RAE rechaza consultas automáticas: sus enlaces solo se listan para revisarlos a mano.
-import { fuenteDe, leerContenidos } from './contenido.ts'
+import { fuenteDe } from '../src/armar.ts'
+import { leerContenidos } from './contenido.ts'
 
 interface Respuesta {
   query: {
@@ -18,16 +19,25 @@ const problemas: string[] = []
 
 for (let i = 0; i < deWiki.length; i += 20) {
   const lote = deWiki.slice(i, i + 20)
+  if (i) await new Promise((r) => setTimeout(r, 2500)) // sin prisa: Wikipedia limita el ritmo
   const consulta = new URLSearchParams({
     action: 'query', format: 'json', formatversion: '2', redirects: '1',
     prop: 'extracts|pageprops', ppprop: 'disambiguation',
     exintro: '1', explaintext: '1', exlimit: '20',
     titles: lote.map((p) => p.wiki).join('|'),
   })
-  const r = await fetch(`https://es.wikipedia.org/w/api.php?${consulta}`, {
-    headers: { 'User-Agent': 'verificador-enlaces/0.1' },
-    signal: AbortSignal.timeout(20000),
-  })
+  const pedir = () =>
+    fetch(`https://es.wikipedia.org/w/api.php?${consulta}`, {
+      headers: { 'User-Agent': 'verificador-enlaces/0.1' },
+      signal: AbortSignal.timeout(20000),
+    })
+  let r = await pedir()
+  for (let intento = 0; r.status === 429 && intento < 5; intento++) {
+    const segundos = Math.max(15, Number(r.headers.get('retry-after')) || 0)
+    console.log(`Wikipedia pide esperar; sigo en ${segundos} s`)
+    await new Promise((listo) => setTimeout(listo, segundos * 1000))
+    r = await pedir()
+  }
   if (!r.ok) throw new Error(`Wikipedia respondió ${r.status}; vuelve a intentarlo en unos minutos`)
   const { query } = (await r.json()) as Respuesta
   const paso = new Map([...(query.normalized ?? []), ...(query.redirects ?? [])].map((x) => [x.from, x.to]))

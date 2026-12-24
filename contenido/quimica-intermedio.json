@@ -1,0 +1,28 @@
+{
+  "tema": "Química", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Hidrógeno", "pista": "El elemento más ligero", "wiki": "Hidrógeno", "extracto": "Su nombre significa «que produce agua», porque la forma al reaccionar con el oxígeno. Es inflamable y solo se vuelve líquido cerca de los 253 °C bajo cero."},
+    {"palabra": "Mercurio", "pista": "Metal líquido a temperatura ambiente", "wiki": "Mercurio (elemento)", "extracto": "También se llamó azogue y plata líquida. Entre los elementos, solo el bromo comparte con él ser líquido en condiciones estándar, y no es un metal."},
+    {"palabra": "Molécula", "pista": "Grupo de átomos unidos por enlaces", "wiki": "Molécula", "extracto": "Es eléctricamente neutra y tiene al menos dos átomos. Su nombre es un diminutivo del latín «moles», masa."},
+    {"palabra": "Amoníaco", "pista": "Gas de olor penetrante, NH₃", "wiki": "Amoníaco", "extracto": "Es un compuesto de nitrógeno esencial para fabricar fertilizantes. También se usa en la síntesis de fármacos y en limpiadores de cocina."},
+    {"palabra": "Etanol", "pista": "El alcohol de las bebidas", "wiki": "Etanol", "extracto": "También se llama alcohol etílico. Es un líquido incoloro y muy inflamable que hierve a 78,4 °C y se mezcla con el agua en cualquier proporción."},
+    {"palabra": "Catalizador", "pista": "Acelera una reacción sin consumirse", "wiki": "Catálisis", "extracto": "Su masa no cambia durante la reacción, a diferencia de la de los reactivos. Las sustancias que lo desactivan se llaman inhibidores."},
+    {"palabra": "Isótopo", "pista": "Átomo del mismo elemento con distintos neutrones", "wiki": "Isótopo", "extracto": "El nombre significa «en el mismo lugar» en griego, porque todos ocupan la misma casilla de la tabla periódica. Tienen igual número de protones."},
+    {"palabra": "Nitrógeno", "pista": "Forma el 78 % del aire", "wiki": "Nitrógeno", "extracto": "Antiguamente se llamaba ázoe. Es el elemento de número atómico 7 y, en condiciones normales, forma moléculas de dos átomos."},
+    {"palabra": "Polímero", "pista": "Cadena de muchas unidades repetidas", "wiki": "Polímero", "extracto": "Se forma al unir moléculas sencillas llamadas monómeros. Hay polímeros sintéticos, como el polietileno, y naturales, como el ADN y las proteínas."},
+    {"palabra": "Sodio", "pista": "Metal que reacciona con violencia en el agua", "wiki": "Sodio", "extracto": "Humphry Davy lo aisló en 1807. Es blando, plateado y arde con llama amarilla. Su símbolo, Na, viene del latín «natrium»."},
+    {"palabra": "Ozono", "pista": "Gas de tres átomos de oxígeno", "wiki": "Ozono", "extracto": "A temperatura ambiente desprende olor y suele ser incoloro, aunque en grandes concentraciones se ve azulado. Respirarlo en exceso irrita los ojos y la garganta."},
+    {"palabra": "Grafito", "pista": "Carbono de la mina de los lápices", "wiki": "Grafito", "extracto": "Su nombre viene del verbo griego que significa «escribir». Lo nombró Abraham Gottlob Werner en 1789. También se conoce como plombagina."},
+    {"palabra": "Bronce", "pista": "Mezcla de cobre y estaño", "wiki": "Bronce", "extracto": "Fue la primera aleación importante de la humanidad y da nombre a una edad de la prehistoria. Durante milenios sirvió para fabricar armas y utensilios."},
+    {"palabra": "Aleación", "pista": "Mezcla homogénea con al menos un metal", "wiki": "Aleación", "extracto": "Sus propiedades suelen ser muy distintas de las de sus componentes por separado. A veces basta añadir una cantidad muy pequeña de uno de ellos."},
+    {"palabra": "Cloro", "pista": "Halógeno que desinfecta las piscinas", "wiki": "Cloro", "extracto": "Puro es un gas tóxico amarillo verdoso, unas 2,5 veces más pesado que el aire. Aun así, es un elemento esencial para muchas formas de vida."},
+    {"palabra": "Mendeléyev", "pista": "Creador ruso de la tabla periódica", "wiki": "Dmitri Mendeléyev", "extracto": "Publicó su primera versión en 1869, tras descubrir el patrón que siguen las propiedades de los elementos. Había nacido en Tobolsk en 1834."},
+    {"palabra": "Lavoisier", "pista": "Padre francés de la química moderna", "wiki": "Antoine Lavoisier", "extracto": "Estudió la combustión, la respiración y la conservación de la masa. Murió en París en 1794, durante la Revolución francesa."},
+    {"palabra": "Covalente", "pista": "Enlace en el que se comparten electrones", "wiki": "Enlace covalente", "extracto": "Suele darse entre átomos no metálicos, que así completan su última capa. Para que se forme, sus electronegatividades no deben ser muy distintas."},
+    {"palabra": "Electrón", "pista": "Partícula de carga negativa", "wiki": "Electrón", "extracto": "Su nombre viene de la palabra griega para el ámbar. Su masa es unas 1.836 veces menor que la del protón, y su antipartícula es el positrón."},
+    {"palabra": "Metano", "pista": "El hidrocarburo más sencillo, CH₄", "wiki": "Metano", "extracto": "Se produce en la naturaleza al descomponerse las plantas sin oxígeno, y el proceso se aprovecha para obtener biogás. Es incoloro e inodoro."},
+    {"palabra": "Silicio", "pista": "Elemento de símbolo Si", "wiki": "Silicio", "extracto": "Es el segundo elemento más abundante de la corteza terrestre, después del oxígeno. Es un metaloide y su nombre viene del latín «sílex»."},
+    {"palabra": "Yodo", "pista": "Halógeno de nombre violeta", "wiki": "Yodo", "extracto": "Su nombre viene del griego «violeta». El cuerpo lo necesita en pequeñas cantidades, y se emplea en medicina, fotografía y como colorante."},
+    {"palabra": "Calcio", "pista": "Metal presente en huesos y conchas", "wiki": "Calcio", "extracto": "Es el quinto elemento más abundante de la corteza terrestre. Su nombre viene del latín «calx», cal."}
+  ]
+}

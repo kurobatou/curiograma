@@ -48,13 +48,14 @@ a { color: var(--enlace); }
 .inicio { max-width: 64rem; margin: 0 auto; padding: clamp(2rem, 7vw, 5rem) 1.25rem 3rem; }
 .inicio h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); font-weight: 850; letter-spacing: -0.035em; line-height: 1; }
 .entrada-texto { max-width: 34rem; margin-top: 1rem; font-size: 1.15rem; color: var(--tenue); }
-.inicio h2 { margin: 3rem 0 1rem; font-size: 1.4rem; }
-.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
+.tema { color: var(--tenue); font-weight: 700; }
+.tarjetas { margin-top: 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
 .tarjeta {
   display: flex; flex-direction: column; overflow: hidden;
-  color: inherit; text-decoration: none;
   background: var(--hoja); border: 1px solid var(--linea); border-radius: 10px;
 }
+.tarjeta a { display: flex; flex-direction: column; flex: 1; color: inherit; text-decoration: none; }
+.tarjeta > button { margin: 0 1.1rem 1.1rem; align-self: flex-start; }
 .tarjeta:hover { border-color: var(--enlace); }
 .miniatura { width: 100%; height: 13rem; padding: 0.75rem; background: var(--mar); }
 .miniatura rect { fill: #fff; }

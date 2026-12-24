@@ -1,0 +1,29 @@
+{
+  "tema": "Personalidades", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Cervantes", "pista": "Autor del Quijote", "wiki": "Miguel de Cervantes", "extracto": "Publicó su novela en dos partes, en 1605 y 1615. Muchos la consideran la primera novela moderna. También fue poeta, dramaturgo y soldado."},
+    {"palabra": "García Márquez", "pista": "Nobel colombiano al que llamaban Gabo", "wiki": "Gabriel García Márquez", "extracto": "Nació en Aracataca en 1927. Abandonó la carrera de Derecho para dedicarse a la literatura y trabajó como periodista. Recibió el Nobel en 1982."},
+    {"palabra": "Borges", "pista": "Autor argentino de El Aleph", "wiki": "Jorge Luis Borges", "extracto": "Sus cuentos hablan de sueños, laberintos, bibliotecas y espejos. Nació en Buenos Aires en 1899 y murió en Ginebra en 1986."},
+    {"palabra": "Neruda", "pista": "Poeta chileno, Nobel en 1971", "wiki": "Pablo Neruda", "extracto": "Era el seudónimo de Ricardo Eliécer Neftalí Reyes Basoalto, y acabó siendo su nombre legal. También fue senador y embajador en Francia."},
+    {"palabra": "Mistral", "pista": "Poeta chilena, Nobel en 1945", "wiki": "Gabriela Mistral", "extracto": "Se llamaba Lucila Godoy Alcayaga. Fue la primera persona de las letras latinoamericanas en ganar el Nobel. También fue profesora y diplomática."},
+    {"palabra": "Earhart", "pista": "Aviadora que cruzó sola el Atlántico", "wiki": "Amelia Earhart", "extracto": "Fue la primera mujer en lograrlo. Desapareció el 2 de julio de 1937. Ayudó a fundar una organización de mujeres piloto."},
+    {"palabra": "Armstrong", "pista": "Primer ser humano en pisar la Luna", "wiki": "Neil Armstrong", "extracto": "Lo hizo en 1969 como comandante del Apolo 11. Antes había sido piloto naval en la guerra de Corea, y también fue profesor universitario."},
+    {"palabra": "Gagarin", "pista": "Primer hombre en el espacio", "wiki": "Yuri Gagarin", "extracto": "Completó una órbita a la Tierra en la cápsula Vostok 1 el 12 de abril de 1961. Murió en 1968, a los 34 años."},
+    {"palabra": "Hitchcock", "pista": "Maestro británico del suspense", "wiki": "Alfred Hitchcock", "extracto": "Tras triunfar en el cine británico se trasladó a Hollywood en 1939. Innovó en el uso de la cámara a lo largo de una carrera de más de medio siglo."},
+    {"palabra": "Kubrick", "pista": "Cineasta neoyorquino célebre por su precisión", "wiki": "Stanley Kubrick", "extracto": "De joven se ganó la vida vendiendo fotografías. Sus películas destacan por su cuidada técnica y su carga simbólica. Murió en 1999."},
+    {"palabra": "Spielberg", "pista": "Director de Tiburón y E. T.", "wiki": "Steven Spielberg", "extracto": "También dirigió la franquicia de Indiana Jones. Nació en Cincinnati en 1946 y fue uno de los pioneros del Nuevo Hollywood."},
+    {"palabra": "Jordan", "pista": "Leyenda del baloncesto en los Chicago Bulls", "wiki": "Michael Jordan", "extracto": "Ganó seis anillos con los Bulls. Promedió 30,1 puntos por partido, la media más alta de la historia de la liga. Se retiró definitivamente en 2003."},
+    {"palabra": "Phelps", "pista": "Nadador con 28 medallas olímpicas", "wiki": "Michael Phelps", "extracto": "Es el deportista olímpico más condecorado, con 23 oros. Ocho de ellos los ganó en unos mismos Juegos, los de Pekín 2008."},
+    {"palabra": "Federer", "pista": "Tenista suizo, ocho veces campeón en Wimbledon", "wiki": "Roger Federer", "extracto": "Nació en Basilea en 1981 y ganó 20 torneos de Grand Slam. También conquistó seis veces las ATP Finals."},
+    {"palabra": "Madonna", "pista": "La reina del pop", "wiki": "Madonna", "extracto": "Nació en Bay City, Míchigan, en 1958. Es conocida por reinventarse continuamente y por el control creativo de su música y su imagen."},
+    {"palabra": "Bowie", "pista": "Músico británico innovador de los setenta", "wiki": "David Bowie", "extracto": "Se llamaba David Robert Jones y nació en el barrio londinense de Brixton. También fue actor y productor. Murió en Nueva York en 2016."},
+    {"palabra": "Chanel", "pista": "Diseñadora francesa que renovó la moda", "wiki": "Coco Chanel", "extracto": "Se llamaba Gabrielle. Es la única persona de la moda en la lista de los cien personajes más influyentes del siglo XX de la revista Time."},
+    {"palabra": "Gaudí", "pista": "Arquitecto del modernismo catalán", "wiki": "Antoni Gaudí", "extracto": "Rara vez dibujaba planos detallados: prefería trabajar con maquetas tridimensionales. Murió en Barcelona en 1926."},
+    {"palabra": "Darwin", "pista": "Naturalista que explicó la selección natural", "wiki": "Charles Darwin", "extracto": "Publicó El origen de las especies en 1859. Alfred Russel Wallace llegó a la misma idea de forma independiente."},
+    {"palabra": "Curie", "pista": "Científica polaca con dos premios Nobel", "wiki": "Marie Curie", "extracto": "Pionera de la radiactividad, los ganó en Física y en Química. Fue la primera profesora de la Universidad de París."},
+    {"palabra": "Jobs", "pista": "Cofundador de Apple", "wiki": "Steve Jobs", "extracto": "Creó la empresa en 1976 con Steve Wozniak y Ronald Wayne. También fue el mayor accionista individual de Disney. Murió en 2011."},
+    {"palabra": "Hawking", "pista": "Físico británico que estudió los agujeros negros", "wiki": "Stephen Hawking", "extracto": "Predijo que emiten radiación, hoy conocida por su nombre. Con Roger Penrose elaboró teoremas sobre las singularidades del espacio-tiempo."},
+    {"palabra": "Mercury", "pista": "Vocalista de Queen", "wiki": "Freddie Mercury", "extracto": "Se llamaba Farrokh Bulsara y nació en Zanzíbar en 1946. Era conocido por su presencia en el escenario y su amplio rango vocal."},
+    {"palabra": "Lennon", "pista": "Beatle nacido en Liverpool en 1940", "wiki": "John Lennon", "extracto": "Fundó la banda y compuso gran parte de sus canciones con Paul McCartney. También destacó como activista. Murió en Nueva York en 1980."}
+  ]
+}

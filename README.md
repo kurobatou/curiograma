@@ -7,13 +7,12 @@ Crucigramas para aprender mientras uno se distrae. Al descubrir una palabra apar
 | `npm run dev` | Abre el juego en modo desarrollo |
 | `npm run build` | Genera el sitio estático en `dist/` |
 | `npm test` | Valida las cuadrículas y la lógica del juego |
-| `npm run generar` | Crea las cuadrículas a partir de `contenido/`. Con `-- 7` usa otra semilla y salen distintas |
 | `npm run verificar` | Comprueba que los artículos de Wikipedia existan |
 
-## Añadir un crucigrama
+## Cómo se arman
 
-1. Crear `contenido/<id>.json` con más palabras candidatas de las necesarias. Cada una lleva `palabra`, `pista`, `extracto` y una fuente: `wiki` (título del artículo) o `rae` (entrada del diccionario).
-2. Ejecutar `npm run verificar`, `npm run generar` y `npm test`.
-3. Importarlo en `src/App.tsx`.
+Hay tres niveles: fácil, intermedio y difícil. Cada partida nueva arma en el navegador un crucigrama distinto que mezcla todos los temas de forma pareja y evita las palabras de las últimas partidas.
 
-Regenerar una cuadrícula con otra forma descarta las partidas guardadas de ese crucigrama.
+`contenido/<tema>-<nivel>.json` es el banco de palabras. Cada una lleva `palabra`, `pista`, `extracto` y una fuente: `wiki` (título del artículo) o `rae` (entrada del diccionario). El tamaño de cada nivel está en `src/armar.ts`.
+
+Para añadir palabras o temas: editar o crear archivos del banco y ejecutar `npm run verificar` y `npm test`. Las pruebas esperan cinco temas.

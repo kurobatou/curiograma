@@ -47,7 +47,6 @@ export type Accion =
   | { tipo: 'revelarLetra' }
   | { tipo: 'revelarPalabra' }
   | { tipo: 'segundo' }
-  | { tipo: 'reiniciar' }
 
 export const clave = (fila: number, col: number) => `${fila},${col}`
 
@@ -201,8 +200,6 @@ export function crearReductor(c: Crucigrama, t: Tablero) {
       }
       case 'segundo':
         return partida.terminada ? estado : { cursor, partida: { ...partida, segundos: partida.segundos + 1 } }
-      case 'reiniciar':
-        return { partida: partidaNueva(), cursor: cursorEn(c.entradas[0]!) }
     }
   }
 }

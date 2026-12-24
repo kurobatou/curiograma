@@ -1,5 +1,5 @@
 {
-  "id": "geografia-medio", "tema": "Geografía", "nivel": "Medio", "lado": 13, "minimo": 15, "maximo": 18,
+  "tema": "Geografía", "nivel": "Intermedio",
   "palabras": [
     { "palabra": "Danubio", "pista": "Río que pasa por Viena, Budapest y Belgrado", "wiki": "Danubio", "extracto": "Nace en la Selva Negra alemana y desemboca en el mar Negro tras unos 2.850 km. Pasa por diez países y cuatro capitales: Viena, Bratislava, Budapest y Belgrado." },
     { "palabra": "Himalaya", "pista": "Cordillera cuyo nombre significa «morada de la nieve»", "wiki": "Himalaya", "extracto": "Su nombre viene del sánscrito. Se formó por el choque de la placa india con la euroasiática, un proceso que continúa hoy." },

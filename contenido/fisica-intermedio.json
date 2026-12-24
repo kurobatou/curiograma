@@ -1,0 +1,29 @@
+{
+  "tema": "Física", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Inercia", "pista": "Resistencia a cambiar de movimiento", "wiki": "Inercia", "extracto": "Por ella un cuerpo sigue en reposo o en línea recta a velocidad constante mientras ninguna fuerza actúe sobre él."},
+    {"palabra": "Fricción", "pista": "Fuerza que frena el roce entre superficies", "wiki": "Fricción", "extracto": "La estática impide que un cuerpo empiece a deslizarse; la cinética actúa cuando ya se desliza. Se debe sobre todo a irregularidades microscópicas."},
+    {"palabra": "Fotón", "pista": "Partícula de luz", "wiki": "Fotón", "extracto": "Transporta todas las formas de radiación electromagnética, de los rayos gamma a las ondas de radio. No tiene masa y viaja en el vacío a velocidad constante."},
+    {"palabra": "Galileo", "pista": "Astrónomo de Pisa que mejoró el telescopio", "wiki": "Galileo Galilei", "extracto": "Apoyó de forma decisiva las ideas de Copérnico. Se lo ha llamado padre de la astronomía, de la física y de la ciencia modernas. Murió en 1642."},
+    {"palabra": "Entropía", "pista": "Magnitud que crece en los procesos irreversibles", "wiki": "Entropía", "extracto": "Se representa con la letra S. En un sistema aislado aumenta con los procesos naturales, y se relaciona con el número de estados microscópicos posibles."},
+    {"palabra": "Protón", "pista": "Partícula positiva del núcleo", "wiki": "Protón", "extracto": "Su nombre significa «primero» en griego. Su masa es 1.836 veces la del electrón. Se creyó elemental, pero hoy se sabe que está hecho de otras partículas."},
+    {"palabra": "Neutrón", "pista": "Partícula del núcleo sin carga", "wiki": "Neutrón", "extracto": "Está formado por tres quarks cuyas cargas se compensan. Aparece en casi todos los átomos, salvo en la forma más simple del hidrógeno."},
+    {"palabra": "Voltio", "pista": "Unidad del potencial eléctrico", "wiki": "Voltio", "extracto": "Honra al italiano Alessandro Volta, que en 1800 dio a conocer la pila, el primer generador químico de corriente continua."},
+    {"palabra": "Amperio", "pista": "Unidad de la corriente eléctrica", "wiki": "Amperio", "extracto": "Es una de las unidades básicas del Sistema Internacional. Recuerda al físico y matemático francés André-Marie Ampère."},
+    {"palabra": "Julio", "pista": "Unidad de energía con nombre de mes", "wiki": "Julio (unidad)", "extracto": "Es el trabajo que hace una fuerza de un newton a lo largo de un metro. En inglés se llama «joule», y su símbolo es J."},
+    {"palabra": "Marea", "pista": "Subida y bajada del mar por la Luna", "wiki": "Marea", "extracto": "La provoca la atracción gravitatoria de la Luna y el Sol sobre la Tierra. También afecta, aunque se note menos, a la parte sólida del planeta y a la atmósfera."},
+    {"palabra": "Velocidad", "pista": "Cambio de posición por unidad de tiempo", "wiki": "Velocidad", "extracto": "Se mide en metros por segundo. En física incluye la dirección: dos coches a la misma rapidez en sentidos opuestos tienen velocidades distintas."},
+    {"palabra": "Aceleración", "pista": "Variación de la rapidez con el tiempo", "wiki": "Aceleración", "extracto": "Es directamente proporcional a la fuerza neta que recibe un cuerpo, según la segunda ley de Newton. Se representa con un vector."},
+    {"palabra": "Presión", "pista": "Fuerza por unidad de superficie", "wiki": "Presión", "extracto": "Se mide en pascales: uno equivale a un newton sobre un metro cuadrado. En el sistema anglosajón se usa el psi."},
+    {"palabra": "Densidad", "pista": "Masa contenida en un volumen", "wiki": "Densidad", "extracto": "Se representa con la letra griega ro. Sus unidades en el Sistema Internacional son los kilogramos por metro cúbico."},
+    {"palabra": "Refracción", "pista": "Hace que un lápiz en agua parezca roto", "wiki": "Refracción", "extracto": "Es el cambio de dirección y velocidad de la luz al pasar de un medio a otro. También ocurre entre capas de aire a distinta temperatura."},
+    {"palabra": "Radar", "pista": "Detecta aviones con ondas de radio", "wiki": "Radar", "extracto": "Emite un impulso y analiza el eco que regresa para medir distancias, direcciones y velocidades. Su nombre es un acrónimo inglés."},
+    {"palabra": "Kelvin", "pista": "Unidad de temperatura que parte del cero absoluto", "wiki": "Kelvin", "extracto": "El cero de su escala equivale a −273,15 °C. La creó en 1848 William Thomson, a los 24 años."},
+    {"palabra": "Arquímedes", "pista": "Sabio de Siracusa que estudió la flotación", "wiki": "Arquímedes", "extracto": "Este griego del siglo III a. C. sentó bases de la hidrostática y explicó el principio de la palanca. También diseñó armas de asedio."},
+    {"palabra": "Péndulo", "pista": "Masa que oscila colgada de un hilo", "wiki": "Péndulo", "extracto": "Se mueve por la acción de la gravedad y se ha usado para medir el tiempo. Hay muchos tipos, como el de Foucault o el balístico."},
+    {"palabra": "Termómetro", "pista": "Instrumento que mide la temperatura", "wiki": "Termómetro", "extracto": "Los primeros aprovechaban que las sustancias se dilatan con el calor. La más usada fue el mercurio, encerrado en un tubo de vidrio."},
+    {"palabra": "Palanca", "pista": "Barra que gira sobre un punto de apoyo", "wiki": "Palanca", "extracto": "Es una máquina simple que puede amplificar la fuerza o el desplazamiento. El punto de apoyo se llama fulcro."},
+    {"palabra": "Arcoíris", "pista": "Aparece cuando el sol atraviesa la lluvia", "wiki": "Arcoíris", "extracto": "Las gotas de agua descomponen la luz solar. El rojo queda en el exterior y el violeta en el interior. Desde un avión puede verse como un círculo completo."},
+    {"palabra": "Hercio", "pista": "Unidad de frecuencia", "wiki": "Hercio", "extracto": "Equivale a una repetición por segundo. El nombre se adoptó en 1960 y sustituyó a los «ciclos por segundo»."}
+  ]
+}

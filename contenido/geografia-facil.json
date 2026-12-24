@@ -1,5 +1,5 @@
 {
-  "id": "geografia-facil", "tema": "Geografía", "nivel": "Fácil", "lado": 9, "minimo": 8, "maximo": 11,
+  "tema": "Geografía", "nivel": "Fácil",
   "palabras": [
     { "palabra": "Nilo", "pista": "Río egipcio", "wiki": "Nilo", "extracto": "Recorre más de 6.600 km por el noreste de África y desemboca en el Mediterráneo formando un gran delta. Sus dos ramas principales, el Nilo Blanco y el Nilo Azul, se unen en Jartum, la capital de Sudán." },
     { "palabra": "Andes", "pista": "Gran cordillera de Sudamérica", "wiki": "Cordillera de los Andes", "extracto": "Es la cordillera continental más larga del mundo: recorre más de 7.000 km y atraviesa siete países, de Venezuela a Chile y Argentina." },

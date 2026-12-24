@@ -1,5 +1,5 @@
 {
-  "id": "geografia-dificil", "tema": "Geografía", "nivel": "Difícil", "lado": 17, "minimo": 25, "maximo": 30,
+  "tema": "Geografía", "nivel": "Difícil",
   "palabras": [
     { "palabra": "Liechtenstein", "pista": "Para llegar al mar desde aquí hay que cruzar al menos dos países", "wiki": "Liechtenstein", "extracto": "Es, con Uzbekistán, uno de los dos únicos países doblemente aislados: no tiene costa y tampoco la tienen sus vecinos, Suiza y Austria. Su capital es Vaduz." },
     { "palabra": "Kilimanjaro", "pista": "Hemingway tituló un cuento con sus nieves", "wiki": "Kilimanjaro", "extracto": "Con cerca de 5.900 m, este volcán de Tanzania es la cumbre más alta de África. Sus glaciares, casi en el ecuador, han perdido la mayor parte de su superficie desde 1912." },

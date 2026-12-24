@@ -1,0 +1,20 @@
+{
+  "tema": "Química", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Oro", "pista": "Metal amarillo de símbolo Au", "wiki": "Oro", "extracto": "El símbolo viene del latín «aurum». Es un metal blando y muy maleable que no reacciona con la mayoría de los productos químicos, por eso conserva su brillo."},
+    {"palabra": "Agua", "pista": "H₂O", "wiki": "Agua", "extracto": "Cada molécula tiene dos átomos de hidrógeno y uno de oxígeno. Cubre el 71 % de la superficie terrestre, sobre todo en los océanos."},
+    {"palabra": "Oxígeno", "pista": "Gas del aire que respiramos, de símbolo O", "wiki": "Oxígeno", "extracto": "Su nombre significa «productor de ácidos», porque se creía, por error, que todos los ácidos lo contenían. En condiciones normales sus átomos se unen de dos en dos."},
+    {"palabra": "Hierro", "pista": "Metal de símbolo Fe", "wiki": "Hierro", "extracto": "Es el cuarto elemento más abundante de la corteza terrestre. El núcleo de la Tierra, formado sobre todo por este metal y níquel, genera al moverse un campo magnético."},
+    {"palabra": "Carbono", "pista": "Elemento del grafito y del diamante", "wiki": "Carbono", "extracto": "Es el pilar de la química orgánica. Uno de sus isótopos, el carbono 14, es radiactivo y se reduce a la mitad en unos 5.730 años."},
+    {"palabra": "Sal", "pista": "Condimento de fórmula NaCl", "wiki": "Cloruro de sodio", "extracto": "El cloruro de sodio es responsable, junto con otras sales, de la salinidad del océano. Además de condimentar, conserva los alimentos. En forma mineral se llama halita."},
+    {"palabra": "Helio", "pista": "Gas noble que lleva el nombre del Sol", "wiki": "Helio", "extracto": "En 1868 se dedujo que existía en la atmósfera solar; de ahí su nombre, del griego «hélios». Tiene el punto de ebullición más bajo de todos los elementos."},
+    {"palabra": "Plata", "pista": "Metal precioso de símbolo Ag", "wiki": "Plata", "extracto": "El símbolo viene del latín «argentum». La mayor parte se obtiene como subproducto de las minas de cobre, zinc, plomo y oro."},
+    {"palabra": "Cobre", "pista": "Metal rojizo de los cables eléctricos", "wiki": "Cobre", "extracto": "Es el segundo mejor conductor de la electricidad, después de la plata. Su nombre procede del griego «kypros», Chipre."},
+    {"palabra": "Átomo", "pista": "Unidad fundamental de los elementos", "wiki": "Átomo", "extracto": "En griego significa «que no se puede cortar». Mide alrededor de una diezmilmillonésima de metro y no tiene límites bien definidos."},
+    {"palabra": "Ácido", "pista": "Sustancia con un pH menor que 7", "wiki": "Ácido", "extracto": "Cede iones de hidrógeno a otras sustancias, llamadas bases. El vinagre contiene ácido acético, y los jugos gástricos, clorhídrico."},
+    {"palabra": "Gas", "pista": "Estado de la materia del aire", "wiki": "Gas", "extracto": "Sus moléculas apenas interactúan entre sí, por lo que adopta la forma y el volumen del recipiente que lo contiene y tiende a expandirse todo lo posible."},
+    {"palabra": "Neón", "pista": "Gas noble de los letreros luminosos", "wiki": "Neón", "extracto": "Es incoloro y casi inerte, pero da un tono rojizo característico a la luz de las lámparas que lo contienen. En el aire solo hay trazas, aunque abunda en el universo."},
+    {"palabra": "Plomo", "pista": "Metal pesado de símbolo Pb", "wiki": "Plomo", "extracto": "El símbolo viene del latín «plumbum». Es gris oscuro, flexible y se funde con facilidad. Es unas once veces más denso que el agua."},
+    {"palabra": "Diamante", "pista": "Piedra preciosa de carbono puro", "wiki": "Diamante", "extracto": "Tiene la mayor dureza y conductividad térmica de los materiales naturales a granel. El grafito es una forma más estable del carbono, pero la conversión es tan lenta que no se aprecia."}
+  ]
+}

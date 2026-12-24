@@ -7,7 +7,6 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "generar": "node scripts/generar.ts",
     "verificar": "node scripts/verificar.ts",
     "test": "node --test 'tests/*.test.ts'"
   },

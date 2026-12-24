@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
-import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { leerContenidos } from '../scripts/contenido.ts'
+import { armar, fuenteDe, NIVELES } from '../src/armar.ts'
 import {
   clave, clavesDe, crearReductor, crearTablero, cursorEn, formatoTiempo, palabrasConError, partidaNueva,
   tiempoTotal, type Accion, type Estado,
@@ -8,10 +9,37 @@ import {
 import { normalizar } from '../src/texto.ts'
 import type { Crucigrama } from '../src/tipos.ts'
 
-const carpeta = new URL('../src/crucigramas/', import.meta.url)
-const crucigramas = readdirSync(carpeta).map(
-  (f) => JSON.parse(readFileSync(new URL(f, carpeta), 'utf8')) as Crucigrama,
-)
+const banco = leerContenidos()
+
+// Varias partidas seguidas por nivel, evitando las palabras de la anterior como hace el juego.
+const crucigramas = NIVELES.flatMap(({ id }) => {
+  let anteriores: string[] = []
+  return Array.from({ length: 12 }, (_, i) => {
+    const c = armar(banco, id, i + 1, anteriores)
+    assert.ok(!c.entradas.some((e) => anteriores.includes(e.respuesta)), `${id}: repite palabras recientes`)
+    anteriores = c.entradas.map((e) => e.respuesta)
+    return c
+  })
+})
+
+for (const { id, nivel, lado } of NIVELES)
+  test(`banco ${id}: todas las palabras sirven para jugar`, () => {
+    const palabras = banco.filter((c) => c.nivel === nivel).flatMap((c) => c.palabras)
+    const respuestas = palabras.map((p) => normalizar(p.palabra))
+    assert.deepEqual(respuestas.filter((r, i) => respuestas.indexOf(r) !== i), [], 'palabras repetidas')
+    palabras.forEach((p, i) => {
+      const r = respuestas[i]!
+      assert.match(r, /^[A-ZÑ]+$/)
+      assert.ok(r.length <= lado, `${p.palabra} no cabe`)
+      assert.ok(p.pista && p.extracto && fuenteDe(p).url.startsWith('https://'))
+      assert.ok(!normalizar(p.pista).includes(r), `la pista delata ${p.palabra}`)
+    })
+  })
+
+test('la misma semilla repite el crucigrama y otra lo cambia', () => {
+  assert.deepEqual(armar(banco, 'facil', 5), armar(banco, 'facil', 5))
+  assert.notDeepEqual(armar(banco, 'facil', 5).entradas, armar(banco, 'facil', 6).entradas)
+})
 
 /** Lee la cuadrícula a ciegas y devuelve toda secuencia de 2 o más letras seguidas. */
 function secuencias(c: Crucigrama): string[] {
@@ -33,7 +61,7 @@ function secuencias(c: Crucigrama): string[] {
 }
 
 for (const c of crucigramas) {
-  test(`${c.id}: cuadrícula válida`, () => {
+  test(`${c.id} ${c.semilla}: cuadrícula válida`, () => {
     // Las letras de los cruces coinciden y no se forman palabras accidentales.
     const letras = new Map<string, string>()
     for (const e of c.entradas)
@@ -43,14 +71,16 @@ for (const c of crucigramas) {
       })
     assert.deepEqual(secuencias(c), c.entradas.map((e) => e.direccion + e.respuesta).sort())
     assert.equal(new Set(c.entradas.map((e) => e.respuesta)).size, c.entradas.length)
-    for (const e of c.entradas) {
-      assert.equal(normalizar(e.palabra), e.respuesta)
-      assert.ok(e.pista && e.extracto && e.fuente.url.startsWith('https://'))
-      assert.ok(!normalizar(e.pista).includes(e.respuesta), `la pista delata ${e.palabra}`)
-    }
+    for (const e of c.entradas) assert.equal(normalizar(e.palabra), e.respuesta)
   })
 
-  test(`${c.id}: todas las palabras están conectadas`, () => {
+  test(`${c.id} ${c.semilla}: mezcla los cinco temas de forma pareja`, () => {
+    const cuentas = [...Map.groupBy(c.entradas, (e) => e.tema).values()].map((es) => es.length)
+    assert.equal(cuentas.length, 5)
+    assert.ok(Math.max(...cuentas) - Math.min(...cuentas) <= 2, cuentas.join(', '))
+  })
+
+  test(`${c.id} ${c.semilla}: todas las palabras están conectadas`, () => {
     const vistas = new Set([c.entradas[0]!.id])
     for (let antes = 0; antes !== vistas.size; ) {
       antes = vistas.size
@@ -60,7 +90,7 @@ for (const c of crucigramas) {
     assert.equal(vistas.size, c.entradas.length)
   })
 
-  test(`${c.id}: se puede resolver tecleando`, () => {
+  test(`${c.id} ${c.semilla}: se puede resolver tecleando`, () => {
     const { jugar, escribir } = mesa(c)
     for (const e of c.entradas) escribir(e.id)
     const { partida } = jugar()
@@ -82,7 +112,7 @@ function mesa(c: Crucigrama) {
   return { jugar, escribir }
 }
 
-const facil = crucigramas.find((c) => c.id === 'geografia-facil')!
+const facil = crucigramas.find((c) => c.id === 'facil')!
 const primera = facil.entradas[0]!
 
 test('normalizar quita tildes y conserva la ñ', () => {
