@@ -1,0 +1,22 @@
+{
+  "tema": "Cocina", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Azafrán", "pista": "Especia hecha con estigmas de flor", "wiki": "Azafrán", "extracto": "Cada flor de Crocus sativus tiene solo tres estigmas, que se secan antes de usarse."},
+    {"palabra": "Umami", "pista": "El quinto sabor", "wiki": "Umami", "extracto": "Se suma al dulce, el ácido, el amargo y el salado. El profesor Kikunae Ikeda acuñó la palabra en 1908."},
+    {"palabra": "Ceviche", "pista": "Pescado marinado en cítricos", "wiki": "Cebiche", "extracto": "La Unesco lo reconoce como parte de la cocina tradicional peruana. Otros países de la costa del Pacífico tienen sus versiones."},
+    {"palabra": "Cúrcuma", "pista": "Raíz amarilla que da color al curri", "wiki": "Curcuma longa", "extracto": "Es de la misma familia que el jengibre y procede de la India. También se llama turmérico."},
+    {"palabra": "Kimchi", "pista": "Col fermentada de Corea", "wiki": "Kimchi", "extracto": "También se prepara con rábano o pepino. Suele llevar ají rojo molido, ajo y cebolla, y cambia según la región."},
+    {"palabra": "Quinua", "pista": "Grano andino que en realidad es una semilla", "wiki": "Chenopodium quinoa", "extracto": "Es originaria del altiplano y la domesticaron las culturas prehispánicas. También se escribe «quinoa»."},
+    {"palabra": "Tempura", "pista": "Fritura ligera japonesa de origen portugués", "wiki": "Tempura", "extracto": "Se prepara con mariscos y verduras en trozos de un bocado, que se fríen solo dos o tres minutos. Llegó a Japón en el siglo XVI."},
+    {"palabra": "Capsaicina", "pista": "Molécula que hace picar al chile", "wiki": "Capsaicina", "extracto": "Irrita a los mamíferos, incluidos los humanos. Las aves y los peces, en cambio, no la notan."},
+    {"palabra": "Roquefort", "pista": "Queso azul de oveja", "wiki": "Queso roquefort", "extracto": "Procede del sur de Francia y su nombre está protegido desde 1925: solo puede usarlo el de esa región."},
+    {"palabra": "Wasabi", "pista": "Pasta verde y picante que acompaña al sushi", "wiki": "Eutrema japonicum", "extracto": "Se obtiene del tallo de una planta de la familia de las coles y la mostaza. Su picor se siente en la nariz."},
+    {"palabra": "Falafel", "pista": "Croqueta de garbanzos de Oriente Medio", "wiki": "Faláfel", "extracto": "También puede hacerse con habas. Se sirve en pan de pita, con salsa de yogur o de tahini."},
+    {"palabra": "Cacao", "pista": "«Alimento de los dioses», según su nombre científico", "wiki": "Theobroma cacao", "extracto": "El árbol es originario de la América tropical. La palabra parece venir de lenguas que hablaban los olmecas."},
+    {"palabra": "Sumiller", "pista": "Experto en vinos de un restaurante", "wiki": "Sommelier", "extracto": "Recomienda y sirve vinos y licores. Solía llevar colgada una copa plateada para catarlos."},
+    {"palabra": "Fermentación", "pista": "Proceso que estudió Louis Pasteur en la levadura", "wiki": "Fermentación", "extracto": "Es una transformación química que hacen microorganismos sin necesidad de oxígeno. Gracias a ella hay pan, vino y yogur."},
+    {"palabra": "Wagyu", "pista": "Carne japonesa muy veteada", "wiki": "Wagyū", "extracto": "Su nombre significa «ganado japonés». La grasa infiltrada en el músculo le da su textura y encarece mucho los cortes."},
+    {"palabra": "Bechamel", "pista": "Salsa blanca de leche y harina", "wiki": "Bechamel", "extracto": "Se prepara con mantequilla y harina, a las que se añade leche y nuez moscada. Es una de las salsas madre de la cocina francesa."},
+    {"palabra": "Cardamomo", "pista": "Especia en vainas, pariente del jengibre", "wiki": "Cardamomo", "extracto": "Hay dos tipos principales: el verde, que crece de la India a Malasia, y el negro."}
+  ]
+}

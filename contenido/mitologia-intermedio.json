@@ -1,0 +1,20 @@
+{
+  "tema": "Mitología", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Afrodita", "pista": "Diosa griega del amor", "wiki": "Afrodita", "extracto": "Para poetas y artistas era la más hermosa de las diosas. Los romanos la llamaron Venus."},
+    {"palabra": "Atenea", "pista": "Diosa griega de la sabiduría", "wiki": "Atenea", "extracto": "También lo era de la guerra estratégica y la artesanía. La capital de Grecia lleva su nombre."},
+    {"palabra": "Pegaso", "pista": "Caballo con alas", "wiki": "Pegaso", "extracto": "Nació cuando Perseo cortó la cabeza de Medusa. Montado en él, Belerofonte venció a la Quimera."},
+    {"palabra": "Valhalla", "pista": "Paraíso de los guerreros vikingos", "wiki": "Valhalla", "extracto": "Es un salón enorme en Asgard, gobernado por Odín. Allí llegaba la mitad de los muertos en combate, guiados por las valquirias."},
+    {"palabra": "Quimera", "pista": "Monstruo híbrido que mató Belerofonte", "wiki": "Quimera (mitología)", "extracto": "Aterrorizaba Asia Menor y devoraba rebaños enteros. Hoy la palabra significa también algo imposible de alcanzar."},
+    {"palabra": "Aquiles", "pista": "Su único punto débil era el talón", "wiki": "Aquiles", "extracto": "Fue uno de los mayores guerreros de la guerra de Troya y protagonista de la Ilíada."},
+    {"palabra": "Prometeo", "pista": "Robó el fuego a los dioses", "wiki": "Prometeo", "extracto": "Lo entregó a los seres humanos. Como castigo, Zeus lo encadenó a una roca, donde un águila le devoraba el hígado cada día."},
+    {"palabra": "Osiris", "pista": "Dios egipcio de la resurrección", "wiki": "Osiris", "extracto": "Se lo representaba con la piel verde. Lo asesinó su hermano Seth y su esposa Isis le devolvió la vida."},
+    {"palabra": "Olimpo", "pista": "Hogar de los dioses griegos", "wiki": "Monte Olimpo", "extracto": "Es una montaña real, la más alta de Grecia, con 2.917 metros. Es reserva natural desde 1938."},
+    {"palabra": "Hidra", "pista": "Serpiente de muchas cabezas", "wiki": "Hidra de Lerna", "extracto": "Tenía un aliento venenoso. Heracles la mató en el segundo de sus trabajos, con ayuda de Yolao."},
+    {"palabra": "Cerbero", "pista": "Perro de tres cabezas", "wiki": "Cerbero", "extracto": "Pertenecía a Hades. El poeta Hesíodo le atribuía cincuenta cabezas, y a veces se lo describía con una serpiente por cola."},
+    {"palabra": "Loki", "pista": "El embaucador de los dioses nórdicos", "wiki": "Loki", "extracto": "Era hijo de gigantes. Vivió entre los dioses hasta el asesinato de Baldr; después lo capturaron y lo ataron."},
+    {"palabra": "Ícaro", "pista": "Voló demasiado cerca del Sol", "wiki": "Ícaro", "extracto": "Su padre, Dédalo, fabricó alas para los dos con el fin de escapar de Creta, donde los retenía el rey Minos."},
+    {"palabra": "Perseo", "pista": "Venció a Medusa y salvó a Andrómeda", "wiki": "Perseo", "extracto": "Era hijo de Zeus y de la mortal Dánae. La tradición le atribuía la fundación de Micenas."},
+    {"palabra": "Ulises", "pista": "Ideó el caballo de Troya", "wiki": "Odiseo", "extracto": "Era rey de la isla de Ítaca y protagoniza la Odisea, donde también se lo llama Odiseo."}
+  ]
+}

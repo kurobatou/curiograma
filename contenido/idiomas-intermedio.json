@@ -1,0 +1,20 @@
+{
+  "tema": "Idiomas", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Diptongo", "pista": "Dos vocales en la misma sílaba", "wiki": "Diptongo", "extracto": "Hay uno en «tierra» y otro en «agua». Se pasa de una vocal a la otra sin interrupción."},
+    {"palabra": "Quechua", "pista": "Lengua de los incas", "wiki": "Lenguas quechuas", "extracto": "Es una familia de lenguas que se extiende por varios países de los Andes, con mucha diversidad interna."},
+    {"palabra": "Guaraní", "pista": "Lengua cooficial de Paraguay", "wiki": "Idioma guaraní", "extracto": "La hablan unos nueve millones de personas en el Cono Sur, contando a quienes la usan como segunda lengua."},
+    {"palabra": "Náhuatl", "pista": "Lengua que nos dio «chocolate» y «tomate»", "wiki": "Náhuatl", "extracto": "Es la lengua indígena de México con más hablantes. También se la llama mexicano."},
+    {"palabra": "Euskera", "pista": "Lengua sin parientes conocidos en Europa", "wiki": "Euskera", "extracto": "Es la lengua tradicional de los vascos. Su origen sigue siendo un misterio."},
+    {"palabra": "Catalán", "pista": "Lengua de Barcelona y de Andorra", "wiki": "Idioma catalán", "extracto": "Es una lengua romance que hablan unos diez millones de personas. En la Comunidad Valenciana se llama valenciano."},
+    {"palabra": "Onomatopeya", "pista": "Palabra como «clic» o «pum»", "wiki": "Onomatopeya", "extracto": "Imita un sonido. Cambia según el idioma, aunque el sonido sea el mismo."},
+    {"palabra": "Diccionario", "pista": "Ordena las palabras de la A a la Z", "wiki": "Diccionario", "extracto": "Explica significados. Muchos incluyen también la etimología, la pronunciación o los sinónimos."},
+    {"palabra": "Braille", "pista": "Se lee con los dedos", "wiki": "Braille (lectura)", "extracto": "Es un sistema de puntos en relieve para personas ciegas. Lo ideó Louis Braille, que perdió la vista de niño."},
+    {"palabra": "Acrónimo", "pista": "«Ovni» o «láser»", "wiki": "Acrónimo", "extracto": "Nace de las iniciales o de partes de otras palabras y se pronuncia como una palabra normal."},
+    {"palabra": "Gerundio", "pista": "«Cantando» o «leyendo»", "wiki": "Gerundio", "extracto": "Es una forma del verbo sin tiempo ni persona. En español se parece a un adverbio."},
+    {"palabra": "Árabe", "pista": "Lengua del Corán", "wiki": "Idioma árabe", "extracto": "Es oficial en unos veinte países y una de las seis lenguas oficiales de la ONU. Se escribe de derecha a izquierda."},
+    {"palabra": "Pronombre", "pista": "«Yo», «tú» o «ella»", "wiki": "Pronombre", "extracto": "Se refiere a alguien o algo sin nombrarlo. Lo que designa depende de quién habla y del contexto."},
+    {"palabra": "Cirílico", "pista": "Alfabeto en que se escribe el ruso", "wiki": "Alfabeto cirílico", "extracto": "Se basa en el griego. También lo usan el búlgaro, el serbio y varias lenguas de Asia Central."},
+    {"palabra": "Jerga", "pista": "Habla propia de un grupo", "wiki": "Jerga", "extracto": "Da sentido de identidad y a veces resulta difícil de entender desde fuera. También hay jergas profesionales."}
+  ]
+}

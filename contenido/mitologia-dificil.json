@@ -1,0 +1,21 @@
+{
+  "tema": "Mitología", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Quetzalcóatl", "pista": "La serpiente emplumada de los mexicas", "wiki": "Quetzalcóatl", "extracto": "Es uno de los dioses más importantes de Mesoamérica. Se lo asociaba con la vida, el conocimiento y los vientos."},
+    {"palabra": "Anubis", "pista": "Dios egipcio con cabeza de chacal", "wiki": "Anubis", "extracto": "Era el guardián de las tumbas y patrón de quienes embalsamaban a los muertos."},
+    {"palabra": "Valquiria", "pista": "Elegía a los héroes caídos en batalla", "wiki": "Valquiria", "extracto": "Servía a Odín y llevaba a los elegidos a su salón. Él los quería a su lado para la batalla del fin del mundo."},
+    {"palabra": "Yggdrasil", "pista": "Fresno que sostiene los mundos nórdicos", "wiki": "Yggdrasil", "extracto": "Sus raíces y ramas unen los distintos mundos. Junto a una de sus raíces está el pozo del conocimiento, custodiado por Mímir."},
+    {"palabra": "Ragnarök", "pista": "El fin del mundo en la mitología nórdica", "wiki": "Ragnarök", "extracto": "Será una batalla de los dioses, con Odín al frente, contra los gigantes. Casi todo el universo quedará destruido."},
+    {"palabra": "Sísifo", "pista": "Condenado a empujar una piedra sin fin", "wiki": "Sísifo", "extracto": "Fue rey de Éfira, la futura Corinto. Cada vez que se acercaba a la cima, la piedra volvía a rodar hacia abajo."},
+    {"palabra": "Ganesha", "pista": "Dios hindú con cabeza de elefante", "wiki": "Ganesha", "extracto": "Se lo venera porque aparta los obstáculos. Es patrono de las artes y las ciencias."},
+    {"palabra": "Amaterasu", "pista": "Diosa japonesa del Sol", "wiki": "Amaterasu", "extracto": "Es una de las principales deidades del sintoísmo. Según la tradición, la familia imperial desciende de ella."},
+    {"palabra": "Mjolnir", "pista": "El martillo de Thor", "wiki": "Mjölnir", "extracto": "Era una de las armas más temidas de la mitología nórdica. Algunas fuentes lo describen como un hacha o un garrote."},
+    {"palabra": "Gilgamesh", "pista": "Héroe del poema épico de Mesopotamia", "wiki": "Gilgamesh", "extracto": "Pudo haber sido un rey verdadero de la ciudad sumeria de Uruk, convertido en dios después de su muerte."},
+    {"palabra": "Tántalo", "pista": "Nunca alcanzaba el agua ni la fruta", "wiki": "Tántalo (padre de Pélope)", "extracto": "Este hijo de Zeus sufría su castigo en el Tártaro, la parte más profunda del inframundo."},
+    {"palabra": "Kukulkán", "pista": "Serpiente emplumada de los mayas", "wiki": "Kukulcán", "extracto": "Está relacionado con el viento y el agua. En Guatemala, los quichés lo conocían como Gucumatz."},
+    {"palabra": "Nereida", "pista": "Ninfa del mar", "wiki": "Nereidas", "extracto": "Eran hijas del dios Nereo: cincuenta o cien hermanas, según el autor. Entre las más conocidas están Galatea y Tetis."},
+    {"palabra": "Golem", "pista": "Gigante de barro del folclore judío", "wiki": "Gólem", "extracto": "Es un ser animado hecho de materia inanimada. En hebreo su nombre está relacionado con la palabra «materia»."},
+    {"palabra": "Perséfone", "pista": "Reina griega del inframundo", "wiki": "Perséfone", "extracto": "Era hija de Zeus y Deméter. Hades la raptó para casarse con ella. Los romanos la llamaron Proserpina."},
+    {"palabra": "Argonautas", "pista": "Buscaban el vellocino de oro", "wiki": "Argonautas", "extracto": "Eran un grupo de héroes al mando de Jasón que navegó hasta la Cólquide. La diosa Hera los protegía."}
+  ]
+}

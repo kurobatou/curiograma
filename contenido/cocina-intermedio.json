@@ -1,0 +1,19 @@
+{
+  "tema": "Cocina", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Vainilla", "pista": "Aroma que se extrae de una orquídea", "wiki": "Vanilla planifolia", "extracto": "La planta es trepadora y originaria de Mesoamérica. Hoy también se cultiva en Madagascar."},
+    {"palabra": "Canela", "pista": "Especia hecha con corteza de árbol", "wiki": "Canela", "extracto": "Se obtiene de la corteza interna de varios árboles del género Cinnamomum. Se usa en platos dulces y salados."},
+    {"palabra": "Cruasán", "pista": "Bollo francés con forma de media luna", "wiki": "Cruasán", "extracto": "Nació en Francia en el siglo XIX, inspirado en el kifli austriaco que popularizó el panadero August Zang."},
+    {"palabra": "Guacamole", "pista": "Salsa mexicana de aguacate", "wiki": "Guacamole", "extracto": "Lleva también cebolla, jugo de limón y chile verde. Según la tradición, los ingredientes se machacan."},
+    {"palabra": "Aceituna", "pista": "Fruto del olivo", "wiki": "Aceituna", "extracto": "También se llama oliva. Puede ser verde, morada o negra. De ella se extrae aceite."},
+    {"palabra": "Empanada", "pista": "Masa rellena, al horno o frita", "wiki": "Empanada", "extracto": "El relleno puede ser de carne, queso, pescado, verdura o fruta. La masa suele ser de trigo, aunque también las hay de maíz."},
+    {"palabra": "Vinagre", "pista": "Líquido agrio para la ensalada", "wiki": "Vinagre", "extracto": "Se produce cuando unas bacterias fermentan un líquido con alcohol, como el vino o la sidra. Contiene ácido acético."},
+    {"palabra": "Levadura", "pista": "Hongo que hace crecer la masa", "wiki": "Levadura", "extracto": "Es un organismo microscópico, casi siempre de una sola célula. Se reproduce por gemación o dividiéndose en dos."},
+    {"palabra": "Hamburguesa", "pista": "Emparedado de carne con nombre de ciudad alemana", "wiki": "Hamburguesa", "extracto": "Se sirve en un pan redondo partido en dos. La carne suele ir a la parrilla o a la plancha, y también hay versiones vegetales."},
+    {"palabra": "Mantequilla", "pista": "Se unta en la tostada", "wiki": "Mantequilla", "extracto": "Se obtiene al batir, lavar y amasar la grasa de la leche. Es una emulsión más o menos sólida."},
+    {"palabra": "Espagueti", "pista": "Pasta larga y fina", "wiki": "Espagueti", "extracto": "Se hace con harina de grano duro y agua. Suele medir entre 25 y 30 centímetros."},
+    {"palabra": "Tortilla", "pista": "La española lleva patatas y huevo", "wiki": "Tortilla de patatas", "extracto": "Es uno de los platos más conocidos de España y se encuentra en casi cualquier bar del país. Tiene muchas variantes."},
+    {"palabra": "Mayonesa", "pista": "Salsa de huevo y aceite", "wiki": "Mayonesa", "extracto": "Es una emulsión fría. Se discute si nació en Francia o en Mahón, en la isla de Menorca."},
+    {"palabra": "Gazpacho", "pista": "Sopa fría andaluza", "wiki": "Gazpacho", "extracto": "Lleva hortalizas crudas, aceite de oliva y vinagre. Las versiones antiguas no tenían tomate, que llegó de América."}
+  ]
+}

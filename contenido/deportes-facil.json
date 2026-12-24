@@ -1,0 +1,24 @@
+{
+  "tema": "Deportes", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Fútbol", "pista": "Se juega con once por equipo y un balón", "wiki": "Fútbol", "extracto": "Es considerado el deporte más popular del mundo: lo practican unos 270 millones de personas."},
+    {"palabra": "Maratón", "pista": "Carrera de 42 kilómetros", "wiki": "Maratón", "extracto": "La distancia exacta es de 42.195 metros. Está en los Juegos Olímpicos desde 1896; la prueba femenina llegó en 1984."},
+    {"palabra": "Judo", "pista": "Arte marcial japonés de derribos", "wiki": "Judo", "extracto": "Lo creó Jigoro Kano en 1882 y su nombre significa «camino de la suavidad». Es olímpico desde 1964."},
+    {"palabra": "Tenis", "pista": "Se juega con raqueta en Roland Garros", "wiki": "Tenis", "extracto": "Pueden enfrentarse dos personas o dos parejas. La pelota debe botar dentro del campo rival."},
+    {"palabra": "Golf", "pista": "Hay que meter la bola en 18 hoyos", "wiki": "Golf", "extracto": "Gana quien usa menos golpes. Se emplean distintos palos según la distancia que se busca."},
+    {"palabra": "Boxeo", "pista": "Pelea con guantes en un cuadrilátero", "wiki": "Boxeo", "extracto": "También se llama pugilismo. Los combates se dividen en asaltos y hay categorías según el peso."},
+    {"palabra": "Natación", "pista": "Deporte de crol, espalda y mariposa", "wiki": "Natación", "extracto": "Además de competición, es una de las actividades recreativas más comunes. En algunos países es obligatoria en la escuela."},
+    {"palabra": "Karate", "pista": "Arte marcial de Okinawa", "wiki": "Karate", "extracto": "Su nombre significa «mano vacía». Combina tradiciones locales con estilos de las artes marciales chinas."},
+    {"palabra": "Ajedrez", "pista": "Juego del jaque mate", "wiki": "Ajedrez", "extracto": "Cada bando empieza con dieciséis piezas. En competición también se considera un deporte."},
+    {"palabra": "Esquí", "pista": "Bajar por la nieve sobre dos tablas", "wiki": "Esquí", "extracto": "En algunos lugares con glaciares se puede practicar durante casi todo el año."},
+    {"palabra": "Surf", "pista": "Deslizarse sobre las olas", "wiki": "Surf", "extracto": "Se practica con una tabla, sobre todo en el mar, aunque también hay piscinas con olas artificiales."},
+    {"palabra": "Gol", "pista": "Lo grita la hinchada", "wiki": "Gol", "extracto": "Vale cuando la pelota entra por completo en la portería. La palabra viene del inglés y significa «meta»."},
+    {"palabra": "Béisbol", "pista": "Deporte del bate y las cuatro bases", "wiki": "Béisbol", "extracto": "Se enfrentan dos equipos de nueve jugadores. Es muy popular en el Caribe, Estados Unidos y Japón."},
+    {"palabra": "Rugby", "pista": "Deporte del balón ovalado", "wiki": "Rugby", "extracto": "Lleva el nombre de la ciudad inglesa donde un colegio fijó sus reglas en el siglo XIX."},
+    {"palabra": "Raqueta", "pista": "La usan los tenistas", "wiki": "Raqueta", "extracto": "Tiene un marco con una red de cuerdas. También se emplea en bádminton y squash."},
+    {"palabra": "Árbitro", "pista": "Saca la tarjeta roja", "wiki": "Árbitro (deporte)", "extracto": "Debe ser neutral y hacer que se cumplan las reglas del juego."},
+    {"palabra": "Ciclismo", "pista": "Deporte del Tour de Francia", "wiki": "Ciclismo", "extracto": "Se practica en carretera, en pista o en montaña, según la especialidad."},
+    {"palabra": "Medalla", "pista": "De oro, plata o bronce en el podio", "wiki": "Medalla", "extracto": "Es un disco metálico parecido a una moneda, pero más grande y con más relieve."},
+    {"palabra": "Voleibol", "pista": "Pasar el balón sobre la red con las manos", "wiki": "Voleibol", "extracto": "Juegan seis por equipo. El objetivo es que el balón toque el suelo del campo contrario."}
+  ]
+}

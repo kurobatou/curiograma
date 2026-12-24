@@ -1,0 +1,22 @@
+{
+  "tema": "Literatura", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Frankenstein", "pista": "Científico que dio vida a un monstruo", "wiki": "Frankenstein o El moderno Prometeo", "extracto": "Mary Shelley publicó la novela en 1818. Mucha gente llama así a la criatura, pero ese es el apellido de su creador."},
+    {"palabra": "Odisea", "pista": "Viaje de Ulises de vuelta a casa", "wiki": "Odisea", "extracto": "Es un poema de 24 cantos atribuido a Homero. Al principio se transmitía de forma oral."},
+    {"palabra": "Shakespeare", "pista": "Dramaturgo inglés, autor de Otelo", "wiki": "William Shakespeare", "extracto": "También fue poeta y actor. Se lo considera el escritor más importante en lengua inglesa y se lo conoce como «el Bardo»."},
+    {"palabra": "Metáfora", "pista": "Figura que llama perlas a los dientes", "wiki": "Metáfora", "extracto": "Nombra una cosa con el nombre de otra a la que se parece. En griego significa «traslado»."},
+    {"palabra": "Biblioteca", "pista": "La de Alejandría era famosa en la Antigüedad", "wiki": "Biblioteca", "extracto": "Su nombre griego significa «lugar donde se guardan libros». Hoy también ofrece audiovisuales y otros servicios."},
+    {"palabra": "Macbeth", "pista": "Tragedia escocesa de la ambición", "wiki": "Macbeth", "extracto": "Es una obra de Shakespeare que se habría estrenado en 1606. Muestra el daño que causa el deseo de poder."},
+    {"palabra": "Tolkien", "pista": "Autor de El Señor de los Anillos", "wiki": "J. R. R. Tolkien", "extracto": "Fue también filólogo y profesor en Oxford, donde enseñaba anglosajón. Escribió El hobbit."},
+    {"palabra": "Verne", "pista": "Imaginó un viaje al centro de la Tierra", "wiki": "Julio Verne", "extracto": "Este francés influyó mucho en la ciencia ficción. Sus novelas se documentaban a fondo en los avances de su época."},
+    {"palabra": "Kafka", "pista": "Convirtió a un hombre en insecto", "wiki": "Franz Kafka", "extracto": "Nació en Praga y escribía en alemán. Sus obras mezclan lo realista con lo fantástico."},
+    {"palabra": "Orwell", "pista": "Autor de 1984", "wiki": "George Orwell", "extracto": "Se llamaba Eric Arthur Blair y nació en la India. También escribió Rebelión en la granja."},
+    {"palabra": "Cenicienta", "pista": "Perdió un zapato al salir del baile", "wiki": "La Cenicienta", "extracto": "El cuento tiene versiones antiguas y modernas en muchos lugares, sobre todo de Europa y Asia."},
+    {"palabra": "Celestina", "pista": "Alcahueta de Calisto y Melibea", "wiki": "La Celestina", "extracto": "La obra se atribuye a Fernando de Rojas y se escribió a finales del siglo XV. Tuvo un éxito enorme y se prohibió en 1792."},
+    {"palabra": "Dickens", "pista": "Autor de Oliver Twist", "wiki": "Charles Dickens", "extracto": "Muchos lo consideran el mejor novelista de la época victoriana. Ya era muy popular en vida."},
+    {"palabra": "Rima", "pista": "Lo que une «canción» con «corazón»", "wiki": "Rima", "extracto": "Es la repetición de sonidos al final de dos o más versos, a partir de la última vocal acentuada."},
+    {"palabra": "Leyenda", "pista": "Relato popular como el de la Llorona", "wiki": "Leyenda", "extracto": "Mezcla lo natural con lo sobrenatural y pasa de generación en generación. Suele situarse en un lugar conocido por quienes la cuentan."},
+    {"palabra": "Autobiografía", "pista": "La escribe uno mismo sobre su vida", "wiki": "Autobiografía", "extracto": "Está en la frontera entre la literatura y la historia, cerca de la biografía y de las cartas."},
+    {"palabra": "Cortázar", "pista": "Argentino que creó a los cronopios", "wiki": "Julio Cortázar", "extracto": "También fue traductor de la Unesco. En 1981 tomó la nacionalidad francesa, sin renunciar a la argentina, como protesta contra la dictadura."}
+  ]
+}

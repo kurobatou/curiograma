@@ -1,0 +1,21 @@
+{
+  "tema": "Cine", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Óscar", "pista": "La estatuilla más famosa de Hollywood", "wiki": "Premios Óscar", "extracto": "Lo concede cada año la Academia de Artes y Ciencias Cinematográficas de Estados Unidos."},
+    {"palabra": "Shrek", "pista": "Ogro verde amigo de un burro", "wiki": "Shrek", "extracto": "Su primera película se estrenó en 2001 y se basa en un libro ilustrado de William Steig."},
+    {"palabra": "Avatar", "pista": "Película de los na'vi azules", "wiki": "Avatar (película)", "extracto": "James Cameron la estrenó en 2009. Transcurre en el año 2154 en Pandora, la luna de un planeta gigante."},
+    {"palabra": "Batman", "pista": "Superhéroe de Ciudad Gótica", "wiki": "Batman", "extracto": "Lo crearon Bob Kane y Bill Finger. Apareció por primera vez en una revista de historietas, en marzo de 1939."},
+    {"palabra": "Película", "pista": "Lo que se ve en el cine", "wiki": "Película", "extracto": "Es una serie de imágenes fijas que pasan muy rápido y crean la ilusión de movimiento."},
+    {"palabra": "Simpson", "pista": "Apellido de Homer y Bart", "wiki": "Los Simpson", "extracto": "Los creó Matt Groening. La serie es una sátira de la vida de una familia estadounidense de clase media."},
+    {"palabra": "Pixar", "pista": "Estudio que hizo Toy Story", "wiki": "Pixar", "extracto": "Empezó en 1979 como una división de Lucasfilm. Steve Jobs la compró después, y hoy pertenece a Disney."},
+    {"palabra": "Actor", "pista": "Interpreta un personaje", "wiki": "Actor", "extracto": "Trabaja con la voz, los gestos y el cuerpo. Puede seguir un texto o improvisar."},
+    {"palabra": "Guion", "pista": "Texto con los diálogos de la historia", "wiki": "Guion cinematográfico", "extracto": "Se divide en escenas. También describe los lugares y lo que ocurre en cada momento."},
+    {"palabra": "King Kong", "pista": "Gorila gigante del Empire State", "wiki": "King Kong", "extracto": "Procede de la ficticia Isla Calavera. Ha protagonizado numerosas películas y lo apodan «la octava maravilla del mundo»."},
+    {"palabra": "Yoda", "pista": "Maestro verde de La guerra de las galaxias", "wiki": "Yoda", "extracto": "Es uno de los personajes más sabios de la saga y se caracteriza por cambiar el orden de las palabras al hablar."},
+    {"palabra": "Tiburón", "pista": "Terror en la playa, de Steven Spielberg", "wiki": "Tiburón (película)", "extracto": "Se estrenó en 1975 y se basa en una novela de Peter Benchley."},
+    {"palabra": "Matrix", "pista": "Neo elige la pastilla roja", "wiki": "The Matrix", "extracto": "La dirigieron las hermanas Wachowski en 1999. La humanidad vive en una simulación creada por máquinas."},
+    {"palabra": "Dumbo", "pista": "Elefantito que vuela con las orejas", "wiki": "Dumbo (película de 1941)", "extracto": "Es el cuarto largometraje animado de Disney y se estrenó en 1941."},
+    {"palabra": "Godzilla", "pista": "Monstruo japonés que destruye Tokio", "wiki": "Godzilla", "extracto": "Apareció en 1954 y ha protagonizado más de treinta películas japonesas, además de varias estadounidenses."},
+    {"palabra": "Tráiler", "pista": "Avance de un estreno", "wiki": "Avance (publicidad)", "extracto": "Suele durar menos de tres minutos. También se hacen para series y videojuegos."}
+  ]
+}

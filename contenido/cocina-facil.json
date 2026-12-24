@@ -1,0 +1,23 @@
+{
+  "tema": "Cocina", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Chocolate", "pista": "Dulce que se hace con cacao", "wiki": "Chocolate", "extracto": "Mezcla azúcar con masa y manteca de cacao. El tipo depende de la proporción entre ellas y de si lleva otros ingredientes, como leche."},
+    {"palabra": "Queso", "pista": "Lácteo que les encanta a los ratones", "wiki": "Queso", "extracto": "Se hace madurando la cuajada de la leche después de quitarle el suero. Puede ser de vaca, cabra, oveja, búfala o camella."},
+    {"palabra": "Arroz", "pista": "Cereal básico en Asia", "wiki": "Arroz", "extracto": "Es la semilla de la planta Oryza sativa. Es la base de la alimentación en países como China, Japón, India o Vietnam."},
+    {"palabra": "Pan", "pista": "Se corta en rebanadas para el bocadillo", "wiki": "Pan", "extracto": "Lleva harina, agua y sal, y casi siempre levadura para que la masa quede esponjosa. El cereal más usado es el trigo."},
+    {"palabra": "Pizza", "pista": "Plato napolitano redondo con mozzarella", "wiki": "Pizza", "extracto": "Su origen suele situarse en Nápoles, en Italia. Se hornea a temperatura alta, a menudo en horno de leña."},
+    {"palabra": "Sushi", "pista": "Plato japonés de arroz y pescado", "wiki": "Sushi", "extracto": "Su base es arroz aderezado con vinagre, sal y azúcar. Puede llevar pescado crudo, mariscos o verduras."},
+    {"palabra": "Café", "pista": "Bebida que quita el sueño", "wiki": "Café", "extracto": "Se prepara con granos tostados y molidos. Es estimulante por la cafeína y está entre las bebidas más consumidas del mundo."},
+    {"palabra": "Maíz", "pista": "Cereal de las palomitas", "wiki": "Zea mays", "extracto": "Es originario de Mesoamérica. Empezó a cultivarse en México hace unos diez mil años y llegó a Europa en el siglo XVI."},
+    {"palabra": "Miel", "pista": "Dulce que fabrican las abejas", "wiki": "Miel", "extracto": "La elaboran a partir del néctar de las flores. La transforman, la deshidratan y la guardan en los panales hasta que madura."},
+    {"palabra": "Huevo", "pista": "Tiene clara y yema", "wiki": "Huevo (alimento)", "extracto": "Es rico en proteínas y fácil de digerir. También ayuda a ligar los ingredientes de muchas recetas."},
+    {"palabra": "Tomate", "pista": "Base roja de la salsa para pasta", "wiki": "Solanum lycopersicum", "extracto": "En México también se llama jitomate. Se consume fresco o en salsas, purés y zumos."},
+    {"palabra": "Taco", "pista": "Tortilla mexicana con relleno", "wiki": "Taco", "extracto": "La tortilla suele ser de maíz, aunque también puede ser de trigo. Es el antojito más representativo de México."},
+    {"palabra": "Limón", "pista": "Cítrico muy ácido", "wiki": "Citrus × limon", "extracto": "Nace de un árbol pequeño que da fruta durante todo el año. Procede de un cruce entre otros dos cítricos."},
+    {"palabra": "Paella", "pista": "Plato valenciano de arroz", "wiki": "Paella", "extracto": "El nombre designa tanto la receta como el recipiente ancho y con asas en el que se cocina."},
+    {"palabra": "Sopa", "pista": "Se toma con cuchara", "wiki": "Sopa", "extracto": "Es un caldo con uno o más ingredientes sólidos cocidos en él. Si se clarifica, se llama consomé."},
+    {"palabra": "Papa", "pista": "Tubérculo andino, también llamado patata", "wiki": "Solanum tuberosum", "extracto": "Se domesticó hace unos ocho mil años cerca del lago Titicaca. Después se extendió por todo el mundo."},
+    {"palabra": "Leche", "pista": "Bebida blanca de la vaca", "wiki": "Leche", "extracto": "Todos los mamíferos la producen para alimentar a sus crías. También las protege de infecciones."},
+    {"palabra": "Manzana", "pista": "Fruta que mordió Blancanieves", "wiki": "Manzana", "extracto": "El árbol que la da procede de Asia Central, donde todavía crece su antepasado silvestre."}
+  ]
+}

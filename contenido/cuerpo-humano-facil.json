@@ -1,0 +1,21 @@
+{
+  "tema": "Cuerpo humano", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Corazón", "pista": "Órgano que late en el pecho", "wiki": "Corazón", "extracto": "Funciona como una bomba que impulsa la sangre por las arterias. En mamíferos y aves tiene cuatro cámaras: dos aurículas y dos ventrículos."},
+    {"palabra": "Hueso", "pista": "Pieza dura del esqueleto", "wiki": "Hueso", "extracto": "Sostiene el cuerpo, protege órganos como el cerebro y permite el movimiento. Además, en su interior se producen células de la sangre."},
+    {"palabra": "Vacuna", "pista": "Pinchazo que previene enfermedades", "wiki": "Vacuna", "extracto": "Contiene algo parecido al microbio que causa la enfermedad, a menudo una forma debilitada o muerta. Así el cuerpo aprende a defenderse."},
+    {"palabra": "Sangre", "pista": "Líquido rojo que recorre las venas", "wiki": "Sangre", "extracto": "Su color se debe a la hemoglobina de los glóbulos rojos. También transporta glóbulos blancos y plaquetas."},
+    {"palabra": "Cerebro", "pista": "Órgano con el que pensamos", "wiki": "Cerebro", "extracto": "Centraliza la actividad del sistema nervioso. Lo tiene la mayor parte de los animales, aunque en los invertebrados puede ser solo un conjunto de ganglios."},
+    {"palabra": "Pulmón", "pista": "Hay dos en el pecho y sirven para respirar", "wiki": "Pulmón", "extracto": "El derecho es más grande que el izquierdo, porque el corazón ocupa parte del espacio de ese lado."},
+    {"palabra": "Piel", "pista": "Cubre todo el cuerpo", "wiki": "Piel", "extracto": "Es la cubierta externa de los vertebrados. Bajo su capa exterior, la epidermis, está la dermis, formada por tejido conjuntivo."},
+    {"palabra": "Ojo", "pista": "Órgano de la vista", "wiki": "Ojo", "extracto": "Capta la luz, la enfoca con un sistema de lentes y la convierte en impulsos que viajan por el nervio óptico."},
+    {"palabra": "Músculo", "pista": "El bíceps es uno", "wiki": "Músculo", "extracto": "Genera movimiento al contraerse y relajarse. Está formado por unas células especializadas llamadas miocitos."},
+    {"palabra": "Estómago", "pista": "Allí llega la comida tras el esófago", "wiki": "Estómago", "extracto": "Está en la parte superior izquierda del abdomen. Mezcla los alimentos y los va enviando poco a poco al intestino. Vaciarse le toma varias horas."},
+    {"palabra": "Riñón", "pista": "Filtra la sangre y produce orina", "wiki": "Riñón", "extracto": "Además de eliminar desechos, regula la cantidad de líquidos y sales del cuerpo."},
+    {"palabra": "Diente", "pista": "Lo que cuida el odontólogo", "wiki": "Diente", "extracto": "Sirve para sujetar y masticar los alimentos. Algunos animales también lo usan para defenderse."},
+    {"palabra": "Hígado", "pista": "Órgano que produce la bilis", "wiki": "Hígado", "extracto": "Está en la parte superior derecha del abdomen. Almacena vitaminas, fabrica proteínas y ayuda a eliminar sustancias tóxicas."},
+    {"palabra": "Lengua", "pista": "Músculo del gusto", "wiki": "Lengua (anatomía)", "extracto": "Interviene en el sentido del gusto, en tragar y en hablar. También mantiene húmeda la boca."},
+    {"palabra": "Virus", "pista": "Causa la gripe y el resfriado", "wiki": "Virus", "extracto": "Es un agente infeccioso microscópico que solo se multiplica dentro de las células de otros seres vivos. No está formado por células."},
+    {"palabra": "Costilla", "pista": "Hueso curvo del tórax", "wiki": "Costilla", "extracto": "Protege el corazón y los pulmones. Junto con las demás forma una caja que se expande al respirar."}
+  ]
+}

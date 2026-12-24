@@ -1,0 +1,20 @@
+{
+  "tema": "Deportes", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Olimpiadas", "pista": "Se celebran cada cuatro años bajo cinco aros", "wiki": "Juegos Olímpicos", "extracto": "Participan atletas de más de doscientos países. Las de verano y las de invierno se alternan cada dos años."},
+    {"palabra": "Baloncesto", "pista": "Deporte de la NBA", "wiki": "Baloncesto", "extracto": "Juegan cinco por equipo y el aro está a 3,05 metros de altura."},
+    {"palabra": "Gimnasia", "pista": "Deporte de anillas, potro y barras", "wiki": "Gimnasia", "extracto": "Exige equilibrio, fuerza y flexibilidad. También se practica solo para mantenerse en forma."},
+    {"palabra": "Atletismo", "pista": "Reúne carreras, saltos y lanzamientos", "wiki": "Atletismo", "extracto": "Está considerado el deporte organizado más antiguo. Su nombre viene de la palabra griega para «competición»."},
+    {"palabra": "Balonmano", "pista": "Se marcan goles con la mano", "wiki": "Balonmano", "extracto": "Juegan siete por equipo. Solo se pueden dar tres pasos con la pelota sin botarla."},
+    {"palabra": "Wimbledon", "pista": "Torneo de tenis sobre hierba", "wiki": "Campeonato de Wimbledon", "extracto": "Se juega en Londres desde 1877 y es el más antiguo del mundo. Es uno de los cuatro Grand Slam."},
+    {"palabra": "Snowboard", "pista": "Deslizarse por la nieve en una sola tabla", "wiki": "Snowboard", "extracto": "Forma parte de los Juegos Olímpicos de Invierno desde 1998."},
+    {"palabra": "Triatlón", "pista": "Nadar, pedalear y correr", "wiki": "Triatlón", "extracto": "Las tres pruebas se hacen seguidas. El tiempo que se tarda en cambiar de una a otra también cuenta."},
+    {"palabra": "Waterpolo", "pista": "Deporte de equipo con porterías en la piscina", "wiki": "Waterpolo", "extracto": "Cada equipo tiene en el agua seis jugadores de campo y un portero."},
+    {"palabra": "Patinaje", "pista": "Se hace sobre ruedas o sobre hielo", "wiki": "Patinaje", "extracto": "Puede ser de velocidad o artístico. Las pistas para practicarlo se llaman patinódromos."},
+    {"palabra": "Jabalina", "pista": "Especie de lanza que se arroja en atletismo", "wiki": "Lanzamiento de jabalina", "extracto": "Gana quien la envía más lejos. La prueba es olímpica desde 1908."},
+    {"palabra": "Taekwondo", "pista": "Arte marcial coreano de patadas", "wiki": "Taekwondo", "extracto": "Lo fundó en 1955 el general Choi Hong Hi, aunque su organización se dividió después en varias ramas."},
+    {"palabra": "Maracaná", "pista": "Estadio mítico de Río de Janeiro", "wiki": "Estadio de Maracaná", "extracto": "Empezó a construirse en 1949 y fue durante mucho tiempo el más grande del mundo. Su nombre oficial es el del periodista Mário Filho."},
+    {"palabra": "Pértiga", "pista": "Vara flexible para saltar muy alto", "wiki": "Salto con pértiga", "extracto": "Mide de cuatro a cinco metros y suele ser de fibra de vidrio y carbono."},
+    {"palabra": "Remo", "pista": "Avanzar en bote de espaldas a la meta", "wiki": "Remo (deporte)", "extracto": "Puede haber una o varias personas en la embarcación, y a veces un timonel que las guía."}
+  ]
+}

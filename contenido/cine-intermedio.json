@@ -1,0 +1,21 @@
+{
+  "tema": "Cine", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Hollywood", "pista": "Barrio de Los Ángeles y capital del cine", "wiki": "Hollywood", "extracto": "Se fundó como municipio en 1903 y se unió a la ciudad en 1910. Poco después llegaron los grandes estudios."},
+    {"palabra": "Casablanca", "pista": "«Siempre nos quedará París»", "wiki": "Casablanca (película)", "extracto": "La protagonizan Humphrey Bogart e Ingrid Bergman. Es de 1942 y transcurre en una ciudad de Marruecos."},
+    {"palabra": "Psicosis", "pista": "Asesinato en la ducha, de Hitchcock", "wiki": "Psicosis (película)", "extracto": "Se estrenó en 1960. Anthony Perkins interpreta a Norman Bates, el dueño de un motel."},
+    {"palabra": "Subtítulo", "pista": "Texto al pie de la imagen", "wiki": "Subtítulo", "extracto": "Traduce o transcribe los diálogos. Permite oír las voces originales y ayuda a aprender idiomas."},
+    {"palabra": "Animación", "pista": "Da vida a los dibujos", "wiki": "Animación", "extracto": "Crea la ilusión de movimiento con muchas imágenes que cambian un poco cada vez. También puede hacerse con muñecos o por computadora."},
+    {"palabra": "Documental", "pista": "Película sobre hechos reales", "wiki": "Documental", "extracto": "Muestra un aspecto de la realidad según el punto de vista de su autor. Suele tener un narrador."},
+    {"palabra": "Terminator", "pista": "«Volveré», dijo este ciborg", "wiki": "The Terminator", "extracto": "James Cameron la dirigió en 1984. Arnold Schwarzenegger interpreta a una máquina asesina enviada desde el futuro."},
+    {"palabra": "Jedi", "pista": "Caballero con sable de luz", "wiki": "Jedi", "extracto": "Pertenece a una orden ficticia que protege la República en el universo de Star Wars."},
+    {"palabra": "Friends", "pista": "Serie de seis amigos en Nueva York", "wiki": "Friends", "extracto": "Se emitió entre 1994 y 2004. La crearon Marta Kauffman y David Crane."},
+    {"palabra": "Western", "pista": "Género de vaqueros", "wiki": "Wéstern", "extracto": "Suele ambientarse en la frontera de Estados Unidos en la segunda mitad del siglo XIX."},
+    {"palabra": "Cannes", "pista": "Festival de la Palma de Oro", "wiki": "Festival de Cannes", "extracto": "Se celebra cada año en la Riviera Francesa y es uno de los más importantes del mundo."},
+    {"palabra": "Claqueta", "pista": "Suena antes de cada toma", "wiki": "Claqueta", "extracto": "Sirve para sincronizar la imagen y el sonido, y para identificar la escena que se graba."},
+    {"palabra": "Lumière", "pista": "Hermanos que patentaron el cinematógrafo", "wiki": "Hermanos Lumière", "extracto": "Auguste y Louis hicieron su primera proyección comercial en París, el 28 de diciembre de 1895."},
+    {"palabra": "Tarantino", "pista": "Director de Pulp Fiction", "wiki": "Quentin Tarantino", "extracto": "También es guionista y actor. Se dio a conocer en 1992 con una película independiente, Reservoir Dogs."},
+    {"palabra": "Doblaje", "pista": "Sustituye las voces originales", "wiki": "Doblaje", "extracto": "Permite ver una obra en otro idioma sin leer. También se usa en series y videojuegos."},
+    {"palabra": "Corleone", "pista": "Apellido de El padrino", "wiki": "Vito Corleone", "extracto": "Vito es el personaje creado por el novelista Mario Puzo. Francis Ford Coppola llevó la historia al cine."}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "tema": "Literatura", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Quijote", "pista": "Hidalgo que luchó contra molinos de viento", "wiki": "Don Quijote de la Mancha", "extracto": "Su primera parte apareció en 1605 y la segunda, en 1615. Es una de las obras más importantes de la literatura universal."},
+    {"palabra": "Drácula", "pista": "Conde vampiro de Transilvania", "wiki": "Drácula", "extracto": "Es el protagonista de la novela que Bram Stoker publicó en 1897. La historia se cuenta mediante cartas y diarios."},
+    {"palabra": "Poema", "pista": "Texto que suele tener versos", "wiki": "Poema", "extracto": "Puede seguir una métrica y una rima, o no hacerlo. También los hay en prosa. Varios reunidos forman un poemario."},
+    {"palabra": "Novela", "pista": "Narración larga de ficción", "wiki": "Novela", "extracto": "Cuenta una acción total o parcialmente inventada. La extensión le permite desarrollar personajes, pasiones y costumbres."},
+    {"palabra": "Cuento", "pista": "Caperucita Roja es uno", "wiki": "Cuento", "extracto": "Es una narración breve, con pocos personajes y un argumento sencillo. Durante mucho tiempo se transmitió sobre todo de forma oral."},
+    {"palabra": "Fábula", "pista": "Historia de animales con moraleja", "wiki": "Fábula", "extracto": "Los animales hablan y se comportan como personas. La enseñanza suele aparecer al final."},
+    {"palabra": "Pinocho", "pista": "Le crecía la nariz al mentir", "wiki": "Pinocho", "extracto": "Es una marioneta de madera creada por el italiano Carlo Collodi. Sus aventuras se publicaron en un periódico entre 1881 y 1883."},
+    {"palabra": "Hamlet", "pista": "«Ser o no ser»", "wiki": "Hamlet", "extracto": "Es el príncipe de Dinamarca de la tragedia de Shakespeare. Quiere vengarse de su tío Claudio, que asesinó a su padre."},
+    {"palabra": "Libro", "pista": "Lo que se pide prestado en una biblioteca", "wiki": "Libro", "extracto": "Según la definición citada por la Unesco, debe tener al menos veinticinco hojas. Con menos se considera un folleto."},
+    {"palabra": "Verso", "pista": "Cada línea de una poesía", "wiki": "Verso", "extracto": "Es menor que la estrofa. En las lenguas romances, los textos más antiguos que se conservan están escritos así, y no en prosa."},
+    {"palabra": "Alicia", "pista": "Siguió a un conejo blanco", "wiki": "Las aventuras de Alicia en el país de las maravillas", "extracto": "La creó Lewis Carroll, seudónimo del matemático Charles Dodgson. El libro se publicó en 1865."},
+    {"palabra": "Romeo", "pista": "Enamorado de Julieta", "wiki": "Romeo y Julieta", "extracto": "En la tragedia de Shakespeare, los dos jóvenes se casan en secreto a pesar de la rivalidad entre sus familias."},
+    {"palabra": "Ilíada", "pista": "Poema sobre la guerra de Troya", "wiki": "Ilíada", "extracto": "Narra 51 días del último año de la guerra y gira en torno a la cólera de Aquiles. Tiene más de quince mil versos."},
+    {"palabra": "Tarzán", "pista": "Creció entre simios en la selva", "wiki": "Tarzán", "extracto": "Lo creó Edgar Rice Burroughs. Es hijo de una familia aristocrática británica y aparece en cerca de treinta novelas."},
+    {"palabra": "Sherlock", "pista": "Nombre del detective Holmes", "wiki": "Sherlock Holmes", "extracto": "Lo creó Arthur Conan Doyle en 1887. Protagoniza cuatro novelas y 56 relatos."},
+    {"palabra": "Homero", "pista": "Poeta griego al que se atribuye la Odisea", "wiki": "Homero", "extracto": "También se le atribuye la Ilíada. Desde la Antigüedad se discute si ambas obras son de la misma persona."},
+    {"palabra": "Teatro", "pista": "Se representa en un escenario", "wiki": "Teatro", "extracto": "Combina palabra, gestos, música y escenografía. La palabra nombra el arte, el género literario y el edificio."},
+    {"palabra": "Gulliver", "pista": "Viajero en el país de Liliput", "wiki": "Los viajes de Gulliver", "extracto": "Lo creó el irlandés Jonathan Swift, que se burlaba así de los relatos de viajes de su época."}
+  ]
+}

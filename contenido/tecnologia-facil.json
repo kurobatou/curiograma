@@ -1,0 +1,25 @@
+{
+  "tema": "Tecnología", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Internet", "pista": "La red mundial", "wiki": "Internet", "extracto": "Es un conjunto de redes conectadas entre sí. Sus orígenes están en 1969, con la primera conexión de una red llamada ARPANET."},
+    {"palabra": "Robot", "pista": "Máquina que actúa por sí sola", "wiki": "Robot", "extracto": "Puede ser un aparato físico o un programa. Su nombre viene de una palabra checa que significa «trabajo forzado»."},
+    {"palabra": "Rueda", "pista": "Invento redondo que hizo rodar los carros", "wiki": "Rueda", "extracto": "Es uno de los inventos fundamentales de la humanidad. Además del transporte, sirvió para hacer alfarería."},
+    {"palabra": "Teléfono", "pista": "Aparato para hablar a distancia", "wiki": "Teléfono", "extracto": "El italiano Antonio Meucci construyó un prototipo en 1854, pero no pudo pagar la patente definitiva."},
+    {"palabra": "Radio", "pista": "Emite música y noticias sin imágenes", "wiki": "Radio (medio de comunicación)", "extracto": "Envía el sonido mediante ondas. Hoy también se transmite por internet."},
+    {"palabra": "Reloj", "pista": "Marca las horas", "wiki": "Reloj", "extracto": "Se usa desde la Antigüedad. Los primeros medían el tiempo con el Sol, el agua o la arena."},
+    {"palabra": "Avión", "pista": "Vuela con alas fijas y motores", "wiki": "Avión", "extracto": "También se llama aeroplano. Los que no tienen motor se llaman planeadores."},
+    {"palabra": "Tren", "pista": "Circula sobre rieles", "wiki": "Tren", "extracto": "Antes de la locomotora, sus vagones eran arrastrados por caballos o tirados con cables."},
+    {"palabra": "Bombilla", "pista": "Da luz con un filamento", "wiki": "Lámpara incandescente", "extracto": "La corriente calienta un hilo de tungsteno hasta ponerlo al rojo blanco. El vidrio lo protege del oxígeno."},
+    {"palabra": "Cámara", "pista": "Sirve para tomar fotos", "wiki": "Cámara fotográfica", "extracto": "Su antepasada era una habitación oscura en la que se proyectaban imágenes, que había que calcar a mano."},
+    {"palabra": "Brújula", "pista": "Su aguja señala el norte", "wiki": "Brújula", "extracto": "Aprovecha el magnetismo de la Tierra. Cerca de los polos deja de ser útil."},
+    {"palabra": "Papel", "pista": "Se fabrica con celulosa de los árboles", "wiki": "Papel", "extracto": "Se hace con fibras vegetales molidas y suspendidas en agua, que después se secan."},
+    {"palabra": "Motor", "pista": "Hace andar al coche", "wiki": "Motor", "extracto": "Transforma otra energía, como la de un combustible o la electricidad, en movimiento."},
+    {"palabra": "Bicicleta", "pista": "Vehículo de dos ruedas con pedales", "wiki": "Bicicleta", "extracto": "La mueve la fuerza de las piernas de quien viaja en ella."},
+    {"palabra": "Dron", "pista": "Vuela sin piloto a bordo", "wiki": "Vehículo aéreo no tripulado", "extracto": "Puede manejarse a distancia o volar de manera autónoma."},
+    {"palabra": "Televisor", "pista": "Aparato con pantalla de la sala", "wiki": "Televisor", "extracto": "Recibe y reproduce imágenes y sonidos emitidos a distancia. Su nombre combina una palabra griega y otra latina."},
+    {"palabra": "Teclado", "pista": "Con él escribes en la computadora", "wiki": "Teclado (informática)", "extracto": "Se inspiró en el de las máquinas de escribir."},
+    {"palabra": "Ratón", "pista": "Mueve el puntero en la pantalla", "wiki": "Ratón (informática)", "extracto": "Detecta su propio movimiento sobre la mesa. Puede funcionar con cable o sin él."},
+    {"palabra": "Píxel", "pista": "Puntito de una imagen digital", "wiki": "Píxel", "extracto": "Es la unidad mínima que forma la imagen. Suele verse como un cuadrado pequeño, aunque en teoría no tiene forma fija."},
+    {"palabra": "Imprenta", "pista": "Máquina para hacer muchos libros", "wiki": "Imprenta", "extracto": "Se implantó en Europa a mediados del siglo XV y provocó una revolución cultural."}
+  ]
+}

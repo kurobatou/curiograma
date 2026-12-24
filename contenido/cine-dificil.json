@@ -1,0 +1,19 @@
+{
+  "tema": "Cine", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Neorrealismo", "pista": "Movimiento de Ladrón de bicicletas", "wiki": "Neorrealismo italiano", "extracto": "Surgió en Italia tras la Segunda Guerra Mundial. Buscaba mostrar la vida real de la gente común."},
+    {"palabra": "Metrópolis", "pista": "Ciudad futurista de Fritz Lang", "wiki": "Metrópolis (película de 1927)", "extracto": "Es una película muda alemana de ciencia ficción. El rodaje duró diecisiete meses."},
+    {"palabra": "Travelling", "pista": "Movimiento de cámara sobre rieles", "wiki": "Trávelin", "extracto": "La cámara se acerca, se aleja o acompaña lo que filma. Las vías evitan que tiemble la imagen."},
+    {"palabra": "Méliès", "pista": "Cineasta de Viaje a la Luna", "wiki": "Georges Méliès", "extracto": "Era ilusionista y fue pionero de los efectos especiales en los comienzos del cine."},
+    {"palabra": "Kane", "pista": "Ciudadano que murió diciendo «Rosebud»", "wiki": "Citizen Kane", "extracto": "Orson Welles dirigió y protagonizó la película en 1941. Fue su primer largometraje y está considerada una obra maestra."},
+    {"palabra": "Viridiana", "pista": "Película de Buñuel con Silvia Pinal", "wiki": "Viridiana", "extracto": "Es de 1961 y se basa vagamente en una novela de Benito Pérez Galdós. Cuenta la historia de una joven muy religiosa."},
+    {"palabra": "Buñuel", "pista": "Aragonés que filmó Un perro andaluz", "wiki": "Luis Buñuel", "extracto": "Nació en Calanda y se nacionalizó mexicano. Hizo la mayor parte de su obra en México y Francia."},
+    {"palabra": "Bergman", "pista": "Sueco que dirigió El séptimo sello", "wiki": "Ingmar Bergman", "extracto": "Sus películas tratan de la muerte, la fe y la soledad. También fue dramaturgo."},
+    {"palabra": "Eisenstein", "pista": "Director de El acorazado Potemkin", "wiki": "Serguéi Eisenstein", "extracto": "Este cineasta soviético revolucionó el montaje. Tuvo varios conflictos con las autoridades de su país."},
+    {"palabra": "MacGuffin", "pista": "Excusa argumental que popularizó Hitchcock", "wiki": "Macguffin", "extracto": "Es un objeto o suceso que mueve a los personajes, aunque en sí mismo importe poco."},
+    {"palabra": "Dogma", "pista": "Movimiento danés de Lars von Trier", "wiki": "Dogma 95", "extracto": "Lo fundó en 1995 junto a Thomas Vinterberg. Seguía diez reglas para volver a un cine sencillo."},
+    {"palabra": "Bollywood", "pista": "La industria del cine en Bombay", "wiki": "Bollywood", "extracto": "Produce películas en hindi. Su nombre es un juego de palabras con el de la meca del cine estadounidense."},
+    {"palabra": "Zoótropo", "pista": "Tambor con ranuras que anima dibujos", "wiki": "Zoótropo", "extracto": "Lo creó William George Horner en 1834. Al girar, las imágenes parecen moverse."},
+    {"palabra": "Kinetoscopio", "pista": "Precursor del proyector, para una sola persona", "wiki": "Quinetoscopio", "extracto": "El espectador miraba por un visor mientras una tira de película pasaba ante una luz. Se desarrolló en el laboratorio de Edison."}
+  ]
+}

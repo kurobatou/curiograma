@@ -1,0 +1,20 @@
+{
+  "tema": "Tecnología", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Transistor", "pista": "Interruptor diminuto de los chips", "wiki": "Transistor", "extracto": "Es un semiconductor que deja pasar o corta la corriente. También sirve para amplificarla."},
+    {"palabra": "Astrolabio", "pista": "«Buscador de estrellas» de los navegantes", "wiki": "Astrolabio", "extracto": "Permitía localizar los astros, averiguar la hora y calcular la latitud."},
+    {"palabra": "Ábaco", "pista": "Instrumento para calcular con bolitas", "wiki": "Ábaco", "extracto": "Tiene unos cinco mil años. Consiste en un marco con barras por las que se deslizan las cuentas."},
+    {"palabra": "Enigma", "pista": "Máquina alemana de cifrado", "wiki": "Enigma (máquina)", "extracto": "La inventó Arthur Scherbius y se vendió primero para uso comercial. Los Aliados lograron descifrar sus mensajes en la Segunda Guerra Mundial."},
+    {"palabra": "Anticitera", "pista": "Isla del «ordenador» griego antiguo", "wiki": "Mecanismo de Anticitera", "extracto": "El mecanismo se recuperó de un naufragio en 1901. Tiene más de dos mil años y servía para predecir posiciones de los astros."},
+    {"palabra": "Arpanet", "pista": "Red militar precursora de internet", "wiki": "ARPANET", "extracto": "La encargó el Departamento de Defensa de Estados Unidos. Su primer nodo estuvo en la Universidad de California en Los Ángeles."},
+    {"palabra": "Dirigible", "pista": "El Hindenburg era uno", "wiki": "Dirigible", "extracto": "Flota gracias a un gas más ligero que el aire. Se usaba hidrógeno, que arde con facilidad; hoy se prefiere el helio."},
+    {"palabra": "Daguerrotipo", "pista": "Primera técnica fotográfica difundida", "wiki": "Daguerrotipo", "extracto": "Se presentó en París en 1839. La desarrolló Louis Daguerre a partir de los trabajos de Niépce."},
+    {"palabra": "Fonógrafo", "pista": "Primer aparato para grabar y reproducir sonido", "wiki": "Fonógrafo", "extracto": "Lo inventó Edison en la década de 1870. El sonido quedaba registrado en un surco sobre un cilindro."},
+    {"palabra": "Telégrafo", "pista": "Enviaba mensajes con puntos y rayas", "wiki": "Telégrafo", "extracto": "Usaba señales eléctricas a través de cables. Sustituyó a los sistemas de señales ópticas."},
+    {"palabra": "Sextante", "pista": "Mide el ángulo entre un astro y el horizonte", "wiki": "Sextante", "extracto": "Con esa medida y la hora, los navegantes calculaban su latitud."},
+    {"palabra": "Criptografía", "pista": "Arte de escribir mensajes secretos", "wiki": "Criptografía", "extracto": "Su nombre griego significa «escritura secreta». Hoy protege las comunicaciones digitales."},
+    {"palabra": "Marconi", "pista": "Italiano pionero de la radio", "wiki": "Guglielmo Marconi", "extracto": "Desarrolló la telegrafía sin hilos y compartió el Nobel de Física de 1909. La radio, en realidad, fue obra de muchas personas."},
+    {"palabra": "Baquelita", "pista": "Primer plástico totalmente sintético", "wiki": "Baquelita", "extracto": "La creó Leo Baekeland en 1907 y lleva su nombre. Se usó mucho en teléfonos y radios."},
+    {"palabra": "Morse", "pista": "Su SOS son tres puntos, tres rayas y tres puntos", "wiki": "Código morse", "extracto": "Es un código que representa letras y números con señales intermitentes."}
+  ]
+}

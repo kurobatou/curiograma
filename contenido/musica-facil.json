@@ -1,0 +1,21 @@
+{
+  "tema": "Música", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Guitarra", "pista": "Instrumento de seis cuerdas", "wiki": "Guitarra", "extracto": "Es de cuerda pulsada. Las barritas metálicas del mástil, llamadas trastes, marcan dónde pisar cada nota."},
+    {"palabra": "Piano", "pista": "Tiene teclas blancas y negras", "wiki": "Piano", "extracto": "Al pulsar una tecla, un mecanismo golpea cuerdas de acero. Por eso se clasifica como instrumento de cuerda percutida."},
+    {"palabra": "Tango", "pista": "Baile típico de Buenos Aires", "wiki": "Tango", "extracto": "También nació en Montevideo, a orillas del Río de la Plata. Mezcla raíces africanas, gauchescas, españolas e italianas."},
+    {"palabra": "Violín", "pista": "Se toca con arco y apoyado en el hombro", "wiki": "Violín", "extracto": "Es el más pequeño y agudo de su familia. Tiene cuatro cuerdas y un mástil sin trastes."},
+    {"palabra": "Tambor", "pista": "Se golpea con palos o con las manos", "wiki": "Tambor", "extracto": "Consta de una caja, casi siempre cilíndrica, y una membrana tensa llamada parche."},
+    {"palabra": "Flauta", "pista": "El instrumento de Hamelín", "wiki": "Flauta", "extracto": "Es un tubo con orificios por el que se sopla. Aparece en casi todas las culturas y puede ser uno de los instrumentos más antiguos."},
+    {"palabra": "Trompeta", "pista": "Instrumento de viento de metal con tres pistones", "wiki": "Trompeta", "extracto": "Suena gracias a la vibración de los labios en la boquilla. La más común está afinada en si bemol."},
+    {"palabra": "Ópera", "pista": "Teatro cantado", "wiki": "Ópera", "extracto": "Une actuación, canto y orquesta. Forma parte de la tradición de la música clásica europea."},
+    {"palabra": "Coro", "pista": "Grupo de personas que cantan juntas", "wiki": "Coro", "extracto": "Interpreta una pieza de forma coordinada y suele seguir las indicaciones de un director."},
+    {"palabra": "Salsa", "pista": "Baile caribeño con nombre de aderezo", "wiki": "Salsa (género musical)", "extracto": "Surgió en Nueva York con influencias de Cuba, Puerto Rico y otros lugares del Caribe."},
+    {"palabra": "Rock", "pista": "Género de los Rolling Stones", "wiki": "Rock", "extracto": "Nació en Estados Unidos en los años cincuenta. Bebió del blues, del rhythm and blues y del country."},
+    {"palabra": "Jazz", "pista": "Género nacido en Nueva Orleans", "wiki": "Jazz", "extracto": "Surgió a finales del siglo XIX en las comunidades afroamericanas y después se extendió por el mundo. Más que un estilo, es una familia de estilos."},
+    {"palabra": "Batería", "pista": "Reúne bombo, caja y platillos", "wiki": "Batería (instrumento musical)", "extracto": "Es un conjunto de instrumentos de percusión preparado para que lo toque una sola persona."},
+    {"palabra": "Canción", "pista": "Tiene letra y música", "wiki": "Canción", "extracto": "Es una composición para la voz, a menudo con instrumentos. Su letra suele ser poética y con rima."},
+    {"palabra": "Arpa", "pista": "Instrumento grande de cuerdas verticales", "wiki": "Arpa", "extracto": "Tiene un marco y muchas cuerdas que se pulsan con los dedos. Sus orígenes se remontan al Antiguo Egipto y a Grecia."},
+    {"palabra": "Nota", "pista": "Do, re o mi", "wiki": "Nota (sonido)", "extracto": "Representa la altura de un sonido. Los nombres que usamos se atribuyen al monje Guido de Arezzo."}
+  ]
+}

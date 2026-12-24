@@ -1,0 +1,22 @@
+{
+  "tema": "Mitología", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Zeus", "pista": "Rey de los dioses griegos", "wiki": "Zeus", "extracto": "Gobernaba desde el monte Olimpo. Su arma era el rayo, símbolo de su poder sobre el cielo."},
+    {"palabra": "Medusa", "pista": "Tenía serpientes por cabello", "wiki": "Medusa (mitología)", "extracto": "Convertía en piedra a quien la mirara a los ojos. Perseo le cortó la cabeza, que terminó en el escudo de Atenea."},
+    {"palabra": "Thor", "pista": "Dios nórdico del trueno", "wiki": "Thor", "extracto": "También se lo relacionaba con las cosechas, la protección y las batallas. Su arma era un martillo."},
+    {"palabra": "Hércules", "pista": "Héroe de los doce trabajos", "wiki": "Hércules", "extracto": "Es el nombre romano del griego Heracles. Para los romanos era hijo de Júpiter y de la mortal Alcmena."},
+    {"palabra": "Dragón", "pista": "Criatura que echa fuego por la boca", "wiki": "Dragón", "extracto": "Aparece en culturas de todo el mundo con rasgos distintos. Los más conocidos son los europeos y los orientales."},
+    {"palabra": "Sirena", "pista": "Mitad mujer, mitad pez", "wiki": "Sirena", "extracto": "En la tradición griega tenía cuerpo de ave. Atraía a los navegantes con la dulzura de su canto."},
+    {"palabra": "Unicornio", "pista": "Caballo blanco con un cuerno", "wiki": "Unicornio", "extracto": "Pertenece al folclore europeo. En las representaciones antiguas tenía patas de antílope y pelo de cabra."},
+    {"palabra": "Ogro", "pista": "Gigante comeniños de los cuentos", "wiki": "Ogro", "extracto": "Aparece en la mitología de muchos países. Charles Perrault lo hizo famoso en 1697 con Pulgarcito."},
+    {"palabra": "Centauro", "pista": "Mitad hombre, mitad caballo", "wiki": "Centauro", "extracto": "Según la mitología griega, vivía en las montañas de Tesalia. Las hembras, poco citadas, se llamaban centáurides."},
+    {"palabra": "Poseidón", "pista": "Dios griego del mar", "wiki": "Poseidón", "extracto": "También se le atribuían los terremotos y se lo asociaba con los caballos. Los romanos lo llamaron Neptuno."},
+    {"palabra": "Minotauro", "pista": "Monstruo del laberinto de Creta", "wiki": "Minotauro", "extracto": "Tenía cuerpo de hombre y cabeza de toro. Dédalo diseñó el laberinto donde estaba encerrado."},
+    {"palabra": "Hades", "pista": "Dios griego de los muertos", "wiki": "Hades", "extracto": "Su nombre designaba también el propio reino subterráneo que gobernaba."},
+    {"palabra": "Odín", "pista": "Padre de los dioses nórdicos", "wiki": "Odín", "extracto": "Era el dios de la sabiduría, la guerra y la muerte. Recibía en su gran salón a guerreros caídos en combate."},
+    {"palabra": "Cíclope", "pista": "Gigante de un solo ojo", "wiki": "Cíclope", "extracto": "En la Odisea, Ulises se enfrenta a uno llamado Polifemo. Según otro relato, ellos fabricaron el rayo de Zeus."},
+    {"palabra": "Pandora", "pista": "Abrió la caja de los males", "wiki": "Pandora", "extracto": "Según la mitología griega fue la primera mujer, creada por Hefesto por orden de Zeus después de que Prometeo entregara el fuego a la humanidad."},
+    {"palabra": "Duende", "pista": "Ser pequeño y travieso de los bosques", "wiki": "Duende", "extracto": "Aparece en el folclore de muchas culturas. Su nombre puede venir de «dueño de casa», porque se decía que se apoderaba de los hogares."},
+    {"palabra": "Fénix", "pista": "Ave que renace de sus cenizas", "wiki": "Fénix", "extracto": "En la versión más conocida muere entre llamas. En otras se descompone antes de volver a nacer."}
+  ]
+}

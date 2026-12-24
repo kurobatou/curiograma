@@ -1,0 +1,22 @@
+{
+  "tema": "Idiomas", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Sinónimo", "pista": "«Bonito» lo es de «lindo»", "wiki": "Sinonimia (semántica)", "extracto": "Tiene un significado igual o parecido al de otra palabra de la misma categoría. «Catástrofe» y «ruina» lo son de «desastre»."},
+    {"palabra": "Vocal", "pista": "A, e, i, o, u", "wiki": "Vocal", "extracto": "Al pronunciarla, el aire sale sin obstáculos. En las consonantes, en cambio, algo le cierra o estrecha el paso."},
+    {"palabra": "Refrán", "pista": "«Más vale tarde que nunca», por ejemplo", "wiki": "Refrán", "extracto": "Es una frase popular y anónima que da un consejo o una enseñanza."},
+    {"palabra": "Latín", "pista": "Lengua de los antiguos romanos", "wiki": "Latín", "extracto": "De ella vienen el español, el francés y el italiano, entre otras. Se mantuvo como lengua científica hasta el siglo XIX."},
+    {"palabra": "Letra", "pista": "La B es la segunda", "wiki": "Letra", "extracto": "Es cada signo de un alfabeto. Cambia de forma en mayúscula o minúscula, pero sigue siendo la misma."},
+    {"palabra": "Inglés", "pista": "Idioma de Londres y Nueva York", "wiki": "Idioma inglés", "extracto": "Es el más hablado del mundo si se suman quienes lo aprendieron como segunda lengua. Pertenece a la familia germánica."},
+    {"palabra": "Verbo", "pista": "«Correr» o «dormir»", "wiki": "Verbo", "extracto": "Expresa una acción, un estado o la existencia. Es el centro del predicado."},
+    {"palabra": "Tilde", "pista": "Rayita sobre la «a» de «mamá»", "wiki": "Tilde", "extracto": "Es una marca que indica una lectura distinta de la que habría sin ella. También lo es el trazo de la letra ñ."},
+    {"palabra": "Sílaba", "pista": "«Casa» tiene dos", "wiki": "Sílaba", "extracto": "Es un grupo de sonidos en torno a un núcleo, que en español siempre es una vocal."},
+    {"palabra": "Alfabeto", "pista": "Va de la A a la Z", "wiki": "Alfabeto", "extracto": "Sus signos representan en general sonidos sueltos. En eso se diferencia de los silabarios."},
+    {"palabra": "Adjetivo", "pista": "«Alto» o «azul»", "wiki": "Adjetivo", "extracto": "Acompaña a un sustantivo y expresa una cualidad suya."},
+    {"palabra": "Antónimo", "pista": "«Frío» lo es de «caliente»", "wiki": "Antonimia", "extracto": "Tiene un significado opuesto al de otra palabra de la misma categoría gramatical."},
+    {"palabra": "Coma", "pista": "Signo de la pausa breve", "wiki": "Coma (puntuación)", "extracto": "En español se escribe pegada a la palabra anterior y separada por un espacio de la siguiente."},
+    {"palabra": "Francés", "pista": "Idioma de París", "wiki": "Idioma francés", "extracto": "Procede del latín. Además de en Europa, se habla en Canadá y en muchos países africanos."},
+    {"palabra": "Eñe", "pista": "Letra de «niño» y «mañana»", "wiki": "Ñ", "extracto": "Es la decimoquinta letra del alfabeto español. También la usan otras lenguas, como el gallego, el guaraní y el quechua."},
+    {"palabra": "Griego", "pista": "Idioma de alfa, beta y gamma", "wiki": "Idioma griego", "extracto": "Tiene más de 3.400 años de textos escritos, más que ninguna otra lengua indoeuropea."},
+    {"palabra": "Chino", "pista": "Idioma de Pekín", "wiki": "Idioma chino", "extracto": "En realidad es un conjunto de lenguas. Quienes hablan unas no siempre entienden las otras."}
+  ]
+}

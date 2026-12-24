@@ -1,0 +1,18 @@
+{
+  "tema": "Naturaleza", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Fotosíntesis", "pista": "Así fabrican las plantas su alimento con luz", "wiki": "Fotosíntesis", "extracto": "Convierte la energía del sol en energía química, que la planta usa para producir materia orgánica. También se llama función clorofílica."},
+    {"palabra": "Murciélago", "pista": "Único mamífero que vuela de verdad", "wiki": "Chiroptera", "extracto": "Sus extremidades superiores se desarrollaron como alas. Hay unas 1.400 especies: cerca de una de cada cinco especies de mamíferos."},
+    {"palabra": "Camaleón", "pista": "Reptil que cambia de color", "wiki": "Chamaeleonidae", "extracto": "Existen unas 161 especies, la mayor parte en África, al sur del Sahara. En América se llama así a veces a otros lagartos que no son parientes cercanos."},
+    {"palabra": "Colibrí", "pista": "Ave diminuta que bate las alas a toda velocidad", "wiki": "Trochilinae", "extracto": "Vive solo en América, desde Alaska hasta el sur del continente, y abunda sobre todo en las zonas tropicales."},
+    {"palabra": "Pulpo", "pista": "Molusco de ocho brazos", "wiki": "Octopoda", "extracto": "Su cuerpo blando cambia con rapidez de forma y textura, lo que le permite colarse por grietas estrechas. Tiene un pico en el centro de sus extremidades."},
+    {"palabra": "Cactus", "pista": "Planta espinosa típica del desierto", "wiki": "Cactaceae", "extracto": "Toda su familia es originaria de América, con una sola excepción: una especie que también crece en África tropical, Madagascar y Sri Lanka."},
+    {"palabra": "Hibernación", "pista": "Largo descanso de invierno", "wiki": "Hibernación", "extracto": "Durante ese tiempo el animal baja su temperatura, respira más despacio y gasta las reservas que acumuló en los meses cálidos."},
+    {"palabra": "Ecosistema", "pista": "Conjunto de seres vivos y su entorno", "wiki": "Ecosistema", "extracto": "Los organismos que lo forman dependen unos de otros, por ejemplo mediante las cadenas alimentarias, y del medio físico que comparten."},
+    {"palabra": "Polinización", "pista": "Tarea que hacen las abejas de flor en flor", "wiki": "Polinización", "extracto": "Consiste en llevar el polen desde los estambres hasta la parte receptiva de una flor, lo que permite que se formen semillas y frutos. También la hacen el viento y otros animales."},
+    {"palabra": "Orca", "pista": "Delfín gigante blanco y negro", "wiki": "Orcinus orca", "extracto": "Es la especie más grande de su familia y vive en todos los océanos. La aleta dorsal de los machos puede medir 1,8 metros."},
+    {"palabra": "Koala", "pista": "Marsupial que vive entre eucaliptos", "wiki": "Phascolarctos cinereus", "extracto": "Solo se encuentra en el este y el sur de Australia. No es un oso: sus parientes vivos más cercanos son los wombats."},
+    {"palabra": "Metamorfosis", "pista": "Cambio de renacuajo a rana", "wiki": "Metamorfosis (biología)", "extracto": "Es una transformación profunda del cuerpo de un animal durante su desarrollo. La viven muchos insectos, anfibios, moluscos y crustáceos."},
+    {"palabra": "Secuoya", "pista": "El árbol más alto del mundo", "wiki": "Sequoia sempervirens", "extracto": "Crece en California y puede superar los 115 metros de altura. Su tronco llega a medir 7,9 metros de diámetro en la base."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "tema": "Música", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Orquesta", "pista": "La dirige alguien con una batuta", "wiki": "Orquesta", "extracto": "Reúne instrumentos de distintas familias. En el teatro griego, la palabra designaba el espacio frente al escenario."},
+    {"palabra": "Flamenco", "pista": "Arte andaluz de cante, toque y baile", "wiki": "Flamenco", "extracto": "Se desarrolló sobre todo en Cádiz, Jerez y Sevilla. También tiene tradición en Murcia, Extremadura y Castilla-La Mancha."},
+    {"palabra": "Saxofón", "pista": "Lo inventó Adolphe Sax", "wiki": "Saxofón", "extracto": "Es de latón, pero se clasifica como viento madera porque suena con una caña. Nació a principios de la década de 1840 y se asocia con el jazz."},
+    {"palabra": "Acordeón", "pista": "Se toca abriendo y cerrando un fuelle", "wiki": "Acordeón", "extracto": "El fuelle une dos cajas de madera. La mano derecha puede tener teclas como las de un piano o botones redondos."},
+    {"palabra": "Partitura", "pista": "Papel que lee el pianista", "wiki": "Partitura", "extracto": "Indica con signos cómo debe interpretarse una composición. Antes de usarse papel se hacía en pergamino."},
+    {"palabra": "Sinfonía", "pista": "Beethoven compuso nueve", "wiki": "Sinfonía", "extracto": "Es una obra extensa para orquesta, casi siempre dividida en cuatro movimientos."},
+    {"palabra": "Soprano", "pista": "La voz más aguda", "wiki": "Soprano", "extracto": "En los coros y en la ópera suele llevar la melodía. La palabra es italiana y viene del latín «sobre»."},
+    {"palabra": "Bolero", "pista": "Género romántico nacido en Cuba", "wiki": "Bolero", "extracto": "La Unesco lo declaró Patrimonio de la Humanidad en 2023, como tradición de Cuba y México."},
+    {"palabra": "Reguetón", "pista": "Género urbano que popularizó Puerto Rico", "wiki": "Reguetón", "extracto": "Se originó en Panamá a finales de los años ochenta. Mezcla el reggae en español con el dancehall de Jamaica, entre otros estilos."},
+    {"palabra": "Beethoven", "pista": "Compositor sordo de la Novena", "wiki": "Ludwig van Beethoven", "extracto": "Este alemán unió el clasicismo con los comienzos del Romanticismo. También fue pianista y director de orquesta."},
+    {"palabra": "Vivaldi", "pista": "Compositor de Las cuatro estaciones", "wiki": "Antonio Vivaldi", "extracto": "Era veneciano, violinista y sacerdote. Lo apodaban «el cura rojo» por el color de su pelo."},
+    {"palabra": "Clarinete", "pista": "Instrumento de madera con una sola caña", "wiki": "Clarinete", "extracto": "Suele dividirse en cinco partes que se desmontan. Los hay de muchos tamaños, del pícolo al contrabajo."},
+    {"palabra": "Mariachi", "pista": "Conjunto mexicano con trompetas y guitarrón", "wiki": "Mariachi", "extracto": "La palabra nombra el género, al músico y al grupo. La Unesco lo reconoció como patrimonio en 2011."},
+    {"palabra": "Ritmo", "pista": "Lo que marcan los pies al bailar", "wiki": "Ritmo", "extracto": "Es la sucesión regular de elementos fuertes y débiles. Está presente en la música, la danza y la poesía."},
+    {"palabra": "Melodía", "pista": "La parte de una canción que se tararea", "wiki": "Melodía", "extracto": "Es una sucesión de sonidos que percibimos como una unidad. Combina alturas y duraciones."},
+    {"palabra": "Metrónomo", "pista": "Aparato que marca el compás", "wiki": "Metrónomo", "extracto": "Da una señal regular para mantener el pulso. Johann Maelzel patentó en 1815 su versión mecánica."}
+  ]
+}

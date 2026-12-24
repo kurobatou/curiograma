@@ -1,0 +1,22 @@
+{
+  "tema": "Naturaleza", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Delfín", "pista": "Cetáceo juguetón de hocico alargado", "wiki": "Delphinidae", "extracto": "Es un mamífero, no un pez. Su familia reúne 37 especies, casi todas de entre dos y tres metros. Respira por un orificio que tiene en lo alto de la cabeza."},
+    {"palabra": "Abeja", "pista": "Insecto que fabrica miel", "wiki": "Anthophila", "extracto": "Se conocen más de veinte mil especies. Sus antepasados eran depredadores de otros insectos, parientes de las avispas."},
+    {"palabra": "Pingüino", "pista": "Ave que nada pero no vuela", "wiki": "Spheniscidae", "extracto": "Vive casi solo en el hemisferio sur; la excepción es el de las islas Galápagos. El nombre científico de su orden significa «cuñita», por la forma de su cuerpo al nadar."},
+    {"palabra": "León", "pista": "Felino con melena", "wiki": "Panthera leo", "extracto": "Vive en el África subsahariana y en una pequeña zona del noroeste de la India. En tiempos históricos también habitó el norte de África y los Balcanes."},
+    {"palabra": "Elefante", "pista": "El animal terrestre más grande", "wiki": "Elephantidae", "extracto": "Hoy existen tres especies. Los mamuts, ya extinguidos, pertenecían a la misma familia."},
+    {"palabra": "Jirafa", "pista": "Animal africano de cuello larguísimo", "wiki": "Giraffa camelopardalis", "extracto": "Es el más alto de los animales terrestres: puede llegar a 5,7 metros. Así alcanza hojas a las que otros herbívoros no llegan."},
+    {"palabra": "Tigre", "pista": "Gran felino a rayas", "wiki": "Panthera tigris", "extracto": "Es el félido más grande del mundo, por encima del león. En libertad solo se encuentra en Asia."},
+    {"palabra": "Ballena", "pista": "Gigante marino que respira aire", "wiki": "Balaenidae", "extracto": "En sentido estricto, el nombre corresponde a una familia de cuatro especies. En la práctica se usa para muchos otros grandes cetáceos, como el rorcual azul."},
+    {"palabra": "Tortuga", "pista": "Reptil con caparazón", "wiki": "Testudines", "extracto": "También se llama quelonio. Su caparazón protege los órganos internos. Entre los animales vivos, está emparentada de cerca con los cocodrilos y las aves."},
+    {"palabra": "Serpiente", "pista": "Reptil sin patas", "wiki": "Serpentes", "extracto": "Surgió en el Cretácico. Algunas, como las cobras y las víboras, matan con veneno; otras, como las boas y los pitones, lo hacen apretando a su presa."},
+    {"palabra": "Mariposa", "pista": "Fue oruga antes de tener alas", "wiki": "Lepidoptera", "extracto": "Aunque las más conocidas vuelan de día, la mayoría de las especies son nocturnas. Muchas ayudan a polinizar las plantas."},
+    {"palabra": "Canguro", "pista": "Marsupial saltarín de Australia", "wiki": "Macropodinae", "extracto": "Su subfamilia tiene al menos 51 especies. Algunas reciben nombres propios, como ualabí o pademelón."},
+    {"palabra": "Árbol", "pista": "Planta alta con tronco", "wiki": "Árbol", "extracto": "Es una planta de tallo leñoso que se ramifica a cierta altura del suelo. No hay acuerdo sobre la altura mínima: según la fuente, va de dos a seis metros."},
+    {"palabra": "Flor", "pista": "La rosa y el clavel, por ejemplo", "wiki": "Flor", "extracto": "Es la estructura con la que se reproducen muchas plantas. Su función es producir semillas, de las que nacerá la siguiente generación."},
+    {"palabra": "Perro", "pista": "El mejor amigo del hombre", "wiki": "Canis familiaris", "extracto": "Es, junto con el gato, el animal de compañía más popular. En 2013 se calculaba que había entre 700 y 987 millones en el mundo."},
+    {"palabra": "Gato", "pista": "Mascota que maúlla", "wiki": "Felis catus", "extracto": "Es uno de los animales domésticos más comunes. En 2017 se estimaba que había unos seiscientos millones, contando los callejeros."},
+    {"palabra": "Hormiga", "pista": "Insecto que vive en colonias bajo tierra", "wiki": "Formicidae", "extracto": "Pertenece al mismo orden que las avispas y las abejas. Evolucionó hace más de cien millones de años y se diversificó cuando se extendieron las plantas con flor."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tema": "Cuerpo humano", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Hipocampo", "pista": "Zona del cerebro con nombre de caballito de mar", "wiki": "Hipocampo (anatomía)", "extracto": "Un anatomista del siglo XVI, Giulio Cesare Aranzio, lo llamó así por su forma. Pertenece al sistema límbico."},
+    {"palabra": "Insulina", "pista": "Hormona que regula el azúcar en la sangre", "wiki": "Insulina", "extracto": "La producen las células beta del páncreas. Permite que la glucosa entre en las células."},
+    {"palabra": "Esternón", "pista": "Hueso plano en el centro del pecho", "wiki": "Esternón", "extracto": "Está formado por varias piezas soldadas. Ayuda a proteger el corazón y parte de los pulmones."},
+    {"palabra": "Hipócrates", "pista": "Médico griego de un famoso juramento", "wiki": "Hipócrates", "extracto": "Nació en la isla de Cos y ejerció durante el siglo de Pericles. Se lo considera el padre de la medicina."},
+    {"palabra": "Melanina", "pista": "Pigmento que oscurece la piel y el pelo", "wiki": "Melanina", "extracto": "La producen unas células llamadas melanocitos. Su nombre viene de la palabra griega para «negro»."},
+    {"palabra": "Cóclea", "pista": "Caracol del oído interno", "wiki": "Cóclea", "extracto": "Está enrollada en espiral. Sus células ciliadas transforman las vibraciones del sonido en impulsos nerviosos."},
+    {"palabra": "Epidermis", "pista": "Capa externa de la piel", "wiki": "Epidermis", "extracto": "Es una barrera frente al exterior. En los párpados mide apenas 0,1 milímetros de grosor."},
+    {"palabra": "Falange", "pista": "Hueso de los dedos", "wiki": "Falange (hueso)", "extracto": "Las hay en las manos y en los pies, tanto en el ser humano como en otros vertebrados de cuatro extremidades."},
+    {"palabra": "Eritrocito", "pista": "Nombre científico del glóbulo rojo", "wiki": "Eritrocito", "extracto": "Es la célula más numerosa de la sangre y transporta el oxígeno. En los mamíferos no tiene núcleo."},
+    {"palabra": "Sinapsis", "pista": "Punto de contacto entre neuronas", "wiki": "Sinapsis", "extracto": "Allí se transmite el impulso nervioso. Empieza con una descarga química que produce una corriente eléctrica."},
+    {"palabra": "Colágeno", "pista": "Proteína de tendones, piel y ligamentos", "wiki": "Colágeno", "extracto": "Es la proteína más abundante en el cuerpo de los animales. También está en los huesos y en la córnea."},
+    {"palabra": "Hipotálamo", "pista": "Región cerebral situada bajo el tálamo", "wiki": "Hipotálamo", "extracto": "Produce hormonas como la oxitocina y regula la actividad de la hipófisis."},
+    {"palabra": "Bazo", "pista": "Órgano que retira glóbulos rojos viejos", "wiki": "Bazo", "extracto": "Forma parte del sistema linfático y es importante para las defensas. Está en la parte superior izquierda del abdomen."}
+  ]
+}

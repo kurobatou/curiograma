@@ -1,0 +1,21 @@
+{
+  "tema": "Astronomía", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Púlsar", "pista": "Estrella de neutrones que parece un faro", "wiki": "Púlsar", "extracto": "Gira muy rápido y está muy magnetizada. Su radiación sale por los polos magnéticos y nos llega en intervalos cortos y regulares."},
+    {"palabra": "Encélado", "pista": "Luna helada de Saturno", "wiki": "Encélado (satélite)", "extracto": "Mide algo más de 500 kilómetros de diámetro. Su capa de hielo refleja casi toda la luz, por eso a mediodía está a 198 °C bajo cero."},
+    {"palabra": "Perihelio", "pista": "Punto de una órbita más próximo al Sol", "wiki": "Perihelio", "extracto": "En él, el astro se mueve a su velocidad máxima, como establece la segunda ley de Kepler. Lo contrario es el afelio."},
+    {"palabra": "Cuásar", "pista": "Núcleo galáctico extremadamente luminoso", "wiki": "Cuásar", "extracto": "Su energía viene de la materia que cae hacia un agujero negro supermasivo. Emite desde ondas de radio hasta rayos X."},
+    {"palabra": "Paralaje", "pista": "Desplazamiento aparente según desde dónde se mira", "wiki": "Paralaje", "extracto": "Es mayor en los objetos cercanos que en los lejanos, y por eso sirve para medir la distancia a planetas y estrellas."},
+    {"palabra": "Exoplaneta", "pista": "Mundo que gira alrededor de otra estrella", "wiki": "Planeta extrasolar", "extracto": "Durante mucho tiempo solo se sospechaba que existían. La primera detección confirmada fue en 1992."},
+    {"palabra": "Ceres", "pista": "El mayor objeto del cinturón de asteroides", "wiki": "Ceres (planeta enano)", "extracto": "Lo descubrió Giuseppe Piazzi en Palermo el 1 de enero de 1801. Se consideró planeta, después asteroide y ahora planeta enano."},
+    {"palabra": "Titán", "pista": "La mayor luna de Saturno", "wiki": "Titán (satélite)", "extracto": "Es el único satélite conocido con una atmósfera importante. Aparte de la Tierra, es el único astro con pruebas claras de líquidos estables en la superficie."},
+    {"palabra": "Kepler", "pista": "Alemán que formuló las leyes del movimiento planetario", "wiki": "Johannes Kepler", "extracto": "Fue colaborador de Tycho Brahe y lo sucedió como matemático imperial de Rodolfo II."},
+    {"palabra": "Betelgeuse", "pista": "Supergigante roja de Orión", "wiki": "Betelgeuse", "extracto": "Es la novena estrella más brillante del cielo. Su color se debe a la baja temperatura de su superficie. Está en una etapa avanzada de su vida."},
+    {"palabra": "Perseidas", "pista": "Lluvia de meteoros de agosto", "wiki": "Perseidas", "extracto": "Está asociada al cometa Swift-Tuttle y puede verse desde mediados de julio. Su nombre se debe a que los meteoros parecen venir de la constelación de Perseo."},
+    {"palabra": "Magnetar", "pista": "Estrella de neutrones con un campo magnético brutal", "wiki": "Magnétar", "extracto": "Es una variedad de púlsar que expulsa en poco tiempo enormes cantidades de rayos X y rayos gamma."},
+    {"palabra": "Cénit", "pista": "Punto del cielo justo sobre tu cabeza", "wiki": "Cenit", "extracto": "La palabra viene del árabe y significa «dirección de la cabeza». También se escribe sin tilde."},
+    {"palabra": "Ganímedes", "pista": "El satélite más grande del sistema solar", "wiki": "Ganímedes (satélite)", "extracto": "Gira alrededor de Júpiter y es el único satélite conocido con campo magnético propio."},
+    {"palabra": "Eclíptica", "pista": "Línea que parece recorrer el Sol en un año", "wiki": "Eclíptica", "extracto": "Resulta de cruzar el plano de la órbita terrestre con la esfera celeste. Su nombre está relacionado con los eclipses."},
+    {"palabra": "Fobos", "pista": "Compañero de Deimos junto a Marte", "wiki": "Fobos (satélite)", "extracto": "Es el mayor de los dos satélites de Marte y el más cercano al planeta. Asaph Hall los descubrió en 1877."}
+  ]
+}

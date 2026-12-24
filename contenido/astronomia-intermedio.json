@@ -1,0 +1,20 @@
+{
+  "tema": "Astronomía", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Telescopio", "pista": "Instrumento para mirar los astros", "wiki": "Telescopio", "extracto": "Capta la luz y otras radiaciones de objetos lejanos. Cada mejora de este instrumento ha ampliado lo que sabemos del universo."},
+    {"palabra": "Constelación", "pista": "Figura imaginaria que forman las estrellas", "wiki": "Constelación", "extracto": "Muchas proceden de civilizaciones antiguas, que unían los astros con trazos imaginarios. En realidad, sus estrellas pueden estar muy lejos unas de otras."},
+    {"palabra": "Asteroide", "pista": "Cuerpo rocoso que abunda entre Marte y Júpiter", "wiki": "Asteroide", "extracto": "Es más pequeño que un planeta enano y suele tener forma irregular. Otros se acumulan en puntos de la órbita de Júpiter."},
+    {"palabra": "Nebulosa", "pista": "Nube de gas y polvo donde nacen estrellas", "wiki": "Nebulosa", "extracto": "Está formada sobre todo por hidrógeno y helio. Algunas son, al contrario, restos de estrellas ya extinguidas."},
+    {"palabra": "Supernova", "pista": "Explosión de una estrella", "wiki": "Supernova", "extracto": "Puede verse incluso a simple vista, en lugares del cielo donde antes no se notaba nada. Por eso se pensó al principio que eran estrellas nuevas."},
+    {"palabra": "Plutón", "pista": "Dejó de ser planeta en 2006", "wiki": "Plutón (planeta enano)", "extracto": "Lo descubrió Clyde Tombaugh en 1930, en el cinturón de Kuiper. Ese año la Unión Astronómica Internacional creó la categoría de planeta enano."},
+    {"palabra": "Andrómeda", "pista": "Galaxia espiral vecina de la nuestra", "wiki": "Galaxia de Andrómeda", "extracto": "También se la conoce como M31. Está a unos 2,5 millones de años luz de la Tierra."},
+    {"palabra": "Astronauta", "pista": "Viajero del espacio", "wiki": "Astronauta", "extracto": "El nombre une las palabras griegas para «estrella» y «navegante». En el programa ruso se prefiere el término cosmonauta."},
+    {"palabra": "Hubble", "pista": "Telescopio espacial lanzado en 1990", "wiki": "Telescopio espacial Hubble", "extracto": "Gira alrededor de la Tierra a unos 540 kilómetros de altura y tarda poco más de hora y media en dar cada vuelta. Honra al astrónomo Edwin Hubble."},
+    {"palabra": "Equinoccio", "pista": "Día y noche duran casi lo mismo", "wiki": "Equinoccio", "extracto": "Ocurre dos veces al año, en marzo y en septiembre, cuando el Sol queda exactamente sobre el ecuador."},
+    {"palabra": "Solsticio", "pista": "El día más largo o el más corto del año", "wiki": "Solsticio", "extracto": "Sucede en junio y en diciembre, cuando el Sol alcanza su posición más al norte o más al sur."},
+    {"palabra": "Aurora", "pista": "Luces de colores en el cielo de los polos", "wiki": "Aurora polar", "extracto": "La causa el viento solar al perturbar el campo magnético que rodea la Tierra. En el norte se llama boreal, y en el sur, austral."},
+    {"palabra": "Sirio", "pista": "La estrella más brillante de la noche", "wiki": "Sirio", "extracto": "Está en la constelación del Can Mayor y en realidad son dos estrellas. En el Antiguo Egipto su salida marcaba una época del año."},
+    {"palabra": "Urano", "pista": "Planeta descubierto por William Herschel", "wiki": "Urano (planeta)", "extracto": "Es el séptimo desde el Sol y el tercero en tamaño. Los antiguos podían verlo a simple vista, pero no notaron que era un planeta por su poco brillo y su lentitud."},
+    {"palabra": "Copérnico", "pista": "Puso al Sol en el centro", "wiki": "Nicolás Copérnico", "extracto": "Este astrónomo polaco trabajó unos veinticinco años en su teoría. Su libro se publicó en 1543. Aristarco de Samos ya había tenido la idea muchos siglos antes."}
+  ]
+}

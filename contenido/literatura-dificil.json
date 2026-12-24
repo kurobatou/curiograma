@@ -1,0 +1,21 @@
+{
+  "tema": "Literatura", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Macondo", "pista": "Pueblo de los Buendía", "wiki": "Macondo", "extracto": "Es el lugar ficticio de Cien años de soledad y otras obras de García Márquez. En 2005 se propuso dar ese nombre a Aracataca."},
+    {"palabra": "Soneto", "pista": "Poema de catorce versos", "wiki": "Soneto", "extracto": "En su forma clásica tiene dos cuartetos y dos tercetos de versos de once sílabas."},
+    {"palabra": "Rayuela", "pista": "Novela de la Maga y Horacio Oliveira", "wiki": "Rayuela (novela)", "extracto": "Julio Cortázar la escribió en París y la publicó en 1963. Puede leerse en más de un orden y tiene varios finales."},
+    {"palabra": "Fausto", "pista": "Vendió su alma al diablo", "wiki": "Fausto", "extracto": "Es un personaje de una leyenda alemana: a cambio de su alma obtiene conocimiento y placeres. Goethe le dedicó su obra más famosa."},
+    {"palabra": "Haiku", "pista": "Poema japonés de tres versos", "wiki": "Haiku", "extracto": "Suele tener diecisiete sílabas repartidas en cinco, siete y cinco."},
+    {"palabra": "Hipérbole", "pista": "Exageración como «te lo dije mil veces»", "wiki": "Hipérbole", "extracto": "Es una figura retórica muy usada en la literatura, la publicidad y la conversación diaria."},
+    {"palabra": "Dostoyevski", "pista": "Autor de Crimen y castigo", "wiki": "Fiódor Dostoyevski", "extracto": "Era también ingeniero militar. Sus novelas exploran la psicología humana en la Rusia del siglo XIX."},
+    {"palabra": "Decamerón", "pista": "Cien cuentos de Boccaccio", "wiki": "Decamerón", "extracto": "Se escribió a mediados del siglo XIV. Trata sobre todo del amor, el ingenio y la fortuna."},
+    {"palabra": "Lazarillo", "pista": "Pícaro que sirvió a un ciego", "wiki": "La vida de Lazarillo de Tormes", "extracto": "La novela es anónima y sus ediciones más antiguas que se conocen son de 1554. Está escrita como una carta en primera persona."},
+    {"palabra": "Quevedo", "pista": "Poeta enemistado con Góngora", "wiki": "Francisco de Quevedo", "extracto": "Este escritor del Siglo de Oro también fue político. Le dedicó versos burlones a la nariz de un rival."},
+    {"palabra": "Beowulf", "pista": "Héroe anglosajón que mató a Grendel", "wiki": "Beowulf", "extracto": "Da nombre a un poema anónimo de 3.182 versos en inglés antiguo. No se sabe con certeza cuándo se compuso."},
+    {"palabra": "Epopeya", "pista": "Poema extenso sobre las hazañas de un héroe", "wiki": "Epopeya", "extracto": "Es uno de los géneros literarios más antiguos. El protagonista representa las virtudes de su pueblo."},
+    {"palabra": "Dulcinea", "pista": "Amada imaginaria de don Quijote", "wiki": "Dulcinea del Toboso", "extracto": "Está inspirada en la campesina Aldonza Lorenzo. Nunca aparece en persona en la novela."},
+    {"palabra": "Rulfo", "pista": "Autor de Pedro Páramo", "wiki": "Juan Rulfo", "extracto": "Este mexicano publicó también El Llano en llamas y fue fotógrafo. Le bastó una obra muy breve para hacerse célebre."},
+    {"palabra": "Epíteto", "pista": "Adjetivo que resalta algo evidente", "wiki": "Epíteto", "extracto": "Un ejemplo es «blanca nieve»: señala una cualidad que el sustantivo ya tiene de por sí."},
+    {"palabra": "Edda", "pista": "Colección islandesa de poemas nórdicos", "wiki": "Edda poética", "extracto": "Es una de las fuentes principales sobre la mitología escandinava. Se conserva en un manuscrito del siglo XIII, el Codex Regius."}
+  ]
+}

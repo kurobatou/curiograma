@@ -1,0 +1,19 @@
+{
+  "tema": "Naturaleza", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Ajolote", "pista": "Anfibio de los lagos de Ciudad de México", "wiki": "Ambystoma mexicanum", "extracto": "Solo es originario de los lagos de la cuenca de México. Ha influido mucho en la cultura mexicana y está en peligro crítico de extinción."},
+    {"palabra": "Ornitorrinco", "pista": "Mamífero con pico que pone huevos", "wiki": "Ornithorhynchus anatinus", "extracto": "Vive en el este de Australia y en Tasmania. Solo él y los equidnas, entre los mamíferos actuales, ponen huevos en vez de dar a luz crías."},
+    {"palabra": "Simbiosis", "pista": "Convivencia estrecha entre dos especies", "wiki": "Simbiosis", "extracto": "Puede beneficiar a ambas o solo a una. El término se acuñó en el siglo XIX al estudiar los líquenes, que unen un hongo y un alga."},
+    {"palabra": "Tardígrado", "pista": "Invertebrado microscópico llamado «oso de agua»", "wiki": "Tardigrada", "extracto": "El apodo se debe a su aspecto y a su manera de moverse. Comparte antepasados con los artrópodos."},
+    {"palabra": "Celacanto", "pista": "Pez que se creía extinguido hasta 1938", "wiki": "Latimeria", "extracto": "Se conocen dos especies vivas: una de las islas Comoras y otra de Indonesia."},
+    {"palabra": "Mimetismo", "pista": "Arte de parecerse a otro ser o al entorno", "wiki": "Mimetismo", "extracto": "Sirve para engañar a los sentidos de otros animales. Lo más conocido es el engaño visual, pero también hay casos auditivos."},
+    {"palabra": "Micelio", "pista": "Red de filamentos de un hongo", "wiki": "Micelio", "extracto": "Tiene aspecto de raíz y puede extenderse bajo el suelo. Forma la parte vegetativa de setas y mohos."},
+    {"palabra": "Okapi", "pista": "Pariente de la jirafa que vive en la selva del Congo", "wiki": "Okapia johnstoni", "extracto": "Es el pariente vivo más cercano de la jirafa. A veces se lo llama fósil viviente por su parecido con los primeros miembros de la familia."},
+    {"palabra": "Narval", "pista": "El unicornio del Ártico", "wiki": "Monodon monoceros", "extracto": "Los machos tienen un colmillo retorcido en espiral que puede medir dos metros. Es de la misma familia que la beluga."},
+    {"palabra": "Pangolín", "pista": "Mamífero cubierto de escamas", "wiki": "Manis", "extracto": "Vive en zonas tropicales de Asia y África. Su nombre viene de una palabra malaya que se traduce como «rodillo»."},
+    {"palabra": "Manglar", "pista": "Bosque costero con las raíces en agua salada", "wiki": "Manglar", "extracto": "Crece en zonas tropicales y subtropicales, cerca de la desembocadura de los ríos. Alberga una gran variedad de aves, peces y crustáceos."},
+    {"palabra": "Baobab", "pista": "Árbol de tronco enorme típico de Madagascar", "wiki": "Adansonia", "extracto": "También se llama árbol botella o pan de mono. De sus ocho especies, seis crecen en Madagascar, una en el continente africano y otra en Australia."},
+    {"palabra": "Estoma", "pista": "Poro por el que respiran las hojas", "wiki": "Estoma", "extracto": "Está delimitado por células especiales de la epidermis de la planta. Comunica el gas del interior con el aire exterior."},
+    {"palabra": "Ñandú", "pista": "El «avestruz» de Sudamérica", "wiki": "Rhea americana", "extracto": "No pertenece a la misma familia que el avestruz africano. Los colonizadores europeos le dieron ese nombre por el parecido."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "tema": "Deportes", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Esgrima", "pista": "Combate con sable, espada o florete", "wiki": "Esgrima", "extracto": "Quienes compiten llevan protección y ganan puntos al tocar al rival con el arma."},
+    {"palabra": "Decatlón", "pista": "Diez pruebas en dos días", "wiki": "Decatlón", "extracto": "Es una prueba combinada de atletismo, olímpica desde 1912. La equivalente femenina es el heptatlón."},
+    {"palabra": "Curling", "pista": "Deslizar piedras y barrer el hielo", "wiki": "Curling", "extracto": "Compiten dos equipos de cuatro. Cada piedra es de granito y pesa unos 20 kilos."},
+    {"palabra": "Sumo", "pista": "Lucha japonesa en un círculo", "wiki": "Sumo", "extracto": "Pierde quien sale del círculo o toca el suelo con algo que no sea la planta de los pies. Solo es profesional en Japón."},
+    {"palabra": "Halterofilia", "pista": "Levantamiento de pesas", "wiki": "Halterofilia", "extracto": "Tiene dos modalidades: arranque y dos tiempos."},
+    {"palabra": "Críquet", "pista": "Deporte de bate muy seguido en la India", "wiki": "Críquet", "extracto": "Se organizó en Inglaterra y juegan once por equipo en un campo de hierba más o menos ovalado."},
+    {"palabra": "Bádminton", "pista": "Se juega con volante en vez de pelota", "wiki": "Bádminton", "extracto": "Se enfrentan dos personas o dos parejas. El volante debe caer en el campo contrario."},
+    {"palabra": "Coubertin", "pista": "Barón que revivió los Juegos Olímpicos", "wiki": "Pierre de Coubertin", "extracto": "Este pedagogo e historiador francés fundó los Juegos modernos. También creó el pentatlón moderno."},
+    {"palabra": "Petanca", "pista": "Lanzar bolas cerca de un boliche", "wiki": "Petanca", "extracto": "Su forma actual nació en 1907 en Provenza, en el sur de Francia. Se lanza con los dos pies en el suelo."},
+    {"palabra": "Biatlón", "pista": "Esquí de fondo y tiro con carabina", "wiki": "Biatlón", "extracto": "Está en los Juegos Olímpicos de Invierno desde 1960."},
+    {"palabra": "Florete", "pista": "La más ligera de las armas de esgrima", "wiki": "Florete", "extracto": "Es largo y flexible, y pesa menos de medio kilo. Solo puntúa si toca con la punta."},
+    {"palabra": "Capoeira", "pista": "Mezcla brasileña de danza y lucha", "wiki": "Capoeira", "extracto": "La crearon en Brasil las personas africanas esclavizadas. Incluye música, acrobacias y patadas."},
+    {"palabra": "Escalada", "pista": "Subir paredes con pies y manos", "wiki": "Escalada", "extracto": "Nació como una rama del montañismo. Hoy también se practica en rocódromos."},
+    {"palabra": "Keirin", "pista": "Carrera japonesa de bicicletas tras una moto", "wiki": "Keirin", "extracto": "Surgió hacia 1948 para las apuestas. Es olímpica desde Sídney 2000."},
+    {"palabra": "Parkour", "pista": "Cruzar la ciudad saltando obstáculos", "wiki": "Parkour", "extracto": "Consiste en ir de un punto a otro de la forma más eficiente, solo con el cuerpo."},
+    {"palabra": "Lacrosse", "pista": "Se juega con un palo terminado en red", "wiki": "Lacrosse", "extracto": "En su versión clásica se enfrentan dos equipos de diez. Procede de juegos de los pueblos indígenas de Norteamérica."},
+    {"palabra": "Hipódromo", "pista": "Allí corren los caballos", "wiki": "Hipódromo", "extracto": "La pista es ovalada y puede ser de tierra o de hierba. Los griegos y los romanos ya los construían."}
+  ]
+}

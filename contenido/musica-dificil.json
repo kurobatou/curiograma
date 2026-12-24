@@ -1,0 +1,23 @@
+{
+  "tema": "Música", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Contrapunto", "pista": "Combinación de voces independientes", "wiki": "Contrapunto", "extracto": "Busca que varias melodías suenen bien a la vez. Alcanzó un gran desarrollo en el Renacimiento y el Barroco."},
+    {"palabra": "Oboe", "pista": "Instrumento que da el la para afinar la orquesta", "wiki": "Oboe", "extracto": "Es de viento madera y tiene una lengüeta doble. Su timbre es penetrante, algo nasal y muy expresivo."},
+    {"palabra": "Fuga", "pista": "Forma musical en la que Bach fue maestro", "wiki": "Fuga", "extracto": "Un tema breve, llamado sujeto, aparece en una voz y las demás lo imitan en distintas tonalidades."},
+    {"palabra": "Stradivarius", "pista": "Violín legendario de Cremona", "wiki": "Stradivarius", "extracto": "Lo construía la familia de Antonio Stradivari. Los coleccionistas y los grandes intérpretes lo valoran muchísimo."},
+    {"palabra": "Theremín", "pista": "Se toca sin tocarlo", "wiki": "Theremín", "extracto": "Es uno de los primeros instrumentos electrónicos. Lo inventó en 1920 el físico ruso León Teremin."},
+    {"palabra": "Sitar", "pista": "Instrumento indio de mástil largo", "wiki": "Sitar", "extracto": "Es de cuerda pulsada y de sonido metálico. Se usa para interpretar los ragas de la música clásica de la India."},
+    {"palabra": "Pentagrama", "pista": "Cinco líneas para escribir música", "wiki": "Pentagrama", "extracto": "Son paralelas y están a la misma distancia. Sobre ellas se colocan las notas y otros signos."},
+    {"palabra": "Fagot", "pista": "Instrumento grave de viento con el tubo doblado", "wiki": "Fagot", "extracto": "Mide alrededor de metro y medio, pero su tubo, doblado sobre sí mismo, alcanza unos dos metros y medio."},
+    {"palabra": "Bandoneón", "pista": "El alma del tango, nacida en Alemania", "wiki": "Bandoneón", "extracto": "Es un instrumento de fuelle de la familia de la concertina. Su nombre se adaptó al español en el Río de la Plata."},
+    {"palabra": "Cumbia", "pista": "Ritmo tradicional del Caribe colombiano", "wiki": "Cumbia (Colombia)", "extracto": "Une tres herencias: las flautas de los pueblos indígenas, los tambores africanos y elementos de origen español."},
+    {"palabra": "Leitmotiv", "pista": "Tema recurrente en las obras de Wagner", "wiki": "Leitmotiv", "extracto": "Es una idea musical que vuelve una y otra vez, por ejemplo asociada a un personaje. También se usa en cine y literatura."},
+    {"palabra": "Solfeo", "pista": "Entrenamiento para leer notas cantando", "wiki": "Solfeo", "extracto": "Se entonan los nombres de las notas respetando su duración, mientras una mano marca el compás."},
+    {"palabra": "Charango", "pista": "Pequeña guitarra de los Andes", "wiki": "Charango", "extracto": "Pertenece a la familia del laúd y suele tener cinco pares de cuerdas. Se extendió durante el Virreinato del Perú."},
+    {"palabra": "Falsete", "pista": "Técnica para cantar más agudo de lo normal", "wiki": "Falsete", "extracto": "Hace vibrar solo una parte de las cuerdas vocales. La usan tanto hombres como mujeres."},
+    {"palabra": "Aria", "pista": "Momento de lucimiento de un solista en la ópera", "wiki": "Aria", "extracto": "La canta una sola voz, casi siempre con acompañamiento de la orquesta. También aparece en la zarzuela."},
+    {"palabra": "Castrato", "pista": "Cantante como Farinelli", "wiki": "Castrato", "extracto": "Lo operaban de niño para que conservara la voz aguda. Hoy esa práctica ya no existe."},
+    {"palabra": "Corchea", "pista": "Figura que vale la mitad de una negra", "wiki": "Corchea", "extracto": "Equivale a un octavo de la redonda."},
+    {"palabra": "Diapasón", "pista": "Horquilla metálica para afinar", "wiki": "Diapasón", "extracto": "Al golpearlo da siempre la misma nota, que sirve de referencia para los instrumentos."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "tema": "Arte", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Claroscuro", "pista": "Contraste fuerte de luces y sombras", "wiki": "Claroscuro", "extracto": "Destaca unos elementos sobre otros y da sensación de relieve. Caravaggio lo llevó al extremo."},
+    {"palabra": "Fresco", "pista": "Pintura sobre cal todavía húmeda", "wiki": "Fresco", "extracto": "Se trabaja por jornadas, antes de que se seque la última capa. Así están pintadas las escenas de la Capilla Sixtina."},
+    {"palabra": "Gárgola", "pista": "Desagüe con forma de monstruo", "wiki": "Gárgola", "extracto": "Lanza lejos el agua de lluvia para que no dañe los muros. Es típica de las iglesias góticas."},
+    {"palabra": "Contrafuerte", "pista": "Refuerzo macizo pegado a un muro", "wiki": "Contrafuerte", "extracto": "Ayuda a la pared a resistir los empujes y los lleva a los cimientos. También se llama estribo."},
+    {"palabra": "Arbotante", "pista": "Arco exterior de las catedrales góticas", "wiki": "Arbotante", "extracto": "Recoge la presión de la bóveda y la pasa a un apoyo situado fuera del muro."},
+    {"palabra": "Puntillismo", "pista": "Técnica de Georges Seurat", "wiki": "Puntillismo", "extracto": "Construye la imagen con puntos diminutos. Surgió en Francia en 1884."},
+    {"palabra": "Sfumato", "pista": "Contornos difuminados al estilo de Leonardo", "wiki": "Esfumado", "extracto": "Se logra con muchas capas finísimas de pintura. Da impresión de profundidad y lejanía."},
+    {"palabra": "Bauhaus", "pista": "Escuela de diseño que fundó Walter Gropius", "wiki": "Escuela de la Bauhaus", "extracto": "Abrió en Weimar en 1919 y reunió arquitectura, diseño, artesanía y arte."},
+    {"palabra": "Románico", "pista": "Estilo medieval anterior al gótico", "wiki": "Arte románico", "extracto": "Predominó en la Europa cristiana durante los siglos XI y XII. Fue su primer gran estilo común."},
+    {"palabra": "Escorzo", "pista": "Figura vista en posición oblicua", "wiki": "Escorzo", "extracto": "Es un recurso del dibujo, la pintura y la fotografía para dar sensación de profundidad."},
+    {"palabra": "Xilografía", "pista": "Grabado en plancha de madera", "wiki": "Xilografía", "extracto": "La imagen se talla a mano, se entinta y se presiona sobre el papel. Se usan maderas como el boj, el cerezo o el peral."},
+    {"palabra": "Tríptico", "pista": "Obra pintada en tres paneles", "wiki": "Tríptico", "extracto": "Suelen unirse con bisagras, de modo que puede cerrarse. El jardín de las delicias, del Bosco, es uno de los más famosos."},
+    {"palabra": "Ábside", "pista": "Parte semicircular tras el altar", "wiki": "Ábside", "extracto": "Está en la cabecera de la iglesia y suele cubrirse con una bóveda."},
+    {"palabra": "Capitel", "pista": "Remate superior de una columna", "wiki": "Capitel", "extracto": "Transmite a la columna el peso de lo que hay encima. Su forma distingue estilos como el dórico, el jónico o el corintio."},
+    {"palabra": "Fauvismo", "pista": "Movimiento de Matisse, de colores salvajes", "wiki": "Fovismo", "extracto": "Surgió en Francia a comienzos del siglo XX. Su nombre viene de «las fieras», como llamó a esos pintores el crítico Louis Vauxcelles."},
+    {"palabra": "Origami", "pista": "Arte de doblar papel", "wiki": "Origami", "extracto": "También se llama papiroflexia. Surgió por separado en Asia y en Europa."}
+  ]
+}

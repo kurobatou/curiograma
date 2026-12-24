@@ -1,0 +1,21 @@
+{
+  "tema": "Astronomía", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Luna", "pista": "Gira alrededor de la Tierra", "wiki": "Luna", "extracto": "Es el quinto satélite más grande del sistema solar. Tarda lo mismo en girar sobre sí que en rodear la Tierra, por eso siempre vemos la misma cara."},
+    {"palabra": "Marte", "pista": "El planeta rojo", "wiki": "Marte (planeta)", "extracto": "Su color se debe al óxido de hierro de la superficie. Lleva el nombre del dios romano de la guerra y es el segundo planeta más pequeño del sistema solar."},
+    {"palabra": "Cometa", "pista": "Astro con cola", "wiki": "Cometa", "extracto": "Está hecho de hielo, polvo y rocas, y gira alrededor del Sol en órbitas que suelen ser muy alargadas."},
+    {"palabra": "Sol", "pista": "La estrella más cercana", "wiki": "Sol", "extracto": "Es una esfera de plasma casi perfecta situada en el centro de nuestro sistema planetario. Es también la mayor fuente de radiación de todo ese sistema."},
+    {"palabra": "Júpiter", "pista": "El planeta más grande", "wiki": "Júpiter (planeta)", "extracto": "Es un gigante gaseoso y el quinto en distancia al Sol. De noche suele ser uno de los objetos más brillantes del cielo."},
+    {"palabra": "Saturno", "pista": "El planeta de los anillos", "wiki": "Saturno (planeta)", "extracto": "Es el sexto desde el Sol y el segundo en tamaño. Hay otros planetas con anillos, pero solo los suyos se distinguen desde la Tierra."},
+    {"palabra": "Venus", "pista": "Planeta llamado «lucero del alba»", "wiki": "Venus (planeta)", "extracto": "Es el segundo en distancia al Sol y no tiene satélites naturales. Después de la Luna, es el objeto natural más brillante de la noche. Se ve al amanecer o al atardecer."},
+    {"palabra": "Estrella", "pista": "Astro que brilla con luz propia", "wiki": "Estrella", "extracto": "Se mantiene en equilibrio gracias a su propia gravedad. La más cercana a nosotros es el Sol."},
+    {"palabra": "Galaxia", "pista": "La Vía Láctea es una", "wiki": "Galaxia", "extracto": "Reúne estrellas, gas, polvo y materia oscura unidos por la gravedad. Su nombre viene del mito griego de la leche derramada por la diosa Hera."},
+    {"palabra": "Planeta", "pista": "La Tierra es uno", "wiki": "Planeta", "extracto": "Es un astro que gira alrededor de una estrella, tiene masa suficiente para ser redondo y ha despejado su órbita de otros cuerpos."},
+    {"palabra": "Eclipse", "pista": "Cuando la Luna tapa al Sol", "wiki": "Eclipse", "extracto": "Ocurre cuando un astro bloquea la luz de otro. Los de Sol suceden con luna nueva, y los de Luna, con luna llena."},
+    {"palabra": "Cohete", "pista": "Vehículo que despega hacia el espacio", "wiki": "Cohete", "extracto": "Avanza porque expulsa gases a gran velocidad en sentido contrario. Cuando es de uso militar y puede dirigirse, suele llamarse misil."},
+    {"palabra": "Meteorito", "pista": "Roca del espacio que llega al suelo", "wiki": "Meteorito", "extracto": "Es el resto de un cuerpo que no se desintegró por completo en la atmósfera. El destello que deja al caer se llama meteoro."},
+    {"palabra": "Neptuno", "pista": "El planeta más lejano del Sol", "wiki": "Neptuno (planeta)", "extracto": "Fue el primero en descubrirse gracias a cálculos matemáticos. Lleva el nombre del dios romano del mar."},
+    {"palabra": "Órbita", "pista": "Camino de un astro alrededor de otro", "wiki": "Órbita", "extracto": "Es la trayectoria que sigue un cuerpo bajo la influencia de una fuerza central, como la gravedad."},
+    {"palabra": "Satélite", "pista": "La Luna lo es de la Tierra", "wiki": "Satélite natural", "extracto": "Es un cuerpo que gira alrededor de un planeta y suele ser más pequeño que él. También los hay artificiales, puestos en órbita por el ser humano."}
+  ]
+}

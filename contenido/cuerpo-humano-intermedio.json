@@ -1,0 +1,20 @@
+{
+  "tema": "Cuerpo humano", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Fémur", "pista": "El hueso más largo del cuerpo", "wiki": "Fémur", "extracto": "Está en el muslo. También es el más pesado y resistente. Su longitud equivale a algo más de la cuarta parte de la estatura."},
+    {"palabra": "Neurona", "pista": "Célula del sistema nervioso", "wiki": "Neurona", "extracto": "Recibe, procesa y transmite información mediante señales eléctricas y químicas. Se comunica con otras por medio de la sinapsis."},
+    {"palabra": "Retina", "pista": "Capa del ojo donde se forma la imagen", "wiki": "Retina", "extracto": "Es un tejido sensible a la luz. La convierte en impulsos nerviosos, que llegan al cerebro por el nervio óptico."},
+    {"palabra": "Antibiótico", "pista": "Medicamento contra las bacterias", "wiki": "Antibiótico", "extracto": "Mata o frena el crecimiento de ciertos microorganismos. No sirve contra los virus."},
+    {"palabra": "Esqueleto", "pista": "Tiene 206 piezas en una persona adulta", "wiki": "Esqueleto humano", "extracto": "Representa alrededor del 12 % del peso corporal. Está formado por tejido óseo y cartílago."},
+    {"palabra": "Arteria", "pista": "Vaso que sale del corazón", "wiki": "Arteria", "extracto": "Casi todas llevan sangre rica en oxígeno. Las pulmonares son la excepción: llevan sangre con poco oxígeno a los pulmones."},
+    {"palabra": "Tímpano", "pista": "Membrana que vibra en el oído", "wiki": "Tímpano", "extracto": "Es elástica, semitransparente y muy fina. Separa el canal auditivo externo del oído medio."},
+    {"palabra": "Vértebra", "pista": "Cada pieza de la columna", "wiki": "Vértebra", "extracto": "En la niñez hay 33, pero en la edad adulta quedan 26, porque las del sacro y el cóccix se sueldan entre sí."},
+    {"palabra": "Páncreas", "pista": "Glándula que fabrica insulina", "wiki": "Páncreas", "extracto": "Está detrás del estómago. Participa en la digestión y también libera hormonas a la sangre."},
+    {"palabra": "Intestino", "pista": "Tubo entre el estómago y el ano", "wiki": "Intestino", "extracto": "Su función principal es absorber los nutrientes y el agua de los alimentos."},
+    {"palabra": "Anestesia", "pista": "Evita el dolor en una operación", "wiki": "Anestesia", "extracto": "Puede afectar a todo el cuerpo o solo a una parte. La general también produce sueño, amnesia y relajación muscular."},
+    {"palabra": "Penicilina", "pista": "Medicamento que descubrió Alexander Fleming", "wiki": "Penicilina", "extracto": "Fue el primer antibiótico de uso amplio en medicina. En realidad es un grupo de fármacos emparentados."},
+    {"palabra": "Hormona", "pista": "Mensajera química que viaja por la sangre", "wiki": "Hormona", "extracto": "La libera una célula para que otras hagan una tarea concreta. Actúa en cantidades muy pequeñas."},
+    {"palabra": "Bacteria", "pista": "Microbio de una sola célula sin núcleo", "wiki": "Bacteria", "extracto": "Mide unos pocos micrómetros y puede tener forma de esfera, de barra o de espiral."},
+    {"palabra": "Célula", "pista": "Unidad básica de los seres vivos", "wiki": "Célula", "extracto": "Es lo más pequeño que puede considerarse vivo. Hay organismos que tienen solo una."}
+  ]
+}

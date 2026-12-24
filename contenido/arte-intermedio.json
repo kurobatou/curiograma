@@ -1,0 +1,20 @@
+{
+  "tema": "Arte", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Partenón", "pista": "Templo principal de la Acrópolis", "wiki": "Partenón", "extracto": "Se construyó en mármol entre los años 447 y 438 a. C. y estaba dedicado a Atenea."},
+    {"palabra": "Coliseo", "pista": "Anfiteatro de los gladiadores en Roma", "wiki": "Coliseo", "extracto": "Se construyó en el siglo I y se llamaba Anfiteatro Flavio. Su nombre actual viene de una estatua colosal de Nerón que había al lado."},
+    {"palabra": "Louvre", "pista": "Museo donde vive la Mona Lisa", "wiki": "Museo del Louvre", "extracto": "Ocupa un antiguo palacio real de París. Buena parte de su colección la reunieron los reyes de Francia."},
+    {"palabra": "Mosaico", "pista": "Imagen hecha con muchas piezas pequeñas", "wiki": "Mosaico", "extracto": "Las piezas se llaman teselas y pueden ser de piedra, vidrio o cerámica. Su nombre está relacionado con las musas."},
+    {"palabra": "Cubismo", "pista": "Movimiento de Picasso y Braque", "wiki": "Cubismo", "extracto": "Se desarrolló entre 1907 y 1917 y abrió paso a las demás vanguardias. También lo practicaron Juan Gris y María Blanchard."},
+    {"palabra": "Barroco", "pista": "Estilo recargado posterior al Renacimiento", "wiki": "Barroco", "extracto": "Abarcó la pintura, la arquitectura, la música y la literatura. De Europa se extendió a otros lugares por el colonialismo."},
+    {"palabra": "Guggenheim", "pista": "Museo de titanio en Bilbao", "wiki": "Museo Guggenheim Bilbao", "extracto": "Lo diseñó Frank Gehry y abrió en octubre de 1997. Es uno de los museos ligados a la fundación neoyorquina del mismo nombre."},
+    {"palabra": "Eiffel", "pista": "Ingeniero de la torre de París", "wiki": "Torre Eiffel", "extracto": "Su empresa la construyó para la Exposición Universal de 1889. Es la estructura más alta de la ciudad."},
+    {"palabra": "Alhambra", "pista": "Palacio nazarí de Granada", "wiki": "Alhambra", "extracto": "Es un conjunto de palacios, jardines y fortalezas. Después sirvió de residencia a los reyes de Castilla."},
+    {"palabra": "Fachada", "pista": "Cara exterior de un edificio", "wiki": "Fachada", "extracto": "Suele cuidarse mucho en el diseño, porque es la parte que se ve desde fuera."},
+    {"palabra": "Cúpula", "pista": "Techo redondeado de una basílica", "wiki": "Cúpula", "extracto": "Se forma al girar un arco sobre su centro. Puede cubrir espacios circulares, cuadrados o poligonales."},
+    {"palabra": "Perspectiva", "pista": "Técnica que da profundidad a un dibujo", "wiki": "Perspectiva", "extracto": "Representa en un plano lo que vemos en tres dimensiones. Se basa en las líneas que unen los objetos con la mirada."},
+    {"palabra": "Cerámica", "pista": "Arte de cocer la arcilla", "wiki": "Cerámica", "extracto": "Las piezas se cuecen a más de 900 grados. Incluye la terracota, la loza y la porcelana."},
+    {"palabra": "Gótico", "pista": "Estilo de Notre Dame de París", "wiki": "Arte gótico", "extracto": "Nació cerca de París a mediados del siglo XII, en la abadía de Saint-Denis, y se extendió por Europa hasta el Renacimiento."},
+    {"palabra": "Bodegón", "pista": "Cuadro de frutas y jarrones", "wiki": "Bodegón", "extracto": "También se llama naturaleza muerta. Puede mostrar alimentos, flores, animales u objetos cotidianos."}
+  ]
+}

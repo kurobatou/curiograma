@@ -18,7 +18,7 @@ interface Opciones {
 }
 
 /** Generador pseudoaleatorio (mulberry32): misma semilla, misma cuadrícula. */
-function crearAzar(semilla: number) {
+export function crearAzar(semilla: number) {
   let a = semilla >>> 0
   return () => {
     a = (a + 0x6d2b79f5) >>> 0

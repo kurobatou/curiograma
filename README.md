@@ -11,8 +11,8 @@ Crucigramas para aprender mientras uno se distrae. Al descubrir una palabra apar
 
 ## Cómo se arman
 
-Hay tres niveles: fácil, intermedio y difícil. Cada partida nueva arma en el navegador un crucigrama distinto que mezcla todos los temas de forma pareja y evita las palabras de las últimas partidas.
+Hay tres niveles: fácil, intermedio y difícil. Cada partida nueva arma en el navegador un crucigrama distinto que mezcla varios temas de forma pareja. Prefiere los temas que menos han salido y evita las palabras de las últimas partidas.
 
-`contenido/<tema>-<nivel>.json` es el banco de palabras. Cada una lleva `palabra`, `pista`, `extracto` y una fuente: `wiki` (título del artículo) o `rae` (entrada del diccionario). El tamaño de cada nivel está en `src/armar.ts`.
+`contenido/<tema>-<nivel>.json` es el banco de palabras. Cada una lleva `palabra`, `pista`, `extracto` y una fuente: `wiki` (título del artículo) o `rae` (entrada del diccionario). El tamaño de cada nivel y cuántos temas usa están en `src/armar.ts`.
 
-Para añadir palabras o temas: editar o crear archivos del banco y ejecutar `npm run verificar` y `npm test`. Las pruebas esperan cinco temas.
+Para añadir palabras o temas: editar o crear archivos del banco y ejecutar `npm run verificar` y `npm test`.

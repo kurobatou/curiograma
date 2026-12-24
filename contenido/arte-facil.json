@@ -1,0 +1,22 @@
+{
+  "tema": "Arte", "nivel": "Fácil",
+  "palabras": [
+    {"palabra": "Museo", "pista": "Allí se exponen cuadros", "wiki": "Museo", "extracto": "Colecciona, conserva y muestra el patrimonio de una sociedad. No tiene fines de lucro y está abierto al público."},
+    {"palabra": "Pirámide", "pista": "Tumba de los faraones", "wiki": "Pirámide (arquitectura)", "extracto": "En Egipto servía de sepulcro. En las civilizaciones precolombinas solía ser un templo."},
+    {"palabra": "Mural", "pista": "Pintura hecha en una pared", "wiki": "Mural", "extracto": "Se realiza directamente sobre el muro. También puede hacerse con mosaico o cerámica."},
+    {"palabra": "Pintura", "pista": "Arte de Velázquez y Van Gogh", "wiki": "Pintura", "extracto": "Consiste en aplicar pigmentos sobre una superficie: papel, lienzo, madera o un muro."},
+    {"palabra": "Escultura", "pista": "Arte de tallar la piedra", "wiki": "Escultura", "extracto": "También abarca modelar el barro y fundir metales. Es una de las Bellas Artes."},
+    {"palabra": "Retrato", "pista": "Pintura del rostro de una persona", "wiki": "Retrato", "extracto": "La palabra se usa también para la descripción escrita de alguien, tanto de su aspecto como de su carácter."},
+    {"palabra": "Castillo", "pista": "Fortaleza medieval con torres", "wiki": "Castillo", "extracto": "Es un lugar fortificado, rodeado de murallas y fosos. Tiene parientes como el alcázar o la ciudadela."},
+    {"palabra": "Puente", "pista": "Cruza el río sin mojarse", "wiki": "Puente", "extracto": "Su diseño depende de para qué se use y del terreno donde se apoya."},
+    {"palabra": "Color", "pista": "Rojo, verde o azul", "wiki": "Color", "extracto": "Es una percepción que se forma en el cerebro cuando interpreta las señales que envía la retina."},
+    {"palabra": "Torre", "pista": "La de Pisa está inclinada", "wiki": "Torre", "extracto": "Es un edificio mucho más alto que ancho. A lo largo de la historia ha tenido sobre todo usos militares y religiosos."},
+    {"palabra": "Estatua", "pista": "La de la Libertad está en Nueva York", "wiki": "Estatua", "extracto": "Suele representar a una persona, un dios o un personaje, aunque también las hay no figurativas."},
+    {"palabra": "Catedral", "pista": "Iglesia principal de una ciudad", "wiki": "Catedral", "extracto": "Es la sede del obispo. Su nombre viene de «cátedra», el asiento desde el que preside la comunidad."},
+    {"palabra": "Arco", "pista": "El de Triunfo está en París", "wiki": "Arco (arquitectura)", "extracto": "Es una estructura curva que salva el espacio entre dos apoyos y les transmite el peso."},
+    {"palabra": "Acuarela", "pista": "Pintura diluida en agua", "wiki": "Acuarela", "extracto": "Se hace sobre papel. Sus tonos son transparentes, y el blanco del papel actúa como un color más."},
+    {"palabra": "Iglesia", "pista": "Edificio con campanario para ir a misa", "wiki": "Iglesia (edificio)", "extracto": "Está destinado al culto cristiano. Comparte nombre con la comunidad de fieles que se reúne en él."},
+    {"palabra": "Templo", "pista": "Edificio sagrado", "wiki": "Templo", "extracto": "En su origen, la palabra latina designaba la zona del cielo donde el augur observaba las aves para hacer sus predicciones."},
+    {"palabra": "Grafiti", "pista": "Pintada callejera con aerosol", "wiki": "Grafiti", "extracto": "Sus antecedentes son las inscripciones, a menudo satíricas, que se hacían en las paredes del Imperio romano."}
+  ]
+}

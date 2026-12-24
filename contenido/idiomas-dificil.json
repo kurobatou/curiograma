@@ -1,0 +1,23 @@
+{
+  "tema": "Idiomas", "nivel": "Difícil",
+  "palabras": [
+    {"palabra": "Palíndromo", "pista": "«Reconocer» o «anilina»", "wiki": "Palíndromo", "extracto": "Se lee igual de izquierda a derecha que al revés. Con números se llama capicúa."},
+    {"palabra": "Esperanto", "pista": "Lengua inventada por Zamenhof", "wiki": "Esperanto", "extracto": "Este oftalmólogo la presentó en 1887 como idioma neutral y fácil de aprender. Es la lengua planificada más hablada del mundo."},
+    {"palabra": "Hápax", "pista": "Palabra que aparece una sola vez", "wiki": "Hápax", "extracto": "Puede ser en la obra de un autor, en un texto o en toda una lengua. En griego significa precisamente «una vez»."},
+    {"palabra": "Etimología", "pista": "Estudio del origen de las palabras", "wiki": "Etimología", "extracto": "Investiga de dónde vienen y cómo han cambiado su forma y su significado."},
+    {"palabra": "Anagrama", "pista": "«Amor» y «Roma», entre sí", "wiki": "Anagrama", "extracto": "Usa las mismas letras en otro orden. Baltasar Gracián firmó un libro como García de Morlanes."},
+    {"palabra": "Trabalenguas", "pista": "Tres tristes tigres", "wiki": "Trabalenguas", "extracto": "Junta sonidos parecidos para que cueste decirlo rápido sin equivocarse."},
+    {"palabra": "Pangrama", "pista": "Frase con todas las letras del alfabeto", "wiki": "Pangrama", "extracto": "Los más admirados son los que usan menos letras. Sirven, por ejemplo, para mostrar tipografías."},
+    {"palabra": "Sánscrito", "pista": "Lengua clásica de la India", "wiki": "Sánscrito", "extracto": "Es una de las lenguas indoeuropeas documentadas más antiguas. Su texto más antiguo es el Rigveda."},
+    {"palabra": "Spanglish", "pista": "«Te llamo para atrás»", "wiki": "Espanglish", "extracto": "Mezcla el español y el inglés. Se da sobre todo entre la población hispana de Estados Unidos."},
+    {"palabra": "Lunfardo", "pista": "Jerga porteña de los tangos", "wiki": "Lunfardo", "extracto": "Nació en Buenos Aires y Montevideo con la gran inmigración, sobre todo italiana."},
+    {"palabra": "Oxímoron", "pista": "«Silencio ensordecedor»", "wiki": "Oxímoron", "extracto": "Une dos ideas opuestas para crear un sentido nuevo. Es frecuente en la poesía mística y amorosa."},
+    {"palabra": "Neologismo", "pista": "Palabra recién llegada al idioma", "wiki": "Neologismo", "extracto": "Suele nacer para nombrar inventos o situaciones nuevas. «Selfi» es un ejemplo."},
+    {"palabra": "Arameo", "pista": "Lengua que hablaba Jesús de Nazaret", "wiki": "Lenguas arameas", "extracto": "Es una lengua semítica con más de tres mil años de historia escrita. Aún la hablan algunas comunidades."},
+    {"palabra": "Runas", "pista": "Letras de los antiguos escandinavos", "wiki": "Alfabeto rúnico", "extracto": "Se usaron para escribir lenguas germánicas, sobre todo en Escandinavia y las islas británicas."},
+    {"palabra": "Ladino", "pista": "Lengua de los judíos sefardíes", "wiki": "Idioma judeoespañol", "extracto": "Parte del castellano medieval. La conservaron los descendientes de los judíos expulsados de España en 1492."},
+    {"palabra": "Cuneiforme", "pista": "Escritura con forma de cuñas", "wiki": "Escritura cuneiforme", "extracto": "Se grababa en arcilla y sirvió para lenguas como el sumerio, el acadio y el hitita. Se usó durante unos tres mil años."},
+    {"palabra": "Fonema", "pista": "Lo que distingue «casa» de «masa»", "wiki": "Fonema", "extracto": "Es la unidad mínima de sonido capaz de cambiar una palabra por otra."},
+    {"palabra": "Topónimo", "pista": "Nombre propio de un lugar", "wiki": "Toponimia", "extracto": "«Andes» y «Madrid» lo son. Su estudio ayuda a conocer la historia de un territorio."}
+  ]
+}

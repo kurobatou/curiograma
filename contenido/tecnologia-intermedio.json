@@ -1,0 +1,20 @@
+{
+  "tema": "Tecnología", "nivel": "Intermedio",
+  "palabras": [
+    {"palabra": "Computadora", "pista": "En España la llaman ordenador", "wiki": "Computadora", "extracto": "Es una máquina programable: recibe datos, los procesa siguiendo instrucciones y entrega un resultado."},
+    {"palabra": "Microscopio", "pista": "Permite ver células", "wiki": "Microscopio", "extracto": "El más común usa dos lentes que aumentan la imagen por refracción de la luz."},
+    {"palabra": "Algoritmo", "pista": "Serie ordenada de pasos para resolver un problema", "wiki": "Algoritmo", "extracto": "Sus instrucciones son finitas y no admiten ambigüedad. La palabra honra al matemático persa Al-Juarismi."},
+    {"palabra": "Pólvora", "pista": "Hace estallar los fuegos artificiales", "wiki": "Pólvora", "extracto": "También impulsa los proyectiles de las armas de fuego. La negra se usó hasta finales del siglo XIX."},
+    {"palabra": "Helicóptero", "pista": "Aeronave que despega en vertical", "wiki": "Helicóptero", "extracto": "Se sostiene gracias a unas aspas que giran. Su nombre une las palabras griegas para «hélice» y «ala»."},
+    {"palabra": "Tornillo", "pista": "Pieza con rosca que une dos maderas", "wiki": "Tornillo", "extracto": "Es una máquina simple: un plano inclinado enrollado en un cilindro."},
+    {"palabra": "Bluetooth", "pista": "Conecta los auriculares sin cable", "wiki": "Bluetooth", "extracto": "Transmite voz y datos por radio a corta distancia. Lleva el nombre de un rey vikingo, Harald «Diente Azul»."},
+    {"palabra": "Wifi", "pista": "Red inalámbrica de casa", "wiki": "Wifi", "extracto": "Es el nombre comercial de una familia de tecnologías para redes locales sin cables."},
+    {"palabra": "Edison", "pista": "El mago de Menlo Park", "wiki": "Thomas Alva Edison", "extracto": "Este inventor estadounidense desarrolló el fonógrafo y contribuyó a llevar la luz eléctrica a las ciudades."},
+    {"palabra": "Submarino", "pista": "El Nautilus del capitán Nemo", "wiki": "Submarino", "extracto": "Está diseñado para navegar bajo el agua. Tiene usos militares, científicos y recreativos."},
+    {"palabra": "Google", "pista": "Buscador más usado", "wiki": "Google", "extracto": "Es una empresa con sede en California que pertenece a Alphabet. También trabaja en publicidad e inteligencia artificial."},
+    {"palabra": "Semáforo", "pista": "Se pone en rojo en la esquina", "wiki": "Semáforo", "extracto": "El primero lo diseñó John Peake Knight y se instaló en Londres en 1868."},
+    {"palabra": "Ascensor", "pista": "Evita subir por las escaleras", "wiki": "Ascensor", "extracto": "También se llama elevador. El que lleva objetos grandes o pesados se conoce como montacargas."},
+    {"palabra": "Linux", "pista": "Sistema operativo del pingüino", "wiki": "GNU/Linux", "extracto": "Es de código abierto. En sentido estricto, el nombre corresponde solo al núcleo del sistema."},
+    {"palabra": "Velcro", "pista": "Cierre de ganchos y bucles", "wiki": "Velcro", "extracto": "Es una marca comercial que se volvió nombre común. El ingeniero George de Mestral se inspiró en unos cardos pegados a su perro."}
+  ]
+}
