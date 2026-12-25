@@ -9,3 +9,12 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 )
+
+// Copia para jugar sin conexión. En desarrollo no, para ver siempre lo último.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {
+      // Sin la copia (modo privado, por ejemplo) el juego funciona igual con conexión.
+    })
+  })
+}

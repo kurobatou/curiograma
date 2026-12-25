@@ -4,6 +4,8 @@ Crucigramas para aprender mientras uno se distrae. Al descubrir una palabra apar
 
 Se juega en https://kurobatou.github.io/curiograma/. Cada `push` a `main` lo prueba y lo publica (`.github/workflows/publicar.yml`).
 
+Se puede instalar en el teléfono y jugar sin conexión: `src/sin-conexion.js` guarda una copia del sitio en el navegador. Para probarlo: `npm run build` y `npm run preview`.
+
 | Comando | Qué hace |
 |---|---|
 | `npm run dev` | Abre el juego en modo desarrollo |
