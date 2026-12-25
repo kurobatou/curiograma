@@ -21,7 +21,7 @@ export function App() {
 
   const actual = NIVELES.find((n) => n.id === id)
   useEffect(() => {
-    document.title = actual ? `${actual.nivel} · Crucigrama` : 'Crucigrama'
+    document.title = actual ? `${actual.nivel} · Curiograma` : 'Curiograma'
   }, [actual])
 
   const empezarOtro = (nivel: string) => {

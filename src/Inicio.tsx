@@ -58,7 +58,7 @@ interface Props {
 export function Inicio({ juegos, alEmpezarOtro }: Props) {
   return (
     <main className="inicio">
-      <h1>Crucigrama</h1>
+      <h1>Curiograma</h1>
       <p className="entrada-texto">
         De astronomía a cocina, de mitología a deportes: cada partida mezcla otros temas y otras palabras. Cada una
         que descubres te cuenta algo: resuélvela y pulsa la <span className="ejemplo-i">i</span> que aparece junto a la

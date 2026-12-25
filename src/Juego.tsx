@@ -189,7 +189,7 @@ export function Juego({ crucigrama, inicial, alEmpezarOtro }: Props) {
     <div className={teclado && !partida.terminada ? 'juego con-teclado' : 'juego'}>
       <header className="barra">
         <a href="#/" className="volver">
-          ← Crucigramas
+          ← Curiograma
         </a>
         <h1>
           Crucigrama <span>{crucigrama.nivel}</span>
