@@ -16,6 +16,15 @@
     {"palabra": "Batería", "pista": "Reúne bombo, caja y platillos", "wiki": "Batería (instrumento musical)", "extracto": "Es un conjunto de instrumentos de percusión preparado para que lo toque una sola persona."},
     {"palabra": "Canción", "pista": "Tiene letra y música", "wiki": "Canción", "extracto": "Es una composición para la voz, a menudo con instrumentos. Su letra suele ser poética y con rima."},
     {"palabra": "Arpa", "pista": "Instrumento grande de cuerdas verticales", "wiki": "Arpa", "extracto": "Tiene un marco y muchas cuerdas que se pulsan con los dedos. Sus orígenes se remontan al Antiguo Egipto y a Grecia."},
-    {"palabra": "Nota", "pista": "Do, re o mi", "wiki": "Nota (sonido)", "extracto": "Representa la altura de un sonido. Los nombres que usamos se atribuyen al monje Guido de Arezzo."}
+    {"palabra": "Nota", "pista": "Do, re o mi", "wiki": "Nota (sonido)", "extracto": "Representa la altura de un sonido. Los nombres que usamos se atribuyen al monje Guido de Arezzo."},
+    {"palabra": "Himno", "pista": "Se canta de pie ante la bandera", "wiki": "Himno nacional", "extracto": "Representa a un país o a un grupo. El de España es uno de los pocos que no tienen letra oficial."},
+    {"palabra": "Vals", "pista": "Baile de salón en compás de tres", "wiki": "Vals", "extracto": "Se hizo famoso en Viena en el siglo XIX. El Danubio azul es el más conocido."},
+    {"palabra": "Disco", "pista": "Es redondo y gira bajo una aguja", "wiki": "Disco de vinilo", "extracto": "Guarda el sonido en un surco en espiral. Los de larga duración aparecieron en 1948."},
+    {"palabra": "Cantante", "pista": "Usa la voz como instrumento", "wiki": "Cantante", "extracto": "Se clasifica según las notas que alcanza, desde la más aguda, soprano, hasta la más grave, bajo."},
+    {"palabra": "Concierto", "pista": "Actuación de música en vivo", "wiki": "Concierto", "extracto": "También es una obra en la que un solista dialoga con la orquesta."},
+    {"palabra": "Maracas", "pista": "Se agitan de dos en dos", "wiki": "Maraca", "extracto": "Tradicionalmente se hacen con calabazas secas rellenas de semillas. Son de origen indígena americano."},
+    {"palabra": "Rap", "pista": "Género de rimas habladas con ritmo", "wiki": "Rap", "extracto": "Nació en Nueva York en los años setenta, dentro de la cultura hip hop."},
+    {"palabra": "Gaita", "pista": "Instrumento escocés con una bolsa de aire", "wiki": "Gaita", "extracto": "También es típica de Galicia y Asturias. La bolsa permite que el sonido no se interrumpa."},
+    {"palabra": "Banda", "pista": "Conjunto de músicos que desfila", "wiki": "Banda (música)", "extracto": "Suele estar formada por instrumentos de viento y percusión."}
   ]
 }

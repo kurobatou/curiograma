@@ -23,6 +23,23 @@
     {"palabra": "Metano", "pista": "El hidrocarburo más sencillo, CH₄", "wiki": "Metano", "extracto": "Se produce en la naturaleza al descomponerse las plantas sin oxígeno, y el proceso se aprovecha para obtener biogás. Es incoloro e inodoro."},
     {"palabra": "Silicio", "pista": "Elemento de símbolo Si", "wiki": "Silicio", "extracto": "Es el segundo elemento más abundante de la corteza terrestre, después del oxígeno. Es un metaloide y su nombre viene del latín «sílex»."},
     {"palabra": "Yodo", "pista": "Halógeno de nombre violeta", "wiki": "Yodo", "extracto": "Su nombre viene del griego «violeta». El cuerpo lo necesita en pequeñas cantidades, y se emplea en medicina, fotografía y como colorante."},
-    {"palabra": "Calcio", "pista": "Metal presente en huesos y conchas", "wiki": "Calcio", "extracto": "Es el quinto elemento más abundante de la corteza terrestre. Su nombre viene del latín «calx», cal."}
+    {"palabra": "Calcio", "pista": "Metal presente en huesos y conchas", "wiki": "Calcio", "extracto": "Es el quinto elemento más abundante de la corteza terrestre. Su nombre viene del latín «calx», cal."},
+    {"palabra": "Titanio", "pista": "Metal resistente de prótesis y aviones", "wiki": "Titanio", "extracto": "Es tan resistente como muchos aceros, pero bastante más ligero. Su nombre recuerda a unos gigantes de la mitología griega."},
+    {"palabra": "Níquel", "pista": "Metal que da nombre a una moneda de EE. UU.", "wiki": "Níquel", "extracto": "Se usa sobre todo para fabricar acero inoxidable. Es uno de los pocos metales que atrae un imán."},
+    {"palabra": "Zinc", "pista": "Metal que protege al acero galvanizado", "wiki": "Cinc", "extracto": "También es necesario para el cuerpo humano. Junto con el cobre forma el latón."},
+    {"palabra": "Magnesio", "pista": "Arde con una luz blanca muy intensa", "wiki": "Magnesio", "extracto": "Está en el centro de la molécula de clorofila. Se usaba en los primeros flashes fotográficos."},
+    {"palabra": "Potasio", "pista": "Abunda en los plátanos", "wiki": "Potasio", "extracto": "Su símbolo es K, por su nombre en latín, «kalium». Es un metal tan reactivo que arde al tocar el agua."},
+    {"palabra": "Flúor", "pista": "Refuerza el esmalte de los dientes", "wiki": "Flúor", "extracto": "Es el elemento más electronegativo: reacciona con casi todos los demás."},
+    {"palabra": "Argón", "pista": "Gas noble más abundante en el aire", "wiki": "Argón", "extracto": "Forma casi el uno por ciento de la atmósfera. Su nombre significa «perezoso», porque apenas reacciona."},
+    {"palabra": "Glucosa", "pista": "Azúcar que circula por la sangre", "wiki": "Glucosa", "extracto": "Las plantas la fabrican con la fotosíntesis. Es la principal fuente de energía de las células."},
+    {"palabra": "Acetona", "pista": "Disolvente que quita el esmalte de uñas", "wiki": "Acetona", "extracto": "Es un líquido incoloro e inflamable, de olor muy característico. El cuerpo también produce un poco."},
+    {"palabra": "Lejía", "pista": "Blanquea la ropa y desinfecta", "wiki": "Lejía", "extracto": "Es una disolución de hipoclorito de sodio. No debe mezclarse con amoníaco ni con ácidos, porque libera gases tóxicos."},
+    {"palabra": "Reacción", "pista": "Unas sustancias se transforman en otras", "wiki": "Reacción química", "extracto": "Los átomos se reorganizan, pero no se crean ni se destruyen. La masa total se conserva."},
+    {"palabra": "Combustión", "pista": "Lo que ocurre cuando algo arde", "wiki": "Combustión", "extracto": "Una sustancia reacciona rápido con el oxígeno y libera calor y luz."},
+    {"palabra": "Corrosión", "pista": "Deterioro de un metal por su entorno", "wiki": "Corrosión", "extracto": "La del hierro es la más común. Se evita con pintura, con zinc o con aleaciones."},
+    {"palabra": "Acero", "pista": "Aleación de hierro y carbono", "wiki": "Acero", "extracto": "Con un poco de cromo se vuelve inoxidable. Es básico en la construcción y en la industria."},
+    {"palabra": "Platino", "pista": "Metal precioso de anillos y catalizadores", "wiki": "Platino", "extracto": "Es muy denso y casi no se altera. Los conquistadores españoles lo encontraron en la actual Colombia."},
+    {"palabra": "Cristal", "pista": "Sólido con sus átomos muy ordenados", "wiki": "Cristal", "extracto": "El cuarzo y la sal lo son. El vidrio, aunque a veces se llame así, tiene una estructura desordenada."},
+    {"palabra": "Nobel", "pista": "Inventor de la dinamita", "wiki": "Alfred Nobel", "extracto": "Este químico sueco dejó su fortuna para crear unos premios. Se entregan desde 1901."}
   ]
 }

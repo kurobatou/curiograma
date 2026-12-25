@@ -18,6 +18,14 @@
     {"palabra": "Sopa", "pista": "Se toma con cuchara", "wiki": "Sopa", "extracto": "Es un caldo con uno o más ingredientes sólidos cocidos en él. Si se clarifica, se llama consomé."},
     {"palabra": "Papa", "pista": "Tubérculo andino, también llamado patata", "wiki": "Solanum tuberosum", "extracto": "Se domesticó hace unos ocho mil años cerca del lago Titicaca. Después se extendió por todo el mundo."},
     {"palabra": "Leche", "pista": "Bebida blanca de la vaca", "wiki": "Leche", "extracto": "Todos los mamíferos la producen para alimentar a sus crías. También las protege de infecciones."},
-    {"palabra": "Manzana", "pista": "Fruta que mordió Blancanieves", "wiki": "Manzana", "extracto": "El árbol que la da procede de Asia Central, donde todavía crece su antepasado silvestre."}
+    {"palabra": "Manzana", "pista": "Fruta que mordió Blancanieves", "wiki": "Manzana", "extracto": "El árbol que la da procede de Asia Central, donde todavía crece su antepasado silvestre."},
+    {"palabra": "Pasta", "pista": "Macarrones y fideos lo son", "wiki": "Pasta", "extracto": "Se hace con harina de trigo y agua, y a veces huevo. En Italia hay cientos de formas distintas."},
+    {"palabra": "Fresa", "pista": "Fruta roja con puntitos en la piel", "wiki": "Fresa", "extracto": "Los puntitos son los verdaderos frutos. La que comemos hoy es un cruce de una especie de Chile y otra de Norteamérica."},
+    {"palabra": "Naranja", "pista": "Fruta redonda que da nombre a un color", "wiki": "Naranja (fruta)", "extracto": "Es un cítrico originario de Asia y es muy rica en vitamina C."},
+    {"palabra": "Cebolla", "pista": "Hace llorar al cortarla", "wiki": "Allium cepa", "extracto": "Al cortarla libera un gas que irrita los ojos. Enfriarla antes ayuda a evitarlo."},
+    {"palabra": "Ajo", "pista": "Dicen que ahuyenta a los vampiros", "wiki": "Allium sativum", "extracto": "Se divide en dientes. Su olor aparece al cortarlo o machacarlo."},
+    {"palabra": "Helado", "pista": "Postre frío de cucurucho", "wiki": "Helado", "extracto": "El aire que se incorpora al batirlo lo hace cremoso. El de vainilla es uno de los sabores más vendidos."},
+    {"palabra": "Ensalada", "pista": "Plato frío de lechuga y tomate", "wiki": "Ensalada", "extracto": "Su nombre viene de la sal con que se aliñaban las verduras."},
+    {"palabra": "Uva", "pista": "En España se comen doce en Nochevieja", "wiki": "Uva", "extracto": "Con ella se hace el vino, y seca se convierte en pasa."}
   ]
 }

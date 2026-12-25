@@ -15,6 +15,16 @@
     {"palabra": "Einstein", "pista": "Autor de la teoría de la relatividad", "wiki": "Albert Einstein", "extracto": "Publicó la relatividad especial en 1905, cuando trabajaba en la Oficina de Patentes de Berna. Había nacido en Ulm, Alemania, en 1879."},
     {"palabra": "Láser", "pista": "Haz de luz muy concentrado", "wiki": "Láser", "extracto": "Es un acrónimo inglés que significa «amplificación de luz mediante emisión estimulada de radiación». Su luz se mantiene concentrada a grandes distancias."},
     {"palabra": "Peso", "pista": "Fuerza con que la Tierra nos atrae", "wiki": "Peso", "extracto": "Depende del lugar: en la Luna o en Marte un mismo cuerpo no pesa igual, aunque su masa no cambie. Apunta aproximadamente hacia el centro de la Tierra."},
-    {"palabra": "Vapor", "pista": "Agua en estado gaseoso", "wiki": "Vapor de agua", "extracto": "Es invisible y no huele. Cuando se condensa en gotas diminutas forma la niebla y las nubes."}
+    {"palabra": "Vapor", "pista": "Agua en estado gaseoso", "wiki": "Vapor de agua", "extracto": "Es invisible y no huele. Cuando se condensa en gotas diminutas forma la niebla y las nubes."},
+    {"palabra": "Espejo", "pista": "Refleja tu imagen", "wiki": "Espejo", "extracto": "Los modernos son de vidrio con una capa fina de metal, como aluminio o plata. Los antiguos eran de metal pulido."},
+    {"palabra": "Lente", "pista": "La de las gafas corrige la vista", "wiki": "Lente", "extracto": "Desvía la luz al atravesarla. Si es más gruesa en el centro, la concentra; si lo es en los bordes, la dispersa."},
+    {"palabra": "Eco", "pista": "Repite tu voz en la montaña", "wiki": "Eco", "extracto": "Es un sonido que rebota y vuelve. El oído lo distingue si llega al menos una décima de segundo después."},
+    {"palabra": "Metro", "pista": "Unidad de longitud", "wiki": "Metro", "extracto": "Se define a partir de la distancia que recorre la luz en una fracción diminuta de segundo."},
+    {"palabra": "Rayo", "pista": "Cae durante las tormentas", "wiki": "Rayo", "extracto": "Es una enorme descarga eléctrica. Calienta tanto el aire que este se expande de golpe y produce el trueno."},
+    {"palabra": "Polea", "pista": "Rueda con cuerda para subir cargas", "wiki": "Polea", "extracto": "Es una máquina simple. Al combinar varias se puede levantar un peso con menos fuerza."},
+    {"palabra": "Sombra", "pista": "Te sigue cuando hay sol", "wiki": "Sombra", "extracto": "Aparece donde un cuerpo opaco impide el paso de la luz. Es más larga cuando el sol está bajo."},
+    {"palabra": "Tiempo", "pista": "Lo mide el reloj", "wiki": "Tiempo", "extracto": "Su unidad es el segundo. Según Einstein, no transcurre igual para todos: depende de la velocidad y de la gravedad."},
+    {"palabra": "Líquido", "pista": "Estado del agua en un vaso", "wiki": "Líquido", "extracto": "Tiene volumen fijo, pero toma la forma del recipiente que lo contiene."},
+    {"palabra": "Sólido", "pista": "Estado del hielo", "wiki": "Sólido", "extracto": "Sus partículas están muy unidas y ordenadas. Por eso conserva su forma y su volumen."}
   ]
 }

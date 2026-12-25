@@ -28,6 +28,19 @@
     { "palabra": "Ganges", "pista": "Río sagrado del hinduismo", "wiki": "Ganges", "extracto": "Nace en el Himalaya y desemboca en el golfo de Bengala, donde forma con el Brahmaputra el mayor delta del mundo. Benarés es la principal ciudad sagrada de su orilla." },
     { "palabra": "Cañón", "pista": "Garganta profunda excavada por un río", "wiki": "Cañón (geomorfología)", "extracto": "El Gran Cañón del Colorado, en Arizona, tiene unos 446 km de largo y supera los 1.600 m de profundidad. Sus paredes muestran casi 2.000 millones de años de historia geológica." },
     { "palabra": "Kenia", "pista": "País africano de la reserva Masái Mara", "wiki": "Kenia", "extracto": "Lleva el nombre de su montaña más alta, el monte Kenia, segunda cumbre de África. Cada año recibe la gran migración de ñus que llega desde el Serengueti." },
-    { "palabra": "Tokio", "pista": "Capital que antes se llamó Edo", "wiki": "Tokio", "extracto": "Recibió su nombre actual, «capital del este», en 1868, cuando el emperador se trasladó desde Kioto. Su área metropolitana es una de las más pobladas del mundo." }
+    { "palabra": "Tokio", "pista": "Capital que antes se llamó Edo", "wiki": "Tokio", "extracto": "Recibió su nombre actual, «capital del este», en 1868, cuando el emperador se trasladó desde Kioto. Su área metropolitana es una de las más pobladas del mundo." },
+    {"palabra": "Argentina", "pista": "País cuya capital es Buenos Aires", "wiki": "Argentina", "extracto": "Es el país hispanohablante más extenso del mundo. Su nombre viene de la palabra latina para «plata»."},
+    {"palabra": "Vesubio", "pista": "Volcán que se alza junto a Nápoles", "wiki": "Vesubio", "extracto": "Su erupción del año 79 sepultó Pompeya y Herculano. Su última erupción fue en 1944."},
+    {"palabra": "Venecia", "pista": "Ciudad de góndolas y canales", "wiki": "Venecia", "extracto": "Se construyó sobre más de cien islas pequeñas en una laguna del mar Adriático."},
+    {"palabra": "Manila", "pista": "Capital de Filipinas", "wiki": "Manila", "extracto": "Está en la isla de Luzón, junto a una gran bahía. Fue durante siglos el centro del dominio español en Asia."},
+    {"palabra": "Praga", "pista": "Capital de la República Checa", "wiki": "Praga", "extracto": "La cruza el río Moldava, con el puente de Carlos como paso más famoso."},
+    {"palabra": "Mediterráneo", "pista": "Mar entre Europa y África", "wiki": "Mar Mediterráneo", "extracto": "Se comunica con el Atlántico por el estrecho de Gibraltar. Su nombre significa «en medio de las tierras»."},
+    {"palabra": "Ámsterdam", "pista": "Capital holandesa famosa por sus canales", "wiki": "Ámsterdam", "extracto": "Su nombre viene de una presa en el río Amstel. Sus canales forman semicírculos alrededor del centro."},
+    {"palabra": "Sicilia", "pista": "La mayor isla del Mediterráneo", "wiki": "Sicilia", "extracto": "Pertenece a Italia y la separa de la península el estrecho de Mesina."},
+    {"palabra": "Groenlandia", "pista": "La isla más grande del mundo", "wiki": "Groenlandia", "extracto": "Pertenece al Reino de Dinamarca. El hielo cubre la mayor parte de su superficie."},
+    {"palabra": "Península", "pista": "Tierra rodeada de agua menos por un lado", "wiki": "Península", "extracto": "La palabra viene del latín y significa «casi isla». La ibérica la comparten España y Portugal."},
+    {"palabra": "Marruecos", "pista": "País de Marrakech y Casablanca", "wiki": "Marruecos", "extracto": "Tiene costas en el Atlántico y en el Mediterráneo. Su capital es Rabat."},
+    {"palabra": "Sídney", "pista": "Ciudad australiana del teatro con forma de velas", "wiki": "Sídney", "extracto": "Es la ciudad más poblada de Australia, aunque no es la capital."},
+    {"palabra": "Vaticano", "pista": "El Estado más pequeño del mundo", "wiki": "Ciudad del Vaticano", "extracto": "Está dentro de Roma y su jefe de Estado es el papa. Mide menos de medio kilómetro cuadrado."}
   ]
 }

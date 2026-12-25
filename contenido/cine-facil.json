@@ -16,6 +16,15 @@
     {"palabra": "Matrix", "pista": "Neo elige la pastilla roja", "wiki": "The Matrix", "extracto": "La dirigieron las hermanas Wachowski en 1999. La humanidad vive en una simulación creada por máquinas."},
     {"palabra": "Dumbo", "pista": "Elefantito que vuela con las orejas", "wiki": "Dumbo (película de 1941)", "extracto": "Es el cuarto largometraje animado de Disney y se estrenó en 1941."},
     {"palabra": "Godzilla", "pista": "Monstruo japonés que destruye Tokio", "wiki": "Godzilla", "extracto": "Apareció en 1954 y ha protagonizado más de treinta películas japonesas, además de varias estadounidenses."},
-    {"palabra": "Tráiler", "pista": "Avance de un estreno", "wiki": "Avance (publicidad)", "extracto": "Suele durar menos de tres minutos. También se hacen para series y videojuegos."}
+    {"palabra": "Tráiler", "pista": "Avance de un estreno", "wiki": "Avance (publicidad)", "extracto": "Suele durar menos de tres minutos. También se hacen para series y videojuegos."},
+    {"palabra": "Frozen", "pista": "Película de Elsa y Anna", "wiki": "Frozen (película de 2013)", "extracto": "Se inspira en La reina de las nieves, de Andersen. Ganó el Óscar a la mejor canción por Let It Go."},
+    {"palabra": "Nemo", "pista": "Pez payaso al que busca su padre", "wiki": "Buscando a Nemo", "extracto": "Es de Pixar y se estrenó en 2003. Dory, su compañera de aventuras, no recuerda casi nada."},
+    {"palabra": "Superman", "pista": "Vuela con capa roja y teme a la kriptonita", "wiki": "Superman", "extracto": "Lo crearon Jerry Siegel y Joe Shuster en 1938. Trabaja como el periodista Clark Kent."},
+    {"palabra": "Mickey", "pista": "El ratón más famoso de Disney", "wiki": "Mickey Mouse", "extracto": "Se dio a conocer en 1928 con Steamboat Willie, uno de los primeros dibujos animados sonoros."},
+    {"palabra": "Toy Story", "pista": "Película de Woody y Buzz", "wiki": "Toy Story", "extracto": "Se estrenó en 1995 y fue el primer largometraje hecho por completo con animación por computadora."},
+    {"palabra": "Joker", "pista": "Payaso enemigo de Batman", "wiki": "Joker (película)", "extracto": "Joaquin Phoenix ganó el Óscar por interpretarlo en la película de 2019. Antes lo había ganado Heath Ledger por el mismo personaje."},
+    {"palabra": "Simba", "pista": "Protagonista de El rey león", "wiki": "Simba", "extracto": "Su nombre significa «león» en suajili. La película se estrenó en 1994."},
+    {"palabra": "Alien", "pista": "El octavo pasajero", "wiki": "Alien (película)", "extracto": "Ridley Scott la dirigió en 1979. Sigourney Weaver interpreta a la teniente Ripley."},
+    {"palabra": "Minions", "pista": "Amarillos, bajitos y con gafas", "wiki": "Minions (personajes)", "extracto": "Aparecieron en Gru, mi villano favorito, de 2010. Les encantan los plátanos."}
   ]
 }

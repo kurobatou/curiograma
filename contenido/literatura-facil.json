@@ -18,6 +18,13 @@
     {"palabra": "Sherlock", "pista": "Nombre del detective Holmes", "wiki": "Sherlock Holmes", "extracto": "Lo creó Arthur Conan Doyle en 1887. Protagoniza cuatro novelas y 56 relatos."},
     {"palabra": "Homero", "pista": "Poeta griego al que se atribuye la Odisea", "wiki": "Homero", "extracto": "También se le atribuye la Ilíada. Desde la Antigüedad se discute si ambas obras son de la misma persona."},
     {"palabra": "Teatro", "pista": "Se representa en un escenario", "wiki": "Teatro", "extracto": "Combina palabra, gestos, música y escenografía. La palabra nombra el arte, el género literario y el edificio."},
-    {"palabra": "Gulliver", "pista": "Viajero en el país de Liliput", "wiki": "Los viajes de Gulliver", "extracto": "Lo creó el irlandés Jonathan Swift, que se burlaba así de los relatos de viajes de su época."}
+    {"palabra": "Gulliver", "pista": "Viajero en el país de Liliput", "wiki": "Los viajes de Gulliver", "extracto": "Lo creó el irlandés Jonathan Swift, que se burlaba así de los relatos de viajes de su época."},
+    {"palabra": "Biblia", "pista": "Libro sagrado del cristianismo", "wiki": "Biblia", "extracto": "Fue el primer gran libro que imprimió Gutenberg. Es la obra más traducida del mundo."},
+    {"palabra": "Peter Pan", "pista": "El niño que no quería crecer", "wiki": "Peter Pan", "extracto": "Lo creó el escocés James Matthew Barrie. Vive en el País de Nunca Jamás."},
+    {"palabra": "Moby Dick", "pista": "La ballena blanca del capitán Ahab", "wiki": "Moby-Dick", "extracto": "Herman Melville publicó la novela en 1851. Se inspiró en ataques reales de cachalotes a barcos."},
+    {"palabra": "Sancho", "pista": "Escudero de don Quijote", "wiki": "Sancho Panza", "extracto": "Montaba un burro y su amo le prometió el gobierno de una ínsula. Es famoso por sus refranes."},
+    {"palabra": "Heidi", "pista": "Niña que vive en los Alpes con su abuelo", "wiki": "Heidi", "extracto": "La creó la suiza Johanna Spyri. Una serie japonesa de 1974 la hizo famosa en todo el mundo."},
+    {"palabra": "Autor", "pista": "Quien escribe una obra", "wiki": "Autor", "extracto": "Tiene derechos sobre lo que crea. A veces firma con otro nombre, llamado seudónimo."},
+    {"palabra": "Página", "pista": "Cada cara de una hoja", "wiki": "Página (libro)", "extracto": "Las hojas de un libro tienen dos. Numerarlas se hizo habitual con la imprenta."}
   ]
 }

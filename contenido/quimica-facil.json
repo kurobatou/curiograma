@@ -15,6 +15,16 @@
     {"palabra": "Gas", "pista": "Estado de la materia del aire", "wiki": "Gas", "extracto": "Sus moléculas apenas interactúan entre sí, por lo que adopta la forma y el volumen del recipiente que lo contiene y tiende a expandirse todo lo posible."},
     {"palabra": "Neón", "pista": "Gas noble de los letreros luminosos", "wiki": "Neón", "extracto": "Es incoloro y casi inerte, pero da un tono rojizo característico a la luz de las lámparas que lo contienen. En el aire solo hay trazas, aunque abunda en el universo."},
     {"palabra": "Plomo", "pista": "Metal pesado de símbolo Pb", "wiki": "Plomo", "extracto": "El símbolo viene del latín «plumbum». Es gris oscuro, flexible y se funde con facilidad. Es unas once veces más denso que el agua."},
-    {"palabra": "Diamante", "pista": "Piedra preciosa de carbono puro", "wiki": "Diamante", "extracto": "Tiene la mayor dureza y conductividad térmica de los materiales naturales a granel. El grafito es una forma más estable del carbono, pero la conversión es tan lenta que no se aprecia."}
+    {"palabra": "Diamante", "pista": "Piedra preciosa de carbono puro", "wiki": "Diamante", "extracto": "Tiene la mayor dureza y conductividad térmica de los materiales naturales a granel. El grafito es una forma más estable del carbono, pero la conversión es tan lenta que no se aprecia."},
+    {"palabra": "Vidrio", "pista": "Material de botellas y ventanas", "wiki": "Vidrio", "extracto": "Se fabrica fundiendo arena, sosa y caliza. Puede reciclarse muchas veces sin perder calidad."},
+    {"palabra": "Jabón", "pista": "Se usa para lavarse las manos", "wiki": "Jabón", "extracto": "Se obtiene al hacer reaccionar grasa con una sustancia alcalina. Un lado de su molécula atrae el agua y el otro, la grasa."},
+    {"palabra": "Metal", "pista": "El oro y el hierro lo son", "wiki": "Metal", "extracto": "Conduce bien el calor y la electricidad. Casi todos son sólidos a temperatura ambiente; el mercurio es la excepción más conocida."},
+    {"palabra": "Óxido", "pista": "Capa rojiza del hierro viejo", "wiki": "Óxido", "extracto": "Se forma cuando el oxígeno se combina con otro elemento. La humedad acelera el proceso."},
+    {"palabra": "Mezcla", "pista": "Agua con arena, por ejemplo", "wiki": "Mezcla", "extracto": "Reúne varias sustancias sin que reaccionen entre sí. Por eso se pueden volver a separar."},
+    {"palabra": "Aluminio", "pista": "Metal ligero de las latas", "wiki": "Aluminio", "extracto": "Es el metal más abundante de la corteza terrestre. Reciclarlo gasta mucha menos energía que producirlo."},
+    {"palabra": "Gasolina", "pista": "Combustible de muchos coches", "wiki": "Gasolina", "extracto": "Se obtiene del petróleo en las refinerías. Es una combinación de cientos de hidrocarburos."},
+    {"palabra": "Petróleo", "pista": "Lo llaman oro negro", "wiki": "Petróleo", "extracto": "Se formó a partir de organismos marinos enterrados durante millones de años. Su nombre significa «aceite de roca»."},
+    {"palabra": "Plástico", "pista": "Material de bolsas y envases", "wiki": "Plástico", "extracto": "Muchos se fabrican con derivados del petróleo. Pueden tardar siglos en degradarse."},
+    {"palabra": "Fuego", "pista": "Necesita combustible, oxígeno y calor", "wiki": "Fuego", "extracto": "Si falta uno de los tres, se apaga. Los humanos aprendieron a controlarlo en la prehistoria."}
   ]
 }

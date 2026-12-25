@@ -15,6 +15,16 @@
     {"palabra": "Titanic", "pista": "Barco que se hundió en 1912", "wiki": "RMS Titanic", "extracto": "Se construyó en Belfast para la naviera White Star Line. En su momento fue el barco más grande y lujoso del mundo, y se llegó a afirmar que era insumergible."},
     {"palabra": "Mayas", "pista": "Civilización que floreció en Guatemala y Yucatán", "wiki": "Cultura maya", "extracto": "Se desarrollaron durante más de dos milenios en Mesoamérica. Su escritura fue uno de los pocos sistemas plenamente desarrollados de la América precolombina."},
     {"palabra": "César", "pista": "Julio, político y militar romano", "wiki": "Julio César", "extracto": "Dominó la política de la República romana tras vencer en una guerra civil. Fue decisivo en los hechos que llevaron al Imperio. Murió el 15 de marzo del 44 a. C."},
-    {"palabra": "Gladiador", "pista": "Luchador de la arena romana", "wiki": "Gladiador", "extracto": "El nombre viene de «gladius», espada en latín. La mayoría eran esclavos, aunque algunos eran voluntarios. Combatían entre sí, contra animales salvajes o contra condenados a muerte."}
+    {"palabra": "Gladiador", "pista": "Luchador de la arena romana", "wiki": "Gladiador", "extracto": "El nombre viene de «gladius», espada en latín. La mayoría eran esclavos, aunque algunos eran voluntarios. Combatían entre sí, contra animales salvajes o contra condenados a muerte."},
+    {"palabra": "Pirata", "pista": "Ladrón de los mares", "wiki": "Piratería", "extracto": "Atacaba barcos para robar su carga. En los siglos XVII y XVIII hubo muchos en el Caribe."},
+    {"palabra": "Momia", "pista": "Cadáver egipcio envuelto en vendas", "wiki": "Momia", "extracto": "Los egipcios secaban el cuerpo con una sal llamada natrón. También las hay naturales, conservadas por el hielo o el desierto."},
+    {"palabra": "Reina", "pista": "Mujer que lleva la corona", "wiki": "Reina", "extracto": "Puede gobernar por derecho propio o serlo por estar casada con el monarca. Isabel II del Reino Unido ocupó el trono setenta años."},
+    {"palabra": "Caballero", "pista": "Guerrero medieval con armadura", "wiki": "Caballero", "extracto": "Se formaba primero como paje y después como escudero. La ceremonia en que recibía el título se llamaba investidura."},
+    {"palabra": "Corona", "pista": "La llevan los monarcas en la cabeza", "wiki": "Corona (tocado)", "extracto": "Es símbolo de poder desde la Antigüedad. Los romanos premiaban con una de laurel a los generales victoriosos."},
+    {"palabra": "Muralla", "pista": "China tiene una muy famosa", "wiki": "Muralla", "extracto": "Protegía ciudades y fronteras. La Gran Muralla se construyó por tramos durante muchos siglos."},
+    {"palabra": "Hitler", "pista": "Dictador nazi de Alemania", "wiki": "Adolf Hitler", "extracto": "Gobernó desde 1933 y desencadenó la Segunda Guerra Mundial. Su régimen asesinó a unos seis millones de judíos."},
+    {"palabra": "Nerón", "pista": "Emperador del gran incendio de Roma", "wiki": "Nerón", "extracto": "Se cuenta que tocaba la lira mientras ardía la ciudad, pero los historiadores lo ponen en duda."},
+    {"palabra": "Carabela", "pista": "La Pinta y la Niña lo eran", "wiki": "Carabela", "extracto": "Era un barco ligero y rápido, ideal para explorar. La usaron portugueses y españoles en los siglos XV y XVI."},
+    {"palabra": "Moctezuma", "pista": "Gobernante mexica que recibió a Hernán Cortés", "wiki": "Moctezuma Xocoyotzin", "extracto": "Murió en 1520, mientras era prisionero de los españoles. No está claro quién lo mató."}
   ]
 }

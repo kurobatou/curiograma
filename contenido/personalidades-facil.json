@@ -16,6 +16,15 @@
     {"palabra": "Nadal", "pista": "Tenista español, rey de Roland Garros", "wiki": "Rafael Nadal", "extracto": "Ganó catorce veces el torneo de París, más que nadie. Suma 22 títulos de Grand Slam. Nació en Manacor, Mallorca, en 1986."},
     {"palabra": "Bolt", "pista": "El velocista más rápido de la historia", "wiki": "Usain Bolt", "extracto": "Este jamaicano batió los récords mundiales de 100 y 200 metros. Ganó ocho oros olímpicos y once títulos mundiales. Su apodo significa «relámpago»."},
     {"palabra": "Obama", "pista": "Presidente de Estados Unidos de 2009 a 2017", "wiki": "Barack Obama", "extracto": "Fue el primer afroestadounidense en ocupar el cargo. Nació en Honolulu en 1961 y antes había sido senador por Illinois."},
-    {"palabra": "Mozart", "pista": "Compositor de Salzburgo", "wiki": "Wolfgang Amadeus Mozart", "extracto": "Es uno de los maestros del clasicismo. Murió en Viena a los 35 años y dejó más de seiscientas obras de casi todos los géneros de su época."}
+    {"palabra": "Mozart", "pista": "Compositor de Salzburgo", "wiki": "Wolfgang Amadeus Mozart", "extracto": "Es uno de los maestros del clasicismo. Murió en Viena a los 35 años y dejó más de seiscientas obras de casi todos los géneros de su época."},
+    {"palabra": "Beyoncé", "pista": "Cantante de Halo y Single Ladies", "wiki": "Beyoncé", "extracto": "Se hizo famosa con el grupo Destiny's Child. Es la artista con más premios Grammy de la historia."},
+    {"palabra": "Rihanna", "pista": "Cantante de Umbrella", "wiki": "Rihanna", "extracto": "Nació en Barbados, que la nombró heroína nacional en 2021. También tiene una marca de cosméticos."},
+    {"palabra": "Ronaldo", "pista": "Futbolista portugués conocido como CR7", "wiki": "Cristiano Ronaldo", "extracto": "Nació en Madeira. Ha ganado varias veces el Balón de Oro y es el máximo goleador de las selecciones masculinas."},
+    {"palabra": "Serena", "pista": "Tenista hermana de Venus Williams", "wiki": "Serena Williams", "extracto": "Ganó 23 torneos de Grand Slam individuales. Se retiró en 2022."},
+    {"palabra": "Rowling", "pista": "Autora de Harry Potter", "wiki": "J. K. Rowling", "extracto": "Varias editoriales rechazaron su primer libro antes de que se publicara en 1997."},
+    {"palabra": "Gates", "pista": "Fundador de Microsoft", "wiki": "Bill Gates", "extracto": "Creó la empresa en 1975 con Paul Allen. Después se dedicó sobre todo a su fundación."},
+    {"palabra": "Marley", "pista": "Rey del reggae", "wiki": "Bob Marley", "extracto": "Nació en Jamaica. Suyas son canciones como No Woman, No Cry y One Love."},
+    {"palabra": "Sinatra", "pista": "Cantante de My Way", "wiki": "Frank Sinatra", "extracto": "Lo apodaban «La Voz». También fue actor y ganó un Óscar por De aquí a la eternidad."},
+    {"palabra": "Zidane", "pista": "Francés de la final del Mundial de 1998", "wiki": "Zinedine Zidane", "extracto": "Marcó dos goles en ese partido, que Francia ganó a Brasil. Después entrenó al Real Madrid."}
   ]
 }

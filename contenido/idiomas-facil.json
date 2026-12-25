@@ -17,6 +17,14 @@
     {"palabra": "Francés", "pista": "Idioma de París", "wiki": "Idioma francés", "extracto": "Procede del latín. Además de en Europa, se habla en Canadá y en muchos países africanos."},
     {"palabra": "Eñe", "pista": "Letra de «niño» y «mañana»", "wiki": "Ñ", "extracto": "Es la decimoquinta letra del alfabeto español. También la usan otras lenguas, como el gallego, el guaraní y el quechua."},
     {"palabra": "Griego", "pista": "Idioma de alfa, beta y gamma", "wiki": "Idioma griego", "extracto": "Tiene más de 3.400 años de textos escritos, más que ninguna otra lengua indoeuropea."},
-    {"palabra": "Chino", "pista": "Idioma de Pekín", "wiki": "Idioma chino", "extracto": "En realidad es un conjunto de lenguas. Quienes hablan unas no siempre entienden las otras."}
+    {"palabra": "Chino", "pista": "Idioma de Pekín", "wiki": "Idioma chino", "extracto": "En realidad es un conjunto de lenguas. Quienes hablan unas no siempre entienden las otras."},
+    {"palabra": "Español", "pista": "Idioma de Colombia y de Argentina", "wiki": "Idioma español", "extracto": "También se llama castellano. Es la lengua materna de casi quinientos millones de personas."},
+    {"palabra": "Alemán", "pista": "Idioma de Berlín y Viena", "wiki": "Idioma alemán", "extracto": "Escribe todos los sustantivos con mayúscula. Es famoso por sus palabras larguísimas."},
+    {"palabra": "Japonés", "pista": "Idioma de Tokio", "wiki": "Idioma japonés", "extracto": "Combina tres sistemas de escritura: los caracteres de origen chino y dos silabarios."},
+    {"palabra": "Portugués", "pista": "Idioma de Brasil", "wiki": "Idioma portugués", "extracto": "También se habla en Angola y Mozambique. Es una de las lenguas más habladas del hemisferio sur."},
+    {"palabra": "Ruso", "pista": "Idioma de Moscú", "wiki": "Idioma ruso", "extracto": "Se escribe con el alfabeto cirílico. Es la lengua eslava con más hablantes."},
+    {"palabra": "Frase", "pista": "Empieza con mayúscula y acaba en punto", "wiki": "Oración (gramática)", "extracto": "Es un conjunto de palabras con sentido. Algunas son muy cortas, como «¡Hola!»."},
+    {"palabra": "Punto", "pista": "Signo que cierra una oración", "wiki": "Punto (puntuación)", "extracto": "Puede ser seguido, aparte o final. Tres juntos forman los suspensivos."},
+    {"palabra": "Plural", "pista": "«Gatos» lo es de «gato»", "wiki": "Plural", "extracto": "En español se forma añadiendo -s o -es. Algunas palabras, como «crisis», no cambian."}
   ]
 }

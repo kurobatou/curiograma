@@ -20,6 +20,12 @@
     { "palabra": "Japón", "pista": "País del monte Fuji", "wiki": "Japón", "extracto": "Es un archipiélago de miles de islas, aunque cuatro concentran casi todo el territorio: Honshu, Hokkaido, Kyushu y Shikoku." },
     { "palabra": "España", "pista": "País que comparte península con Portugal", "wiki": "España", "extracto": "Además de su parte peninsular incluye las Baleares, las Canarias, Ceuta y Melilla. Su cumbre más alta, el Teide, es un volcán de Tenerife." },
     { "palabra": "Volcán", "pista": "Montaña que puede expulsar lava", "wiki": "Volcán", "rae": "volcán", "extracto": "Es una abertura por la que salen magma, gases y ceniza del interior de la Tierra. Muchos se concentran en el Cinturón de Fuego, alrededor del Pacífico." },
-    { "palabra": "Norte", "pista": "Punto cardinal opuesto al sur", "wiki": "Norte", "rae": "norte", "extracto": "La brújula señala el norte magnético, que no coincide con el geográfico y se desplaza con los años. De noche, en el hemisferio norte, la estrella Polar sirve de guía." }
+    { "palabra": "Norte", "pista": "Punto cardinal opuesto al sur", "wiki": "Norte", "rae": "norte", "extracto": "La brújula señala el norte magnético, que no coincide con el geográfico y se desplaza con los años. De noche, en el hemisferio norte, la estrella Polar sirve de guía." },
+    {"palabra": "México", "pista": "País de los mariachis y del tequila", "wiki": "México", "extracto": "Limita al norte con Estados Unidos y al sur con Guatemala y Belice. Es el país con más hispanohablantes del mundo."},
+    {"palabra": "Brasil", "pista": "El país más grande de Sudamérica", "wiki": "Brasil", "extracto": "Limita con casi todos los países de Sudamérica, menos Chile y Ecuador. Es el único de América que tiene el portugués como lengua oficial."},
+    {"palabra": "Canadá", "pista": "País con una hoja de arce en su bandera", "wiki": "Canadá", "extracto": "Es el segundo país más extenso del mundo, después de Rusia. Tiene dos lenguas oficiales: el inglés y el francés."},
+    {"palabra": "Italia", "pista": "País con forma de bota", "wiki": "Italia", "extracto": "Rodea por completo a dos países diminutos: San Marino y la Ciudad del Vaticano."},
+    {"palabra": "Londres", "pista": "Ciudad del Big Ben", "wiki": "Londres", "extracto": "La atraviesa el río Támesis. Los romanos la fundaron con el nombre de Londinium."},
+    {"palabra": "Desierto", "pista": "Allí casi nunca llueve", "wiki": "Desierto", "extracto": "No todos son calurosos: la Antártida se considera uno de ellos porque recibe muy pocas precipitaciones."}
   ]
 }

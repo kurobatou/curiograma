@@ -17,6 +17,15 @@
     {"palabra": "Acuarela", "pista": "Pintura diluida en agua", "wiki": "Acuarela", "extracto": "Se hace sobre papel. Sus tonos son transparentes, y el blanco del papel actúa como un color más."},
     {"palabra": "Iglesia", "pista": "Edificio con campanario para ir a misa", "wiki": "Iglesia (edificio)", "extracto": "Está destinado al culto cristiano. Comparte nombre con la comunidad de fieles que se reúne en él."},
     {"palabra": "Templo", "pista": "Edificio sagrado", "wiki": "Templo", "extracto": "En su origen, la palabra latina designaba la zona del cielo donde el augur observaba las aves para hacer sus predicciones."},
-    {"palabra": "Grafiti", "pista": "Pintada callejera con aerosol", "wiki": "Grafiti", "extracto": "Sus antecedentes son las inscripciones, a menudo satíricas, que se hacían en las paredes del Imperio romano."}
+    {"palabra": "Grafiti", "pista": "Pintada callejera con aerosol", "wiki": "Grafiti", "extracto": "Sus antecedentes son las inscripciones, a menudo satíricas, que se hacían en las paredes del Imperio romano."},
+    {"palabra": "Pincel", "pista": "Herramienta de cerdas para pintar", "wiki": "Pincel", "extracto": "Se fabrica con pelo de animal o con fibras sintéticas. Su forma cambia el tipo de trazo."},
+    {"palabra": "Dibujo", "pista": "Se hace con lápiz sobre papel", "wiki": "Dibujo", "extracto": "Es la base de casi todas las artes visuales. Los más antiguos están en cuevas de la prehistoria."},
+    {"palabra": "Palacio", "pista": "Residencia lujosa de reyes", "wiki": "Palacio", "extracto": "La palabra viene del monte Palatino, la colina de Roma donde vivían los emperadores."},
+    {"palabra": "Lienzo", "pista": "Tela sobre la que se pinta", "wiki": "Lienzo", "extracto": "Suele ser de lino o de algodón y se tensa en un bastidor de madera. Se popularizó en Venecia por la humedad de la ciudad."},
+    {"palabra": "Cuadro", "pista": "Obra que se cuelga en la pared", "wiki": "Cuadro (arte)", "extracto": "Puede ser un retrato, un paisaje o algo abstracto. Suele ir protegido por un marco."},
+    {"palabra": "Columna", "pista": "Pilar redondo de los templos griegos", "wiki": "Columna (arquitectura)", "extracto": "Los griegos usaron tres estilos principales: dórico, jónico y corintio."},
+    {"palabra": "Artista", "pista": "Persona que crea obras", "wiki": "Artista", "extracto": "Durante siglos muchos trabajaron por encargo y no firmaban lo que hacían."},
+    {"palabra": "Boceto", "pista": "Dibujo rápido y previo a la obra", "wiki": "Boceto", "extracto": "Sirve para probar ideas antes de la versión definitiva."},
+    {"palabra": "Mezquita", "pista": "Edificio de oración del islam", "wiki": "Mezquita", "extracto": "Suele tener una torre, el minarete, desde la que se llama a la oración. La de Córdoba es hoy una catedral."}
   ]
 }

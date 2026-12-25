@@ -16,6 +16,15 @@
     {"palabra": "Hígado", "pista": "Órgano que produce la bilis", "wiki": "Hígado", "extracto": "Está en la parte superior derecha del abdomen. Almacena vitaminas, fabrica proteínas y ayuda a eliminar sustancias tóxicas."},
     {"palabra": "Lengua", "pista": "Músculo del gusto", "wiki": "Lengua (anatomía)", "extracto": "Interviene en el sentido del gusto, en tragar y en hablar. También mantiene húmeda la boca."},
     {"palabra": "Virus", "pista": "Causa la gripe y el resfriado", "wiki": "Virus", "extracto": "Es un agente infeccioso microscópico que solo se multiplica dentro de las células de otros seres vivos. No está formado por células."},
-    {"palabra": "Costilla", "pista": "Hueso curvo del tórax", "wiki": "Costilla", "extracto": "Protege el corazón y los pulmones. Junto con las demás forma una caja que se expande al respirar."}
+    {"palabra": "Costilla", "pista": "Hueso curvo del tórax", "wiki": "Costilla", "extracto": "Protege el corazón y los pulmones. Junto con las demás forma una caja que se expande al respirar."},
+    {"palabra": "Nariz", "pista": "Sirve para oler y respirar", "wiki": "Nariz humana", "extracto": "Calienta y humedece el aire que entra. También influye mucho en el sabor de la comida."},
+    {"palabra": "Boca", "pista": "Ahí están los dientes y la lengua", "wiki": "Boca", "extracto": "Es el comienzo del aparato digestivo. La saliva empieza a descomponer los alimentos."},
+    {"palabra": "Mano", "pista": "Tiene cinco dedos", "wiki": "Mano", "extracto": "Consta de 27 huesos. El pulgar, que se opone a los demás dedos, permite agarrar con precisión."},
+    {"palabra": "Oreja", "pista": "Donde se cuelgan los aretes", "wiki": "Oreja", "extracto": "Es la parte externa del oído y está hecha de cartílago. Dirige el sonido hacia el interior."},
+    {"palabra": "Codo", "pista": "Articulación en mitad del brazo", "wiki": "Codo", "extracto": "Une el húmero con el cúbito y el radio. El calambre al golpearlo se debe al nervio cubital."},
+    {"palabra": "Rodilla", "pista": "Se dobla al sentarse", "wiki": "Rodilla", "extracto": "Es la articulación más grande del cuerpo. Una pieza ósea, la rótula, la protege por delante."},
+    {"palabra": "Cuello", "pista": "Une la cabeza con el tronco", "wiki": "Cuello", "extracto": "Tiene siete vértebras, las mismas que el de una jirafa."},
+    {"palabra": "Uña", "pista": "Crece en la punta de los dedos", "wiki": "Uña", "extracto": "Está hecha de queratina. Las de las manos crecen más rápido que las de los pies."},
+    {"palabra": "Dedo", "pista": "El pulgar o el índice", "wiki": "Dedo", "extracto": "Cada uno tiene tres falanges, menos el pulgar, que solo tiene dos."}
   ]
 }

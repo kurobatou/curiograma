@@ -24,6 +24,23 @@
     {"palabra": "Jobs", "pista": "Cofundador de Apple", "wiki": "Steve Jobs", "extracto": "Creó la empresa en 1976 con Steve Wozniak y Ronald Wayne. También fue el mayor accionista individual de Disney. Murió en 2011."},
     {"palabra": "Hawking", "pista": "Físico británico que estudió los agujeros negros", "wiki": "Stephen Hawking", "extracto": "Predijo que emiten radiación, hoy conocida por su nombre. Con Roger Penrose elaboró teoremas sobre las singularidades del espacio-tiempo."},
     {"palabra": "Mercury", "pista": "Vocalista de Queen", "wiki": "Freddie Mercury", "extracto": "Se llamaba Farrokh Bulsara y nació en Zanzíbar en 1946. Era conocido por su presencia en el escenario y su amplio rango vocal."},
-    {"palabra": "Lennon", "pista": "Beatle nacido en Liverpool en 1940", "wiki": "John Lennon", "extracto": "Fundó la banda y compuso gran parte de sus canciones con Paul McCartney. También destacó como activista. Murió en Nueva York en 1980."}
+    {"palabra": "Lennon", "pista": "Beatle nacido en Liverpool en 1940", "wiki": "John Lennon", "extracto": "Fundó la banda y compuso gran parte de sus canciones con Paul McCartney. También destacó como activista. Murió en Nueva York en 1980."},
+    {"palabra": "Senna", "pista": "Piloto brasileño tricampeón de Fórmula 1", "wiki": "Ayrton Senna", "extracto": "Ganó los títulos de 1988, 1990 y 1991. Murió en el Gran Premio de San Marino de 1994."},
+    {"palabra": "Fangio", "pista": "Argentino con cinco títulos de Fórmula 1", "wiki": "Juan Manuel Fangio", "extracto": "Los ganó en los años cincuenta con cuatro equipos distintos. Había empezado como mecánico."},
+    {"palabra": "Monroe", "pista": "Actriz de Con faldas y a lo loco", "wiki": "Marilyn Monroe", "extracto": "Su nombre de nacimiento era Norma Jeane. Murió en 1962, a los 36 años."},
+    {"palabra": "Gardel", "pista": "Voz de Por una cabeza", "wiki": "Carlos Gardel", "extracto": "Es la figura más famosa del tango. Murió en un accidente de avión en Medellín en 1935."},
+    {"palabra": "Celia Cruz", "pista": "Cubana que gritaba ¡Azúcar!", "wiki": "Celia Cruz", "extracto": "La llamaban la reina de la salsa. Empezó con la Sonora Matancera y desarrolló su carrera en Estados Unidos."},
+    {"palabra": "Cerati", "pista": "Líder de Soda Stereo", "wiki": "Gustavo Cerati", "extracto": "Este músico argentino es una de las grandes figuras del rock en español. Murió en 2014."},
+    {"palabra": "Quino", "pista": "Dibujante que creó a Mafalda", "wiki": "Quino", "extracto": "Se llamaba Joaquín Salvador Lavado. Publicó la tira entre 1964 y 1973."},
+    {"palabra": "Cruyff", "pista": "Figura del fútbol total neerlandés", "wiki": "Johan Cruyff", "extracto": "Ganó tres veces el Balón de Oro. Como entrenador dirigió al «Dream Team» del Barcelona."},
+    {"palabra": "Jackson", "pista": "Autor de Thriller", "wiki": "Michael Jackson", "extracto": "Empezó de niño con sus hermanos en The Jackson 5. Ese disco es el más vendido de la historia."},
+    {"palabra": "Hendrix", "pista": "Guitarrista zurdo de Woodstock", "wiki": "Jimi Hendrix", "extracto": "Tocaba una guitarra para diestros puesta al revés. Murió en 1970, a los 27 años."},
+    {"palabra": "Warhol", "pista": "Pintó latas de sopa Campbell", "wiki": "Andy Warhol", "extracto": "Es la figura más conocida del arte pop. Su estudio de Nueva York se llamaba The Factory."},
+    {"palabra": "Winfrey", "pista": "Presentadora estadounidense llamada Oprah", "wiki": "Oprah Winfrey", "extracto": "Su programa de entrevistas se emitió durante 25 años. Fue la primera mujer negra multimillonaria del mundo."},
+    {"palabra": "Thunberg", "pista": "Sueca que inició las huelgas por el clima", "wiki": "Greta Thunberg", "extracto": "Empezó en 2018, a los 15 años, delante del Parlamento de su país."},
+    {"palabra": "Biles", "pista": "Gimnasta estadounidense con récord de medallas mundiales", "wiki": "Simone Biles", "extracto": "Ganó cuatro oros en los Juegos de Río 2016. Varios elementos de la gimnasia llevan su nombre."},
+    {"palabra": "Teresa", "pista": "Monja que ayudó a los pobres de Calcuta", "wiki": "Teresa de Calcuta", "extracto": "Nació en Skopie, en una familia albanesa. Recibió el Nobel de la Paz en 1979."},
+    {"palabra": "Cousteau", "pista": "Explorador submarino del Calypso", "wiki": "Jacques-Yves Cousteau", "extracto": "Ayudó a inventar un equipo de buceo autónomo. Sus documentales acercaron el mar a millones de personas."},
+    {"palabra": "Christie", "pista": "Creadora de Hércules Poirot", "wiki": "Agatha Christie", "extracto": "También ideó a Miss Marple. Es una de las novelistas más vendidas de todos los tiempos."}
   ]
 }

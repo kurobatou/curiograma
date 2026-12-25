@@ -17,6 +17,15 @@
     {"palabra": "Cíclope", "pista": "Gigante de un solo ojo", "wiki": "Cíclope", "extracto": "En la Odisea, Ulises se enfrenta a uno llamado Polifemo. Según otro relato, ellos fabricaron el rayo de Zeus."},
     {"palabra": "Pandora", "pista": "Abrió la caja de los males", "wiki": "Pandora", "extracto": "Según la mitología griega fue la primera mujer, creada por Hefesto por orden de Zeus después de que Prometeo entregara el fuego a la humanidad."},
     {"palabra": "Duende", "pista": "Ser pequeño y travieso de los bosques", "wiki": "Duende", "extracto": "Aparece en el folclore de muchas culturas. Su nombre puede venir de «dueño de casa», porque se decía que se apoderaba de los hogares."},
-    {"palabra": "Fénix", "pista": "Ave que renace de sus cenizas", "wiki": "Fénix", "extracto": "En la versión más conocida muere entre llamas. En otras se descompone antes de volver a nacer."}
+    {"palabra": "Fénix", "pista": "Ave que renace de sus cenizas", "wiki": "Fénix", "extracto": "En la versión más conocida muere entre llamas. En otras se descompone antes de volver a nacer."},
+    {"palabra": "Atlas", "pista": "Titán que carga el cielo en los hombros", "wiki": "Atlas (mitología)", "extracto": "Zeus lo castigó así por luchar contra los dioses. Hoy su nombre designa los libros de mapas."},
+    {"palabra": "Ares", "pista": "Dios griego de la guerra", "wiki": "Ares", "extracto": "Los romanos lo llamaron Marte. Tuvo un romance con Afrodita."},
+    {"palabra": "Hera", "pista": "Esposa de Zeus", "wiki": "Hera", "extracto": "Era la reina de los dioses y protegía el matrimonio. El pavo real era uno de sus símbolos."},
+    {"palabra": "Eros", "pista": "Dios que lanza flechas de amor", "wiki": "Eros", "extracto": "Los romanos lo llamaban Cupido. En algunas versiones es hijo de Afrodita."},
+    {"palabra": "Hada", "pista": "Concede deseos con su varita", "wiki": "Hada", "extracto": "Aparece en los cuentos de toda Europa. Su nombre viene del latín «fatum», que significa «destino»."},
+    {"palabra": "Bruja", "pista": "Vuela en una escoba", "wiki": "Brujería", "extracto": "En Europa se persiguió a miles de personas, sobre todo mujeres, acusadas de hacer pactos con el diablo."},
+    {"palabra": "Elfo", "pista": "Legolas es uno", "wiki": "Elfo", "extracto": "Procede de la mitología nórdica. En muchos relatos es un ser bello, longevo y ligado a la naturaleza."},
+    {"palabra": "Vampiro", "pista": "Bebe sangre y teme al ajo", "wiki": "Vampiro", "extracto": "La leyenda se extendió desde Europa del Este. La novela Drácula fijó su imagen moderna."},
+    {"palabra": "Yeti", "pista": "El abominable hombre de las nieves", "wiki": "Yeti", "extracto": "Se dice que vive en el Himalaya. Las muestras de pelo analizadas eran de osos y otros animales."}
   ]
 }

@@ -17,6 +17,15 @@
     {"palabra": "Flor", "pista": "La rosa y el clavel, por ejemplo", "wiki": "Flor", "extracto": "Es la estructura con la que se reproducen muchas plantas. Su función es producir semillas, de las que nacerá la siguiente generación."},
     {"palabra": "Perro", "pista": "El mejor amigo del hombre", "wiki": "Canis familiaris", "extracto": "Es, junto con el gato, el animal de compañía más popular. En 2013 se calculaba que había entre 700 y 987 millones en el mundo."},
     {"palabra": "Gato", "pista": "Mascota que maúlla", "wiki": "Felis catus", "extracto": "Es uno de los animales domésticos más comunes. En 2017 se estimaba que había unos seiscientos millones, contando los callejeros."},
-    {"palabra": "Hormiga", "pista": "Insecto que vive en colonias bajo tierra", "wiki": "Formicidae", "extracto": "Pertenece al mismo orden que las avispas y las abejas. Evolucionó hace más de cien millones de años y se diversificó cuando se extendieron las plantas con flor."}
+    {"palabra": "Hormiga", "pista": "Insecto que vive en colonias bajo tierra", "wiki": "Formicidae", "extracto": "Pertenece al mismo orden que las avispas y las abejas. Evolucionó hace más de cien millones de años y se diversificó cuando se extendieron las plantas con flor."},
+    {"palabra": "Caballo", "pista": "Animal que galopa y relincha", "wiki": "Equus ferus caballus", "extracto": "Se domesticó hace unos cinco mil años en las estepas de Asia. Puede dormir de pie."},
+    {"palabra": "Vaca", "pista": "Da leche y muge", "wiki": "Bos taurus", "extracto": "Es un rumiante: devuelve la comida a la boca para masticarla otra vez. Su estómago tiene cuatro cavidades."},
+    {"palabra": "Conejo", "pista": "Animal de orejas largas que come zanahorias", "wiki": "Oryctolagus cuniculus", "extracto": "Vive en madrigueras y procede de la península ibérica. Sus dientes no dejan de crecer."},
+    {"palabra": "Oso", "pista": "Le gusta la miel y pasa el invierno dormido", "wiki": "Ursidae", "extracto": "Hay ocho especies, desde el polar hasta el de anteojos, que vive en los Andes."},
+    {"palabra": "Lobo", "pista": "Aúlla y vive en manada", "wiki": "Canis lupus", "extracto": "Es el antepasado del perro. Se comunica con aullidos que se oyen a varios kilómetros."},
+    {"palabra": "Rana", "pista": "Salta y croa en la charca", "wiki": "Ranidae", "extracto": "Es un anfibio: empieza la vida como renacuajo en el agua y después desarrolla patas."},
+    {"palabra": "Araña", "pista": "Teje telas para cazar", "wiki": "Araneae", "extracto": "Tiene ocho patas, así que no es un insecto. Su seda es muy resistente para lo fina que es."},
+    {"palabra": "Rosa", "pista": "Flor con espinas", "wiki": "Rosa", "extracto": "Se cultiva desde hace miles de años y tiene miles de variedades. Sus supuestas espinas se llaman en realidad aguijones."},
+    {"palabra": "Cebra", "pista": "Parece un caballo a rayas", "wiki": "Cebra", "extracto": "Las rayas de cada una son únicas. Una de las explicaciones es que confunden a las moscas que pican."}
   ]
 }

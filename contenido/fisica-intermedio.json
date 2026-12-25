@@ -24,6 +24,22 @@
     {"palabra": "Termómetro", "pista": "Instrumento que mide la temperatura", "wiki": "Termómetro", "extracto": "Los primeros aprovechaban que las sustancias se dilatan con el calor. La más usada fue el mercurio, encerrado en un tubo de vidrio."},
     {"palabra": "Palanca", "pista": "Barra que gira sobre un punto de apoyo", "wiki": "Palanca", "extracto": "Es una máquina simple que puede amplificar la fuerza o el desplazamiento. El punto de apoyo se llama fulcro."},
     {"palabra": "Arcoíris", "pista": "Aparece cuando el sol atraviesa la lluvia", "wiki": "Arcoíris", "extracto": "Las gotas de agua descomponen la luz solar. El rojo queda en el exterior y el violeta en el interior. Desde un avión puede verse como un círculo completo."},
-    {"palabra": "Hercio", "pista": "Unidad de frecuencia", "wiki": "Hercio", "extracto": "Equivale a una repetición por segundo. El nombre se adoptó en 1960 y sustituyó a los «ciclos por segundo»."}
+    {"palabra": "Hercio", "pista": "Unidad de frecuencia", "wiki": "Hercio", "extracto": "Equivale a una repetición por segundo. El nombre se adoptó en 1960 y sustituyó a los «ciclos por segundo»."},
+    {"palabra": "Electricidad", "pista": "Llega a casa por el enchufe", "wiki": "Electricidad", "extracto": "Se debe al movimiento o la presencia de cargas. Su nombre viene del griego para «ámbar», que atrae cosas ligeras al frotarlo."},
+    {"palabra": "Magnetismo", "pista": "Fuerza que mueve la brújula", "wiki": "Magnetismo", "extracto": "Es un fenómeno que aparece con las cargas en movimiento. La Tierra también lo tiene, gracias a su núcleo de hierro."},
+    {"palabra": "Frecuencia", "pista": "Número de repeticiones por segundo", "wiki": "Frecuencia", "extracto": "Se mide en hercios. En el sonido, cuanto más alta es, más agudo se oye."},
+    {"palabra": "Resonancia", "pista": "Hace vibrar una copa con la nota justa", "wiki": "Resonancia", "extracto": "Ocurre cuando una fuerza actúa al ritmo natural de vibración de un objeto. La oscilación crece mucho."},
+    {"palabra": "Circuito", "pista": "Camino cerrado de la corriente", "wiki": "Circuito eléctrico", "extracto": "Si se abre en algún punto, la corriente deja de pasar. Eso es lo que hace un interruptor."},
+    {"palabra": "Pila", "pista": "Da corriente a la linterna", "wiki": "Pila eléctrica", "extracto": "Transforma energía química en eléctrica. La primera la presentó Alessandro Volta en 1800."},
+    {"palabra": "Potencia", "pista": "Se mide en vatios", "wiki": "Potencia (física)", "extracto": "Indica cuánta energía se transfiere en cada segundo. La de los coches se expresa a menudo en caballos."},
+    {"palabra": "Vatio", "pista": "Unidad que aparece en las bombillas", "wiki": "Vatio", "extracto": "Equivale a un julio por segundo. Lleva el nombre de James Watt, que mejoró la máquina de vapor."},
+    {"palabra": "Ohmio", "pista": "Unidad de resistencia eléctrica", "wiki": "Ohmio", "extracto": "Se representa con la letra griega omega. Honra al físico alemán Georg Simon Ohm."},
+    {"palabra": "Condensador", "pista": "Componente que almacena carga", "wiki": "Condensador eléctrico", "extracto": "Tiene dos placas conductoras separadas por un aislante. Lo usa, por ejemplo, el flash de una cámara."},
+    {"palabra": "Temperatura", "pista": "La mide el termómetro", "wiki": "Temperatura", "extracto": "Está relacionada con el movimiento de las partículas. La más baja posible es de unos 273 grados bajo cero."},
+    {"palabra": "Celsius", "pista": "Escala en que el agua hierve a cien", "wiki": "Grado Celsius", "extracto": "Lleva el nombre de un astrónomo sueco. En su versión original, el cero era la ebullición y el cien, la congelación."},
+    {"palabra": "Barómetro", "pista": "Mide la presión del aire", "wiki": "Barómetro", "extracto": "Lo inventó Torricelli en el siglo XVII con una columna de mercurio. Si la presión baja, suele acercarse mal tiempo."},
+    {"palabra": "Reflexión", "pista": "Rebote de la luz en un espejo", "wiki": "Reflexión (física)", "extracto": "El ángulo con que llega el rayo es igual al ángulo con que sale."},
+    {"palabra": "Engranaje", "pista": "Ruedas dentadas que encajan", "wiki": "Engranaje", "extracto": "Transmite el giro de un eje a otro. Si las ruedas tienen distinto tamaño, cambia la velocidad."},
+    {"palabra": "Vector", "pista": "Magnitud que se dibuja con una flecha", "wiki": "Vector", "extracto": "Tiene módulo, dirección y sentido. La velocidad y la fuerza se describen así."}
   ]
 }

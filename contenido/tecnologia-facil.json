@@ -20,6 +20,11 @@
     {"palabra": "Teclado", "pista": "Con él escribes en la computadora", "wiki": "Teclado (informática)", "extracto": "Se inspiró en el de las máquinas de escribir."},
     {"palabra": "Ratón", "pista": "Mueve el puntero en la pantalla", "wiki": "Ratón (informática)", "extracto": "Detecta su propio movimiento sobre la mesa. Puede funcionar con cable o sin él."},
     {"palabra": "Píxel", "pista": "Puntito de una imagen digital", "wiki": "Píxel", "extracto": "Es la unidad mínima que forma la imagen. Suele verse como un cuadrado pequeño, aunque en teoría no tiene forma fija."},
-    {"palabra": "Imprenta", "pista": "Máquina para hacer muchos libros", "wiki": "Imprenta", "extracto": "Se implantó en Europa a mediados del siglo XV y provocó una revolución cultural."}
+    {"palabra": "Imprenta", "pista": "Máquina para hacer muchos libros", "wiki": "Imprenta", "extracto": "Se implantó en Europa a mediados del siglo XV y provocó una revolución cultural."},
+    {"palabra": "Automóvil", "pista": "Otro nombre del coche", "wiki": "Automóvil", "extracto": "Karl Benz patentó en 1886 el primero con motor de gasolina. Su nombre significa «que se mueve por sí mismo»."},
+    {"palabra": "Barco", "pista": "Navega por mares y ríos", "wiki": "Barco", "extracto": "Flota porque desplaza un volumen de agua que pesa lo mismo que él. Se usa desde la prehistoria."},
+    {"palabra": "Tijeras", "pista": "Cortan papel y tela", "wiki": "Tijeras", "extracto": "Son dos palancas unidas por un eje. Ya existían en el antiguo Egipto y en Mesopotamia."},
+    {"palabra": "Llave", "pista": "Abre la cerradura", "wiki": "Llave", "extracto": "Las primeras eran de madera. Linus Yale popularizó en el siglo XIX el modelo plano y dentado."},
+    {"palabra": "Lavadora", "pista": "Limpia la ropa sola", "wiki": "Lavadora", "extracto": "Usa agua, detergente y un tambor que gira. Ahorró muchas horas de trabajo en el hogar."}
   ]
 }

@@ -19,6 +19,12 @@
     {"palabra": "Árbitro", "pista": "Saca la tarjeta roja", "wiki": "Árbitro (deporte)", "extracto": "Debe ser neutral y hacer que se cumplan las reglas del juego."},
     {"palabra": "Ciclismo", "pista": "Deporte del Tour de Francia", "wiki": "Ciclismo", "extracto": "Se practica en carretera, en pista o en montaña, según la especialidad."},
     {"palabra": "Medalla", "pista": "De oro, plata o bronce en el podio", "wiki": "Medalla", "extracto": "Es un disco metálico parecido a una moneda, pero más grande y con más relieve."},
-    {"palabra": "Voleibol", "pista": "Pasar el balón sobre la red con las manos", "wiki": "Voleibol", "extracto": "Juegan seis por equipo. El objetivo es que el balón toque el suelo del campo contrario."}
+    {"palabra": "Voleibol", "pista": "Pasar el balón sobre la red con las manos", "wiki": "Voleibol", "extracto": "Juegan seis por equipo. El objetivo es que el balón toque el suelo del campo contrario."},
+    {"palabra": "Balón", "pista": "Los futbolistas lo patean", "wiki": "Pelota", "extracto": "El de fútbol clásico tenía 32 paneles. El de rugby es ovalado."},
+    {"palabra": "Penalti", "pista": "Tiro desde once metros", "wiki": "Tiro penal", "extracto": "Se lanza cuando hay una falta dentro del área. Solo puede pararlo el portero."},
+    {"palabra": "Estadio", "pista": "Allí se juegan los partidos", "wiki": "Estadio", "extracto": "Su nombre viene de una medida griega de unos 180 metros, la longitud de una carrera."},
+    {"palabra": "Buceo", "pista": "Nadar bajo el agua con botella de aire", "wiki": "Buceo", "extracto": "También se puede hacer aguantando la respiración. Hay que subir despacio para evitar accidentes."},
+    {"palabra": "Billar", "pista": "Se juega con bolas, tacos y una mesa", "wiki": "Billar", "extracto": "Tiene muchas variantes, como el francés, el americano y el snooker."},
+    {"palabra": "Dardos", "pista": "Se lanzan a una diana en la pared", "wiki": "Dardos", "extracto": "Es un juego muy popular en los pubs británicos. La puntuación máxima con tres es 180."}
   ]
 }

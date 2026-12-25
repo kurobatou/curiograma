@@ -16,6 +16,15 @@
     {"palabra": "Meteorito", "pista": "Roca del espacio que llega al suelo", "wiki": "Meteorito", "extracto": "Es el resto de un cuerpo que no se desintegró por completo en la atmósfera. El destello que deja al caer se llama meteoro."},
     {"palabra": "Neptuno", "pista": "El planeta más lejano del Sol", "wiki": "Neptuno (planeta)", "extracto": "Fue el primero en descubrirse gracias a cálculos matemáticos. Lleva el nombre del dios romano del mar."},
     {"palabra": "Órbita", "pista": "Camino de un astro alrededor de otro", "wiki": "Órbita", "extracto": "Es la trayectoria que sigue un cuerpo bajo la influencia de una fuerza central, como la gravedad."},
-    {"palabra": "Satélite", "pista": "La Luna lo es de la Tierra", "wiki": "Satélite natural", "extracto": "Es un cuerpo que gira alrededor de un planeta y suele ser más pequeño que él. También los hay artificiales, puestos en órbita por el ser humano."}
+    {"palabra": "Satélite", "pista": "La Luna lo es de la Tierra", "wiki": "Satélite natural", "extracto": "Es un cuerpo que gira alrededor de un planeta y suele ser más pequeño que él. También los hay artificiales, puestos en órbita por el ser humano."},
+    {"palabra": "Tierra", "pista": "El planeta en que vivimos", "wiki": "Tierra", "extracto": "Es el tercero más cercano al Sol. Se formó hace unos 4.500 millones de años."},
+    {"palabra": "Universo", "pista": "Todo lo que existe", "wiki": "Universo", "extracto": "Tiene unos 13.800 millones de años y se está expandiendo cada vez más rápido."},
+    {"palabra": "Cráter", "pista": "Hoyo que deja el choque de un meteorito", "wiki": "Cráter de impacto", "extracto": "La Luna está llena de ellos. En la Tierra hay menos a la vista porque la erosión los borra."},
+    {"palabra": "Laika", "pista": "Perra que viajó al espacio", "wiki": "Laika", "extracto": "La Unión Soviética la lanzó en 1957 a bordo del Sputnik 2. No sobrevivió al vuelo."},
+    {"palabra": "Día", "pista": "Dura veinticuatro horas", "wiki": "Día", "extracto": "Es el tiempo que tarda la Tierra en girar sobre sí misma respecto al Sol."},
+    {"palabra": "Año", "pista": "Tiene doce meses", "wiki": "Año", "extracto": "Es lo que tarda la Tierra en dar una vuelta al Sol. Para ajustarlo, cada cuatro se añade un día en febrero."},
+    {"palabra": "NASA", "pista": "Agencia espacial de Estados Unidos", "wiki": "NASA", "extracto": "Se creó en 1958. Llevó a los primeros seres humanos a la Luna en 1969."},
+    {"palabra": "Zodiaco", "pista": "Conjunto de los doce signos", "wiki": "Zodiaco", "extracto": "Es la franja del cielo por la que parecen moverse el Sol, la Luna y los planetas. La astrología no tiene base científica."},
+    {"palabra": "Noche", "pista": "Cuando no hay sol y salen las estrellas", "wiki": "Noche", "extracto": "Ocurre en la mitad de la Tierra que queda de espaldas al Sol. En los polos puede durar meses."}
   ]
 }
