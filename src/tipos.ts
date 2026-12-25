@@ -1,5 +1,10 @@
 export type Direccion = 'H' | 'V'
 
+export interface Fuente {
+  nombre: string
+  url: string
+}
+
 export interface Entrada {
   id: string
   numero: number
@@ -15,7 +20,8 @@ export interface Entrada {
   tema: string
   pista: string
   extracto: string
-  fuente: { nombre: string; url: string }
+  fuente: Fuente
+  otraFuente?: Fuente
   /** Texto para buscar más en Google. */
   busqueda: string
 }

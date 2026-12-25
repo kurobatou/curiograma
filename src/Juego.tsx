@@ -35,9 +35,14 @@ function MasInfo({ entrada }: { entrada: Entrada }) {
       <p className="tema">{entrada.tema}</p>
       <p>{entrada.extracto}</p>
       <p className="enlaces">
-        <a href={entrada.fuente.url} target="_blank" rel="noopener noreferrer">
-          Más en {entrada.fuente.nombre}
-        </a>
+        {[entrada.fuente, entrada.otraFuente].map(
+          (f) =>
+            f && (
+              <a key={f.url} href={f.url} target="_blank" rel="noopener noreferrer">
+                Más en {f.nombre}
+              </a>
+            ),
+        )}
         <a href={busqueda} target="_blank" rel="noopener noreferrer">
           Buscar en Google
         </a>

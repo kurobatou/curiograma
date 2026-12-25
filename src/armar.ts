@@ -1,7 +1,7 @@
 // Arma un crucigrama nuevo mezclando algunos temas del banco de palabras (contenido/*.json).
 import { crearAzar, generarCuadricula } from './cuadricula.ts'
 import { normalizar } from './texto.ts'
-import type { Crucigrama } from './tipos.ts'
+import type { Crucigrama, Fuente } from './tipos.ts'
 
 export interface PalabraFuente {
   palabra: string
@@ -72,6 +72,7 @@ export function armar(contenidos: Contenido[], id: string, semilla: number, evit
       const numero = numeros.get(casilla) ?? numeros.size + 1
       numeros.set(casilla, numero)
       const p = banco.get(c.respuesta)!
+      const [fuente, otraFuente] = fuentesDe(p) as [Fuente, Fuente?]
       return {
         id: `${numero}${c.direccion}`,
         numero,
@@ -84,7 +85,8 @@ export function armar(contenidos: Contenido[], id: string, semilla: number, evit
         tema: p.tema,
         pista: p.pista,
         extracto: p.extracto,
-        fuente: fuenteDe(p),
+        fuente,
+        otraFuente,
         busqueda: busquedaDe(p, p.tema),
       }
     }),
@@ -103,13 +105,16 @@ function busquedaDe(p: PalabraFuente, tema: string): string {
   return tema === 'Personalidades' ? titulo : `${titulo} ${tema.toLowerCase()}`
 }
 
-export function fuenteDe(p: PalabraFuente): { nombre: string; url: string } {
+/** Una o dos fuentes. Si la palabra tiene entrada de la RAE, va primero. */
+export function fuentesDe(p: PalabraFuente): Fuente[] {
+  const fuentes: Fuente[] = []
+  if (p.rae) fuentes.push({ nombre: 'el Diccionario de la RAE', url: `https://dle.rae.es/${encodeURIComponent(p.rae)}` })
   if (p.wiki) {
-    return {
+    fuentes.push({
       nombre: 'Wikipedia',
       url: `https://es.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replaceAll(' ', '_'))}`,
-    }
+    })
   }
-  if (p.rae) return { nombre: 'el Diccionario de la RAE', url: `https://dle.rae.es/${encodeURIComponent(p.rae)}` }
-  throw new Error(`«${p.palabra}» no tiene fuente (wiki o rae)`)
+  if (!fuentes.length) throw new Error(`«${p.palabra}» no tiene fuente (wiki o rae)`)
+  return fuentes
 }

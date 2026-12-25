@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { leerContenidos } from '../scripts/contenido.ts'
-import { armar, fuenteDe, NIVELES } from '../src/armar.ts'
+import { armar, fuentesDe, NIVELES } from '../src/armar.ts'
 import {
   clave, clavesDe, crearReductor, crearTablero, cursorEn, formatoTiempo, palabrasConError, partidaNueva,
   tiempoTotal, type Accion, type Estado,
@@ -31,7 +31,7 @@ for (const { id, nivel, lado } of NIVELES)
       const r = respuestas[i]!
       assert.match(r, /^[A-ZÑ]+$/)
       assert.ok(r.length <= lado, `${p.palabra} no cabe`)
-      assert.ok(p.pista && p.extracto && fuenteDe(p).url.startsWith('https://'))
+      assert.ok(p.pista && p.extracto && p.wiki && fuentesDe(p).every((f) => f.url.startsWith('https://')))
       assert.ok(!normalizar(p.pista).includes(r), `la pista delata ${p.palabra}`)
     })
   })

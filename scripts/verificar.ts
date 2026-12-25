@@ -1,7 +1,7 @@
 // Comprueba que los artículos de Wikipedia de contenido/*.json existan.
 // Uso: npm run verificar [-- --resumen]   (--resumen imprime el inicio de cada artículo para contrastar datos)
 // La RAE rechaza consultas automáticas: sus enlaces solo se listan para revisarlos a mano.
-import { fuenteDe } from '../src/armar.ts'
+import { fuentesDe } from '../src/armar.ts'
 import { leerContenidos } from './contenido.ts'
 
 interface Respuesta {
@@ -56,5 +56,5 @@ for (let i = 0; i < deWiki.length; i += 20) {
 console.log(`\nWikipedia: ${deWiki.length} enlaces, ${problemas.length} con problemas`)
 for (const x of problemas) console.log(`✗ ${x}`)
 console.log('\nRAE, para revisar a mano:')
-for (const p of palabras.filter((p) => p.rae)) console.log(`  ${fuenteDe(p).url}`)
+for (const p of palabras.filter((p) => p.rae)) console.log(`  ${fuentesDe(p)[0]!.url}`)
 if (problemas.length) process.exitCode = 1
