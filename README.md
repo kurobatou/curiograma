@@ -1,6 +1,8 @@
-# Crucigramas
+# Curiograma
 
 Crucigramas para aprender mientras uno se distrae. Al descubrir una palabra aparece una `[i]` con información sobre ella.
+
+Se juega en https://kurobatou.github.io/curiograma/. Cada `push` a `main` lo prueba y lo publica (`.github/workflows/publicar.yml`).
 
 | Comando | Qué hace |
 |---|---|
